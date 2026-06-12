@@ -1,0 +1,907 @@
+﻿<div class="container-fluid p-3">
+
+    <!-- ===================================== -->
+    <!-- TOOLBAR                               -->
+    <!-- ===================================== -->
+
+    <div class="card mb-3">
+        <div class="card-body">
+
+            <div class="row g-2 align-items-center">
+
+                <div class="col-auto">
+                    <button id="btnNew"
+                            class="btn btn-secondary">
+                        New
+                    </button>
+                </div>
+
+                <div class="col-auto">
+                    <button id="btnSave"
+                            class="btn btn-success">
+                        Save
+                    </button>
+                </div>
+
+                <div class="col-auto">
+                    <button id="btnUpdate"
+                            class="btn btn-primary">
+                        Update
+                    </button>
+                </div>
+
+                <div class="col-auto">
+                    <button id="btnDelete"
+                            class="btn btn-danger">
+                        Delete
+                    </button>
+                </div>
+
+                <div class="col-auto">
+                    <button id="btnPrint"
+                            class="btn btn-dark">
+                        Print
+                    </button>
+                </div>
+
+                <div class="col"></div>
+
+                <div class="col-md-4">
+
+                    <label class="form-label mb-1">
+                        Quick Bill Search
+                    </label>
+
+                    <input type="text"
+                           id="quickBillSearch"
+                           class="form-control"
+                           autocomplete="off"
+                           placeholder="Bill No / Customer / Phone">
+
+                    <div id="quickBillResults"
+                         class="list-group position-absolute w-100 shadow"
+                         style="z-index:9999;display:none;">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===================================== -->
+    <!-- BILL HEADER                           -->
+    <!-- ===================================== -->
+
+    <div class="card mb-3">
+        <div class="card-header">
+            Billing Information
+        </div>
+
+        <div class="card-body">
+
+            <div class="row g-3">
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Bill No
+                    </label>
+
+                    <input type="text"
+                           id="txtBillNo"
+                           class="form-control"
+                           readonly>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Bill Date
+                    </label>
+
+                    <input type="date"
+                           id="txtBillDate"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <label class="form-label">
+                        Customer Name
+                    </label>
+
+                    <input type="text"
+                           id="txtCustomerName"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Phone
+                    </label>
+
+                    <input type="text"
+                           id="txtPhone"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Payment Mode
+                    </label>
+
+                    <select id="cmbPaymentMode"
+                            class="form-select">
+
+                        <option value="Cash">
+                            Cash
+                        </option>
+
+                        <option value="UPI">
+                            UPI
+                        </option>
+
+                        <option value="Card">
+                            Card
+                        </option>
+
+                        <option value="Bank Transfer">
+                            Bank Transfer
+                        </option>
+
+                        <option value="Credit">
+                            Credit
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- ===================================== -->
+    <!-- PRODUCT ENTRY                         -->
+    <!-- ===================================== -->
+
+    <div class="card mb-3">
+
+        <div class="card-header">
+            Product Entry
+        </div>
+
+        <div class="card-body">
+
+            <div class="row g-3">
+
+                <!-- CATEGORY -->
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Category
+                    </label>
+
+                    <select id="cmbCategoryFilter"
+                            class="form-select">
+                        <option value="">
+                            All Categories
+                        </option>
+                    </select>
+
+                </div>
+
+                <!-- BRAND -->
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Brand
+                    </label>
+
+                    <select id="cmbBrandFilter"
+                            class="form-select">
+                        <option value="">
+                            All Brands
+                        </option>
+                    </select>
+
+                </div>
+
+                <!-- MODEL -->
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Model
+                    </label>
+
+                    <select id="cmbModelFilter"
+                            class="form-select">
+                        <option value="">
+                            All Models
+                        </option>
+                    </select>
+
+                </div>
+
+                <!-- PRODUCT SEARCH -->
+
+                <div class="col-md-6 position-relative">
+
+                    <label class="form-label">
+                        Product Search
+                    </label>
+
+                    <input type="text"
+                           id="txtProductSearch"
+                           class="form-control"
+                           autocomplete="off"
+                           placeholder="Search Product">
+
+                    <div id="productSearchResults"
+                         class="list-group position-absolute w-100 shadow"
+                         style="z-index:9999;display:none;">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- SELECTED PRODUCT ENTRY -->
+
+            <div class="row g-3 align-items-end">
+
+                <input type="hidden"
+                       id="hdnProductId">
+
+                <input type="hidden"
+                       id="hdnGstPercent">
+
+                <div class="col-md-4">
+
+                    <label class="form-label">
+                        Selected Product
+                    </label>
+
+                    <input type="text"
+                           id="txtSelectedProduct"
+                           class="form-control"
+                           readonly>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Qty
+                    </label>
+
+                    <input type="number"
+                           id="txtQty"
+                           class="form-control"
+                           value="1"
+                           min="0.01"
+                           step="0.01">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Rate
+                    </label>
+
+                    <input type="number"
+                           id="txtRate"
+                           class="form-control"
+                           value="0"
+                           min="0"
+                           step="0.01">
+
+                </div>
+
+                <div class="col-md-1">
+
+                    <label class="form-label">
+                        GST %
+                    </label>
+
+                    <input type="text"
+                           id="txtGstPercent"
+                           class="form-control"
+                           readonly>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <label class="form-label">
+                        Line Total
+                    </label>
+
+                    <input type="text"
+                           id="txtLineTotal"
+                           class="form-control"
+                           readonly>
+
+                </div>
+
+                <div class="col-md-1">
+
+                    <button id="btnAddItem"
+                            class="btn btn-success w-100">
+                        Add
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- BILL ITEMS GRID                       -->
+    <!-- ===================================== -->
+
+    <div class="card mb-3">
+
+        <div class="card-header">
+            Bill Items
+        </div>
+
+        <div class="card-body p-0">
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-hover mb-0"
+                       id="tblItems">
+
+                    <thead>
+
+                        <tr>
+
+                            <th style="width:50px;">
+                                #
+                            </th>
+
+                            <th>
+                                Product
+                            </th>
+
+                            <th style="width:100px;">
+                                Qty
+                            </th>
+
+                            <th style="width:120px;">
+                                Rate
+                            </th>
+
+                            <th style="width:90px;">
+                                GST %
+                            </th>
+
+                            <th style="width:120px;">
+                                Tax
+                            </th>
+
+                            <th style="width:120px;">
+                                Total
+                            </th>
+
+                            <th style="width:80px;">
+                                Action
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tblItemsBody">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- ===================================== -->
+    <!-- DISCOUNT & TOTALS                     -->
+    <!-- ===================================== -->
+
+    <div class="row">
+
+        <!-- LEFT -->
+
+        <div class="col-md-6">
+
+            <div class="card mb-3">
+
+                <div class="card-header">
+                    Discount
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+                                Discount Type
+                            </label>
+
+                            <select id="cmbDiscountType"
+                                    class="form-select">
+
+                                <option value="amount">
+                                    Amount
+                                </option>
+
+                                <option value="percent">
+                                    Percentage
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+                                Discount Value
+                            </label>
+
+                            <input type="number"
+                                   id="txtDiscount"
+                                   class="form-control"
+                                   value="0"
+                                   min="0"
+                                   step="0.01">
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+                                Discount Amount
+                            </label>
+
+                            <input type="text"
+                                   id="txtDiscountAmount"
+                                   class="form-control"
+                                   readonly>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PAYMENT INFORMATION -->
+
+            <div class="card mb-3">
+
+                <div class="card-header">
+                    Payment Information
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+                                Payment Status
+                            </label>
+
+                            <input type="text"
+                                   id="txtPaymentStatus"
+                                   class="form-control"
+                                   readonly>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+                                Payment Reference
+                            </label>
+
+                            <input type="text"
+                                   id="txtPaymentReference"
+                                   class="form-control"
+                                   readonly>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+                                Payment Link
+                            </label>
+
+                            <input type="text"
+                                   id="txtPaymentLink"
+                                   class="form-control"
+                                   readonly>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="col-md-6">
+
+            <div class="card mb-3">
+
+                <div class="card-header">
+                    Bill Totals
+                </div>
+
+                <div class="card-body">
+
+                    <table class="table table-sm">
+
+                        <tr>
+
+                            <th>
+                                Gross Amount
+                            </th>
+
+                            <td class="text-end">
+                                <span id="lblGrossAmount">
+                                    0.00
+                                </span>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>
+                                Total Tax
+                            </th>
+
+                            <td class="text-end">
+                                <span id="lblTotalTax">
+                                    0.00
+                                </span>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>
+                                Discount
+                            </th>
+
+                            <td class="text-end">
+                                <span id="lblDiscountTotal">
+                                    0.00
+                                </span>
+                            </td>
+
+                        </tr>
+
+                        <tr class="table-success">
+
+                            <th>
+                                Net Amount
+                            </th>
+
+                            <td class="text-end fw-bold">
+                                <span id="lblNetAmount">
+                                    0.00
+                                </span>
+                            </td>
+
+                        </tr>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+            <!-- REFERENCE INFORMATION -->
+
+            <div class="card mb-3">
+
+                <div class="card-header">
+                    Reference Information
+                </div>
+
+                <div class="card-body">
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            External Reference
+                        </label>
+
+                        <input type="text"
+                               id="txtExternalReference"
+                               class="form-control">
+
+                    </div>
+
+                    <div>
+
+                        <label class="form-label">
+                            Remarks
+                        </label>
+
+                        <textarea id="txtRemarks"
+                                  rows="4"
+                                  class="form-control"></textarea>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- ===================================== -->
+    <!-- INTERNAL STATE                        -->
+    <!-- ===================================== -->
+
+    <input type="hidden"
+           id="hdnBillId"
+           value="0">
+
+    <input type="hidden"
+           id="hdnFinancialYearId"
+           value="0">
+
+    <input type="hidden"
+           id="hdnFirmId"
+           value="0">
+
+    <input type="hidden"
+           id="hdnUserId"
+           value="0">
+
+    <!-- ===================================== -->
+    <!-- STATUS BAR                            -->
+    <!-- ===================================== -->
+
+    <div class="card">
+
+        <div class="card-body py-2">
+
+            <div class="row">
+
+                <div class="col-md-8">
+
+                    <span id="lblStatus"
+                          class="text-muted">
+                        Ready
+                    </span>
+
+                </div>
+
+                <div class="col-md-4 text-end">
+
+                    <span class="badge bg-secondary"
+                          id="lblMode">
+                        New Bill
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- LOADING OVERLAY                       -->
+<!-- ===================================== -->
+
+<div id="billingLoadingOverlay"
+     class="position-fixed top-0 start-0 w-100 h-100 d-none"
+     style="
+        z-index:99999;
+        background:rgba(0,0,0,.20);
+     ">
+
+    <div class="d-flex justify-content-center align-items-center h-100">
+
+        <div class="card shadow">
+
+            <div class="card-body text-center">
+
+                <div class="spinner-border"
+                     role="status">
+                </div>
+
+                <div class="mt-3">
+                    Processing...
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- BILL SEARCH MODAL                     -->
+<!-- ===================================== -->
+
+<div class="modal fade"
+     id="billSearchModal"
+     tabindex="-1">
+
+    <div class="modal-dialog modal-xl">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Bill Search
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="table-responsive">
+
+                    <table class="table table-bordered table-hover">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Bill No
+                                </th>
+
+                                <th>
+                                    Date
+                                </th>
+
+                                <th>
+                                    Customer
+                                </th>
+
+                                <th>
+                                    Phone
+                                </th>
+
+                                <th>
+                                    Payment
+                                </th>
+
+                                <th>
+                                    Amount
+                                </th>
+
+                                <th>
+                                    Action
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="billSearchResults">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- PRODUCT SEARCH TEMPLATE               -->
+<!-- ===================================== -->
+
+<template id="productSearchItemTemplate">
+
+    <button type="button"
+            class="list-group-item list-group-item-action product-search-item">
+
+        <div class="fw-bold product-name">
+
+        </div>
+
+        <small class="text-muted">
+
+            GST:
+            <span class="product-gst">
+
+            </span>
+
+            |
+
+            Rate:
+            <span class="product-rate">
+
+            </span>
+
+        </small>
+
+    </button>
+
+</template>
+
+<!-- ===================================== -->
+<!-- BILL SEARCH TEMPLATE                  -->
+<!-- ===================================== -->
+
+<template id="billSearchItemTemplate">
+
+    <button type="button"
+            class="list-group-item list-group-item-action bill-search-item">
+
+        <div class="fw-bold bill-number">
+
+        </div>
+
+        <small class="text-muted">
+
+            <span class="bill-customer">
+
+            </span>
+
+            |
+
+            <span class="bill-amount">
+
+            </span>
+
+        </small>
+
+    </button>
+
+</template>

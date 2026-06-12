@@ -1,0 +1,62 @@
+﻿<div class="container-fluid py-3">
+    <h4 class="text-primary mb-4">Financial Year Management</h4>
+
+    <!-- Input Section: Sandstone Card -->
+    <div class="card border-light shadow-sm mb-4">
+        <div class="card-body bg-light">
+            <div class="row g-3 align-items-center">
+                <!-- Description -->
+                <div class="col-md-3">
+                    <label class="form-label small fw-bold">FY Description</label>
+                    <input id="fyDesc" class="form-control" placeholder="e.g., 2024-2025">
+                </div>
+
+                <!-- Start Date -->
+                <div class="col-md-2">
+                    <label class="form-label small fw-bold">Start Date</label>
+                    <input id="fyStart" type="date" class="form-control">
+                </div>
+
+                <!-- End Date -->
+                <div class="col-md-2">
+                    <label class="form-label small fw-bold">End Date</label>
+                    <input id="fyEnd" type="date" class="form-control">
+                </div>
+
+                <!-- Active Checkbox -->
+                <div class="col-md-2 text-center">
+                    <div class="form-check form-switch d-inline-block pt-4">
+                        <input class="form-check-input" type="checkbox" id="fyActive">
+                        <label class="form-check-label" for="fyActive">Active</label>
+                    </div>
+                </div>
+
+                <!-- Add Button -->
+                <div class="col-md-3 pt-4">
+                    <button class="btn btn-primary w-100 fw-bold" id="btnAddFY">
+                        <i class="bi bi-calendar-plus me-2"></i>Add Year
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- List Section -->
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>ID</th>
+                    <th>Description</th>
+                    <th class="text-center">Start Date</th>
+                    <th class="text-center">End Date</th>
+                    <th class="text-center">Status</th>
+                    <th class="text-end">Actions</th>
+                </tr>
+            </thead>
+            <tbody id="fyList">
+                <!-- Data injected by JS -->
+            </tbody>
+        </table>
+    </div>
+</div>

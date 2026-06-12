@@ -1,0 +1,115 @@
+﻿<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+    <div class="container-fluid">
+
+        <span class="navbar-brand">
+            SwiftBill
+        </span>
+
+        <div class="ms-auto d-flex gap-3 align-items-center">
+
+            <select id="topFirm"
+                    class="form-select form-select-sm"
+                    style="width:220px">
+            </select>
+
+            <select id="topFY"
+                    class="form-select form-select-sm"
+                    style="width:180px">
+            </select>
+
+            <div class="dropdown">
+
+                <button class="btn btn-outline-light btn-sm dropdown-toggle"
+                        data-bs-toggle="dropdown">
+
+                    <span id="topUser"></span>
+
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+
+                    <li>
+                        <h6 class="dropdown-header">
+                            Administration
+                        </h6>
+                    </li>
+
+                    <li>
+                        <a id="menuUsers"
+                           class="dropdown-item"
+                           href="#"
+                           onclick="loadPage('users/users.html')">
+
+                            Users
+
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="menuSecurity"
+                           class="dropdown-item"
+                           href="#"
+                           onclick="loadPage('security/security.html')">
+
+                            Security
+
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="menuSettings"
+                           class="dropdown-item"
+                           href="#"
+                           onclick="loadPage('settings/settings.html')">
+
+                            Settings
+
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="menuFirms"
+                           class="dropdown-item"
+                           href="#"
+                           onclick="loadPage('masters/firms.html')">
+
+                            Firms
+
+                        </a>
+                    </li>
+
+                    <li>
+                        <a id="menuFinancialYears"
+                           class="dropdown-item"
+                           href="#"
+                           onclick="loadPage('settings/financial_years.html')">
+
+                            Financial Years
+
+                        </a>
+                    </li>
+
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+
+                    <li>
+                        <a class="dropdown-item text-danger"
+                           href="#"
+                           onclick="Auth.logout()">
+
+                            Logout
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>

@@ -1,0 +1,84 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 764B-1020
+D:.
+³   localweb.txt
+³   
+ÃÄÄÄcss
+³   ³   bootstrap-icons.min.css
+³   ³   bootstrap.min (1).css
+³   ³   bootstrap.min (2).css
+³   ³   bootstrap.min.css
+³   ³   bootstrapSandStone.min.css
+³   ³   
+³   ÀÄÄÄfonts
+³           bootstrap-icons.woff
+³           bootstrap-icons.woff2
+³           
+ÃÄÄÄhtml
+³   ³   index.html
+³   ³   
+³   ÃÄÄÄauth
+³   ³       change_password.html
+³   ³       login.html
+³   ³       welcome.html
+³   ³       
+³   ÃÄÄÄbilling
+³   ³       billing_form.html
+³   ³       billing_list.html
+³   ³       bill_search - Copy.html
+³   ³       bill_search.html
+³   ³       invoice_edit.html
+³   ³       
+³   ÃÄÄÄmasters
+³   ³       categories.html
+³   ³       firms.html
+³   ³       products.html
+³   ³       taxes.html
+³   ³       uoms.html
+³   ³       users.html
+³   ³       
+³   ÃÄÄÄpartials
+³   ³       footer.html
+³   ³       header.html
+³   ³       loader.html
+³   ³       modals.html
+³   ³       sidebar.html
+³   ³       topbar.html
+³   ³       
+³   ÃÄÄÄreports
+³   ³       reports.html
+³   ³       
+³   ÃÄÄÄsettings
+³   ³       financial_years.html
+³   ³       settings.html
+³   ³       
+³   ÀÄÄÄusers
+³           users.html
+³           
+ÃÄÄÄimg
+³       footer-logo.png
+³       iconpng.png
+³       logo.webp
+³       
+ÀÄÄÄjs
+        api.js
+        app.js
+        auth.js
+        billing.js
+        bill_search.js
+        bootstrap.bundle.min.js
+        categories.js
+        core.js
+        financial_years.js
+        firms.js
+        invoice_edit.js
+        popper.min.js
+        products.js
+        reports.js
+        settings.js
+        shell.js
+        taxes.js
+        uoms.js
+        users.js
+        _core.js
+        

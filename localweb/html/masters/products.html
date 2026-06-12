@@ -1,0 +1,340 @@
+<div class="container-fluid">
+
+    <div class="row">
+
+        <div class="col-12">
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <h5 class="mb-0">
+                            Products
+                        </h5>
+
+                        <div>
+
+                            <button id="btnNewProduct"
+                                    class="btn btn-secondary btn-sm">
+
+                                New
+
+                            </button>
+
+                            <button id="btnSaveProduct"
+                                    class="btn btn-primary btn-sm">
+
+                                Save
+
+                            </button>
+
+                            <button id="btnUpdateProduct"
+                                    class="btn btn-warning btn-sm">
+
+                                Update
+
+                            </button>
+
+                            <button id="btnDeactivateProduct"
+                                    class="btn btn-danger btn-sm">
+
+                                Deactivate
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="card-body">
+
+                    <input type="hidden"
+                           id="productId">
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+
+                            <label class="form-label">
+
+                                Product Description
+
+                            </label>
+
+                            <input id="txtDescription"
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="col-md-3" id="txtHsnCode">
+
+                            <label class="form-label">
+
+                                HSN Code
+
+                            </label>
+
+                            <input 
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <label class="form-label">
+
+                                Rate
+
+                            </label>
+
+                            <input id="txtRate"
+                                   type="number"
+                                   step="1"
+                                   class="form-control">
+
+                        </div>
+
+                    </div>
+
+                    <div class="row mt-3">
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+
+                                GST Slab
+
+                            </label>
+
+                            <select id="ddlGst"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+
+                                UOM
+
+                            </label>
+
+                            <select id="ddlUom"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label class="form-label">
+
+                                Status
+
+                            </label>
+
+                            <div class="form-check mt-2">
+
+                                <input class="form-check-input"
+                                       type="checkbox"
+                                       id="chkIsActive"
+                                       checked>
+
+                                <label class="form-check-label">
+
+                                    Active
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="row mt-3">
+
+                        <div id="categoryContainer"
+                             class="col-md-4">
+
+                            <label class="form-label">
+
+                                Category
+
+                            </label>
+
+                            <select id="ddlCategory"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                        <div id="brandContainer"
+                             class="col-md-4">
+
+                            <label class="form-label">
+
+                                Brand
+
+                            </label>
+
+                            <select id="ddlBrand"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                        <div id="modelContainer"
+                             class="col-md-4">
+
+                            <label class="form-label">
+
+                                Model
+
+                            </label>
+
+                            <select id="ddlModel"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="row mt-3">
+
+        <div class="col-12">
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    Product Search
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+
+                            <input id="txtSearch"
+                                   class="form-control"
+                                   placeholder="Search Product">
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <select id="ddlSearchStatus"
+                                    class="form-select">
+
+                                <option value="active">
+                                    Active
+                                </option>
+
+                                <option value="inactive">
+                                    Inactive
+                                </option>
+
+                                <option value="all">
+                                    All
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <button id="btnSearch"
+                                    class="btn btn-primary w-100">
+
+                                Search
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="row mt-3">
+
+        <div class="col-12">
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    Product List
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="table-responsive">
+
+                        <table class="table table-bordered table-sm">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>ID</th>
+
+                                    <th>Description</th>
+
+                                    <th>Rate</th>
+
+                                    <th>GST</th>
+
+                                    <th>UOM</th>
+
+                                    <th>Status</th>
+
+                                    <th width="220">
+
+                                        Actions
+
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="tblProducts">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,214 @@
+﻿<div class="container-fluid">
+
+    <div class="card">
+
+        <div class="card-header">
+
+            <div class="row g-2">
+
+                <!-- Manage -->
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Manage
+                    </label>
+
+                    <select id="ddlSecurityMode"
+                            class="form-select">
+
+                        <option value="roles">
+                            Roles
+                        </option>
+
+                        <option value="role_permissions">
+                            Role Permissions
+                        </option>
+
+                        <option value="user_assignments">
+                            User Assignments
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- Existing Value -->
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Value
+                    </label>
+
+                    <select id="ddlSecurityValue"
+                            class="form-select">
+                    </select>
+
+                </div>
+
+                <!-- New -->
+
+                <!--<div class="col-md-1 d-flex align-items-end">
+
+                    <button id="btnSecurityNew"
+                            class="btn btn-secondary w-100">
+
+                        New
+
+                    </button>
+
+                </div>-->
+
+                <!-- Text -->
+
+                <div class="col-md-4">
+
+                    <label id="lblSecurityText" class="form-label">
+                        Description
+                    </label>
+
+                    <input id="txtSecurityDescription"
+                           class="form-control">
+
+                </div>
+
+                <!-- Save -->
+
+                <div class="col-md-1 d-flex align-items-end">
+
+                    <button id="btnSecuritySave"
+                            class="btn btn-primary w-100">
+
+                        Save
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="card-body">
+
+            <!-- ROLES GRID -->
+
+            <div id="rolesSection">
+
+                <table class="table table-sm table-hover">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+                            <th>Description</th>
+                            <th>System</th>
+                            <th width="80">
+                                Delete
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="securityTableBody">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- ROLE PERMISSIONS -->
+
+            <div id="rolePermissionsSection"
+                 style="display:none;">
+
+                <div class="row">
+
+                    <div class="col-md-12">
+
+                        <div id="permissionContainer"
+                             class="row g-2">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- USER ASSIGNMENTS -->
+
+            <div id="userAssignmentsSection"
+                 style="display:none;">
+
+                <div class="row mb-3">
+
+                    <div class="col-md-4">
+
+                        <label class="form-label">
+                            User
+                        </label>
+
+                        <select id="ddlAssignUser"
+                                class="form-select">
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <label class="form-label">
+                            Firm
+                        </label>
+
+                        <select id="ddlAssignFirm"
+                                class="form-select">
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <label class="form-label">
+                            Role
+                        </label>
+
+                        <select id="ddlAssignRole"
+                                class="form-select">
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <table class="table table-sm">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>User</th>
+                            <th>Firm</th>
+                            <th>Role</th>
+                            <th width="80">
+                                Delete
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="assignmentTableBody">
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

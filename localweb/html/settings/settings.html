@@ -1,0 +1,1106 @@
+﻿<div class="container-fluid">
+
+    <!-- ===================================================== -->
+    <!-- APPLICATION SETTINGS -->
+    <!-- ===================================================== -->
+
+    <div class="card shadow-sm mb-3">
+
+        <div class="card-header">
+            <h5 class="mb-0">
+                Application Settings
+            </h5>
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-6">
+                    <label class="form-label">
+                        Application Name
+                    </label>
+
+                    <input id="txtAppName"
+                           class="form-control">
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Default Print Type
+                    </label>
+
+                    <select id="ddlPrintType"
+                            class="form-select">
+
+                        <option value="POS">POS</option>
+                        <option value="A4">A4</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkAutoBackup"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Enable Auto Backup
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-9">
+
+                    <label class="form-label">
+                        Backup Path
+                    </label>
+
+                    <input id="txtBackupPath"
+                           class="form-control">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- REPORT SETTINGS -->
+    <!-- ===================================================== -->
+
+    <div class="card shadow-sm mb-3">
+
+        <div class="card-header">
+            <h5 class="mb-0">
+                Reports
+            </h5>
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Default Paper
+                    </label>
+
+                    <select id="ddlReportPaper"
+                            class="form-select">
+
+                        <option value="POS">POS</option>
+                        <option value="A4">A4</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Default Grouping
+                    </label>
+
+                    <select id="ddlReportGrouping"
+                            class="form-select">
+
+                        <option value="date">Date</option>
+                        <option value="product">Product</option>
+                        <option value="payment">Payment</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="row">
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkReportLogo"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Show Logo
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkReportFooter"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Show Footer
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkExportExcel"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Allow Excel Export
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkExportPdf"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Allow PDF Export
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- MAINTENANCE -->
+    <!-- ===================================================== -->
+
+    <div class="card shadow-sm mb-3">
+
+        <div class="card-header">
+            <h5 class="mb-0">
+                Maintenance
+            </h5>
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-3">
+                    <div class="form-check">
+                        <input id="chkReports"
+                               type="checkbox"
+                               class="form-check-input">
+                        <label class="form-check-label">
+                            Cleanup Reports
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="form-check">
+                        <input id="chkBillPdf"
+                               type="checkbox"
+                               class="form-check-input">
+                        <label class="form-check-label">
+                            Cleanup Bill PDFs
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="form-check">
+                        <input id="chkGst"
+                               type="checkbox"
+                               class="form-check-input">
+                        <label class="form-check-label">
+                            Cleanup GST Exports
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="form-check">
+                        <input id="chkLogs"
+                               type="checkbox"
+                               class="form-check-input">
+                        <label class="form-check-label">
+                            Cleanup Logs
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Retention Days
+                    </label>
+
+                    <input id="txtRetentionDays"
+                           type="number"
+                           class="form-control">
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Store Bill PDFs
+                    </label>
+
+                    <select id="ddlStorePdf"
+                            class="form-select">
+
+                        <option value="0">Never</option>
+                        <option value="30">30 Days</option>
+                        <option value="90">90 Days</option>
+                        <option value="-1">Forever</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <button id="btnSaveSettings"
+                    class="btn btn-primary">
+
+                Save Application Settings
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- FIRM SETTINGS -->
+    <!-- ===================================================== -->
+
+    <div class="card shadow-sm mb-3">
+
+        <div class="card-header">
+            <h5 class="mb-0">
+                Firm Settings
+            </h5>
+        </div>
+
+        <div class="card-body">
+            <!-- ===================================================== -->
+            <!-- BILLING -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Billing & GST
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkEnableBilling"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Enable Billing
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkEnableGst"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Enable GST
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkEnableGstReports"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Enable GST Reports
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Pricing Mode
+                    </label>
+
+                    <select id="ddlPricingMode"
+                            class="form-select">
+
+                        <option value="inclusive">
+                            Inclusive
+                        </option>
+
+                        <option value="exclusive">
+                            Exclusive
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Customer Mode
+                    </label>
+
+                    <select id="ddlCustomerMode"
+                            class="form-select">
+
+                        <option value="gst">
+                            GST Customer
+                        </option>
+
+                        <option value="retail">
+                            Retail Customer
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Default Invoice Type
+                    </label>
+
+                    <select id="ddlInvoiceType"
+                            class="form-select">
+
+                        <option value="retail">
+                            Retail
+                        </option>
+
+                        <option value="tax">
+                            Tax Invoice
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Default Payment Mode
+                    </label>
+
+                    <select id="ddlDefaultPayment"
+                            class="form-select">
+
+                        <option value="cash">
+                            Cash
+                        </option>
+
+                        <option value="upi">
+                            UPI
+                        </option>
+
+                        <option value="card">
+                            Card
+                        </option>
+
+                        <option value="bank">
+                            Bank Transfer
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Discount Method
+                    </label>
+
+                    <select id="ddlDiscountMethod"
+                            class="form-select">
+
+                        <option value="after_tax">
+                            After Tax
+                        </option>
+
+                        <option value="before_tax">
+                            Before Tax
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Print Discount Mode
+                    </label>
+
+                    <select id="ddlPrintDiscountMode"
+                            class="form-select">
+
+                        <option value="show_always">
+                            Show Always
+                        </option>
+
+                        <option value="show_when_available">
+                            Show When Available
+                        </option>
+
+                        <option value="no_discounts">
+                            Hide Discounts
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkRequireCustomer"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Require Customer Name
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkRequirePhone"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Require Phone Number
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- ===================================================== -->
+            <!-- PRODUCTS -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Product Behaviour
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkShowCategories"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Categories
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkShowBrands"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Brands
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkShowModels"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Models
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkRequireHsn"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Require HSN
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkRequireProductGst"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Require GST
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkAllowZeroRate"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Allow Zero Rate
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Product Search Limit
+                    </label>
+
+                    <input id="txtProductSearchLimit"
+                           type="number"
+                           class="form-control">
+
+                </div>
+
+            </div>
+
+            <hr>
+            <!-- ===================================================== -->
+            <!-- PAYMENTS -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Payment Modes
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkCash"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Cash
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkUpi"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            UPI
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkCard"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Card
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkBankTransfer"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Bank Transfer
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <div class="form-check">
+
+                        <input id="chkCredit"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Credit
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- ===================================================== -->
+            <!-- MODULES -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Modules
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkInventory"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Inventory Module
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkAccounts"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Accounts Module
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkUserManagement"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            User Management
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- ===================================================== -->
+            <!-- SECURITY -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Security Policies
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Billing Edit Policy
+                    </label>
+
+                    <select id="ddlBillingEditPolicy"
+                            class="form-select">
+
+                        <option value="never">
+                            Never
+                        </option>
+
+                        <option value="admin">
+                            Admin Only
+                        </option>
+
+                        <option value="manager">
+                            Manager+
+                        </option>
+
+                        <option value="always">
+                            Always
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Billing Delete Policy
+                    </label>
+
+                    <select id="ddlBillingDeletePolicy"
+                            class="form-select">
+
+                        <option value="never">
+                            Never
+                        </option>
+
+                        <option value="admin">
+                            Admin Only
+                        </option>
+
+                        <option value="manager">
+                            Manager+
+                        </option>
+
+                        <option value="always">
+                            Always
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Item Edit Policy
+                    </label>
+
+                    <select id="ddlItemEditPolicy"
+                            class="form-select">
+
+                        <option value="never">
+                            Never
+                        </option>
+
+                        <option value="admin">
+                            Admin Only
+                        </option>
+
+                        <option value="manager">
+                            Manager+
+                        </option>
+
+                        <option value="always">
+                            Always
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Item Delete Policy
+                    </label>
+
+                    <select id="ddlItemDeletePolicy"
+                            class="form-select">
+
+                        <option value="never">
+                            Never
+                        </option>
+
+                        <option value="admin">
+                            Admin Only
+                        </option>
+
+                        <option value="manager">
+                            Manager+
+                        </option>
+
+                        <option value="always">
+                            Always
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Machine Binding
+                    </label>
+
+                    <select id="ddlMachineBinding"
+                            class="form-select">
+
+                        <option value="none">
+                            None
+                        </option>
+
+                        <option value="optional">
+                            Optional
+                        </option>
+
+                        <option value="required">
+                            Required
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <hr>
+            <!-- ===================================================== -->
+            <!-- INVOICE -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Invoice
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <label class="form-label">
+                        Invoice Prefix
+                    </label>
+
+                    <input id="txtInvoicePrefix"
+                           class="form-control">
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-8">
+
+                    <label class="form-label">
+                        Invoice Footer
+                    </label>
+
+                    <textarea id="txtInvoiceFooter"
+                              rows="3"
+                              class="form-control"></textarea>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- ===================================================== -->
+            <!-- INVENTORY -->
+            <!-- ===================================================== -->
+
+            <h6 class="border-bottom pb-2 mb-3">
+                Inventory
+            </h6>
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input id="chkAllowNegativeStock"
+                               type="checkbox"
+                               class="form-check-input">
+
+                        <label class="form-check-label">
+                            Allow Negative Stock
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- ===================================================== -->
+            <!-- SAVE -->
+            <!-- ===================================================== -->
+
+            <div class="d-flex justify-content-end">
+
+                <button id="btnSaveFirmSettings"
+                        class="btn btn-success">
+
+                    Save Firm Settings
+
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>

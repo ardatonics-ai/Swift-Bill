@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #272b30;
+            color: #c8c8c8;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .items-container {
+            flex: 1;
+            overflow-y: auto;
+            border: 1px solid #4e5d6c;
+            background-color: #1c1e22;
+            margin-bottom: 0;
+        }
+
+        .footer-fixed {
+            background-color: #3a3f44;
+            border-top: 2px solid #7a8288;
+            padding: 15px;
+            flex-shrink: 0;
+        }
+
+        .table thead th {
+            position: sticky;
+            top: 0;
+            background-color: #3a3f44;
+            z-index: 10;
+        }
+
+        .table-input {
+            border: none;
+            background: transparent;
+            color: white;
+            width: 100%;
+        }
+
+        .gst-breakup {
+            font-size: 0.75rem;
+            color: #7a8288;
+        }
+
+        .entry-section {
+            background: #32383e;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #4e5d6c;
+        }
+    </style>
+</head>
+<body class="p-3">
+
+    <div class="card master-card shadow-sm mb-3 no-print">
+        <div class="card-body">
+            <div class="row g-3">
+                <div class="col-md-5">
+                    <label class="form-label small text-info uppercase fw-bold">Customer</label>
+                    <input type="text" class="form-control" placeholder="Walk-in Sale">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label small text-info uppercase fw-bold">Bill #</label>
+                    <input type="text" class="form-control" value="0001" readonly>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label small text-info uppercase fw-bold">Date</label>
+                    <input type="date" class="form-control" id="billDate">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="entry-section mb-3 no-print shadow-sm">
+        <div class="row g-3 align-items-end">
+            <div class="col-md-4">
+                <label class="form-label small text-info fw-bold">PRODUCT</label>
+                <select id="productSelect" class="form-select border-info">
+                    <option value="" selected disabled>Select Product.</option>
+                    <option value="1" data-gst="18">Industrial Motor (18% GST)</option>
+                    <option value="2" data-gst="12">Steel Pipe (12% GST)</option>
+                    <option value="3" data-gst="5">Safety Bolts (5% GST)</option>
+                </select>
+            </div>
+
+            <div class="col-md-2">
+                <label class="form-label small text-info fw-bold">TOTAL AMT</label>
+                <input type="number" id="inputAmount" class="form-control border-info" placeholder="0.00">
+            </div>
+
+            <div class="col-md-2">
+                <label class="form-label small text-info fw-bold">QTY</label>
+                <input type="number" id="inputQty" class="form-control border-info" value="1">
+            </div>
+
+            <div class="col-md-4">
+                <button class="btn btn-info w-100 fw-bold" onclick="addItem()" id="btnAdd">ADD ITEM (Enter)</button>
+            </div>
+        </div>
+
+        <div class="gst-breakup mt-2 px-1" id="liveGst">
+            Select an item to see tax breakup.
+        </div>
+    </div>
+
+    <div class="items-container rounded shadow-lg">
+        <table class="table table-dark table-hover table-bordered align-middle mb-0">
+            <thead>
+                <tr>
+                    <th style="width: 40%;">Description</th>
+                    <th style="width: 10%;">Qty</th>
+                    <th style="width: 15%;">Rate (Excl)</th>
+                    <th style="width: 15%;">GST</th>
+                    <th style="width: 15%;" class="text-end">Total</th>
+                    <th style="width: 5%;"></th>
+                </tr>
+            </thead>
+            <tbody id="billItems"></tbody>
+        </table>
+    </div>
+
+    <div class="footer-fixed">
+        <div class="row g-3 align-items-center">
+            <div class="col-md-3">
+                <div class="input-group input-group-sm">
+                    <span class="input-group-text bg-dark border-secondary text-info">DISCOUNT</span>
+                    <input type="number" id="discountInput" class="form-control bg-dark text-white border-secondary" value="0" oninput="calcTotal()">
+                </div>
+            </div>
+
+            <div class="col-md-5 text-end text-muted small">
+                TOTAL GST: ₹ <span id="taxTotal">0.00</span>
+            </div>
+
+            <div class="col-md-4 text-end pe-4">
+                <h1 class="text-success fw-bold mb-0">₹ <span id="grandTotal">0.00</span></h1>
+            </div>
+        </div>
+
+        <div class="text-end mt-2">
+            <button class="btn btn-success px-5 fw-bold" onclick="window.print()">PRINT (F10)</button>
+        </div>
+    </div>
+
+    <script>
+        const pSelect = document.getElementById('productSelect');
+        const iAmt = document.getElementById('inputAmount');
+        const iQty = document.getElementById('inputQty');
+
+        // KEYBOARD NAVIGATION FIX
+        pSelect.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                iAmt.focus();
+            }
+        });
+
+        iAmt.addEventListener('keydown', (e) => { if (e.key === 'Enter') iQty.focus(); });
+        iQty.addEventListener('keydown', (e) => { if (e.key === 'Enter') addItem(); });
+
+        // Live GST Display as they type amount
+        [iAmt, iQty, pSelect].forEach(el => el.addEventListener('input', () => {
+            const gstPerc = pSelect.options[pSelect.selectedIndex]?.dataset.gst || 0;
+            const amt = parseFloat(iAmt.value) || 0;
+            if (amt > 0) {
+                const taxable = amt / (1 + (gstPerc / 100));
+                const gstAmt = amt - taxable;
+                document.getElementById('liveGst').innerHTML =
+                    `Taxable: ₹${taxable.toFixed(2)} | GST (${gstPerc}%): ₹${gstAmt.toFixed(2)}`;
+            }
+        }));
+
+        function addItem() {
+            if (pSelect.selectedIndex <= 0 || !iAmt.value) return;
+
+            const name = pSelect.options[pSelect.selectedIndex].text;
+            const gstPerc = parseFloat(pSelect.options[pSelect.selectedIndex].dataset.gst);
+            const totalAmt = parseFloat(iAmt.value);
+            const qty = parseFloat(iQty.value);
+
+            const rateExcl = (totalAmt / qty) / (1 + (gstPerc / 100));
+            const gstAmt = totalAmt - (rateExcl * qty);
+
+            const row = document.getElementById('billItems').insertRow(0);
+            row.innerHTML = `
+                    <td>${name}</td>
+                    <td><input type="number" class="table-input" value="${qty}" readonly></td>
+                    <td>${rateExcl.toFixed(2)}</td>
+                    <td class="small">${gstAmt.toFixed(2)} (${gstPerc}%)</td>
+                    <td class="text-end fw-bold row-total">${totalAmt.toFixed(2)}</td>
+                    <td>
+                        <button class="btn btn-link btn-sm text-danger p-0" onclick="this.closest('tr').remove(); calcTotal();">✕</button>
+                    </td>
+                `;
+
+            pSelect.selectedIndex = 0;
+            iAmt.value = "";
+            iQty.value = 1;
+            calcTotal();
+            pSelect.focus();
+        }
+
+        function calcTotal() {
+            let sub = 0;
+            document.querySelectorAll('.row-total').forEach(c => sub += parseFloat(c.innerText));
+            const disc = parseFloat(document.getElementById('discountInput').value) || 0;
+            document.getElementById('grandTotal').innerText = (sub - disc).toFixed(2);
+        }
+    </script>
+</body>
+</html>

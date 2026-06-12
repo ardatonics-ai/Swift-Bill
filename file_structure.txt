@@ -1,0 +1,4760 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 764B-1020
+D:.
+³   0Swift_Bill.csproj
+³   App.config
+³   app.manifest
+³   Categories.resx
+³   CustomMenuHandler.cs
+³   file_structure.txt
+³   iconpng_f.ico
+³   MainForm.cs
+³   MainForm.Designer.cs
+³   MainForm.resx
+³   packages.config
+³   Program.cs
+³   Swift Bill.sln
+³   Swift Bill_Report_2026.04.16_08.54.39.htm
+³   swiftbill.db
+³   Swift_Bill - Copy.csproj
+³   Swift_Bill.csproj
+³   
+ÃÄÄÄApi
+³   ³   ApiServer.cs
+³   ³   api_folder.txt
+³   ³   HttpHelpers.cs
+³   ³   JsonResponse.cs
+³   ³   Logger.cs
+³   ³   RouteHandler.cs
+³   ³   
+³   ÀÄÄÄHandlers
+³           BillingHandler.cs
+³           BillSearchHandler.cs
+³           BrandHandler.cs
+³           CategoryHandler.cs
+³           FinancialYearHandler.cs
+³           FirmHandler.cs
+³           PermissionHandler.cs
+³           ProductHandler.cs
+³           ProductModelHandler.cs
+³           ReportHandler.cs
+³           SecurityHandler.cs
+³           SettingsHandler.cs
+³           TaxHandler.cs
+³           UomHandler.cs
+³           UserHandler.cs
+³           
+ÃÄÄÄbin
+³   ³   Swift Bill - Shortcut.lnk
+³   ³   
+³   ÃÄÄÄDebug
+³   ÃÄÄÄRelease
+³   ÃÄÄÄx64
+³   ³   ÃÄÄÄDebug
+³   ³   ³   ³   BouncyCastle.Crypto.dll
+³   ³   ³   ³   BouncyCastle.Cryptography.dll
+³   ³   ³   ³   BouncyCastle.Cryptography.xml
+³   ³   ³   ³   CefSharp.BrowserSubprocess.Core.dll
+³   ³   ³   ³   CefSharp.BrowserSubprocess.Core.pdb
+³   ³   ³   ³   CefSharp.BrowserSubprocess.exe
+³   ³   ³   ³   CefSharp.BrowserSubprocess.pdb
+³   ³   ³   ³   CefSharp.Core.dll
+³   ³   ³   ³   CefSharp.Core.pdb
+³   ³   ³   ³   CefSharp.Core.Runtime.dll
+³   ³   ³   ³   CefSharp.Core.Runtime.pdb
+³   ³   ³   ³   CefSharp.Core.Runtime.xml
+³   ³   ³   ³   CefSharp.Core.xml
+³   ³   ³   ³   CefSharp.dll
+³   ³   ³   ³   CefSharp.pdb
+³   ³   ³   ³   CefSharp.WinForms.dll
+³   ³   ³   ³   CefSharp.WinForms.pdb
+³   ³   ³   ³   CefSharp.WinForms.xml
+³   ³   ³   ³   CefSharp.xml
+³   ³   ³   ³   chrome_100_percent.pak
+³   ³   ³   ³   chrome_200_percent.pak
+³   ³   ³   ³   chrome_elf.dll
+³   ³   ³   ³   d3dcompiler_47.dll
+³   ³   ³   ³   dxcompiler.dll
+³   ³   ³   ³   dxil.dll
+³   ³   ³   ³   icudtl.dat
+³   ³   ³   ³   itextsharp.dll
+³   ³   ³   ³   itextsharp.xml
+³   ³   ³   ³   libcef.dll
+³   ³   ³   ³   libEGL.dll
+³   ³   ³   ³   libGLESv2.dll
+³   ³   ³   ³   logs.txt
+³   ³   ³   ³   Newtonsoft.Json.dll
+³   ³   ³   ³   Newtonsoft.Json.xml
+³   ³   ³   ³   PdfiumViewer.dll
+³   ³   ³   ³   PdfiumViewer.xml
+³   ³   ³   ³   resources.pak
+³   ³   ³   ³   SQLite.Interop.dll
+³   ³   ³   ³   SwiftBill.db
+³   ³   ³   ³   Swiftbill.exe
+³   ³   ³   ³   Swiftbill.exe.config
+³   ³   ³   ³   Swiftbill.pdb
+³   ³   ³   ³   Swift_Bill.exe
+³   ³   ³   ³   Swift_Bill.exe.config
+³   ³   ³   ³   Swift_Bill.pdb
+³   ³   ³   ³   System.Buffers.dll
+³   ³   ³   ³   System.Buffers.xml
+³   ³   ³   ³   System.Data.SQLite.dll
+³   ³   ³   ³   System.Data.SQLite.xml
+³   ³   ³   ³   System.Memory.dll
+³   ³   ³   ³   System.Memory.xml
+³   ³   ³   ³   System.Numerics.Vectors.dll
+³   ³   ³   ³   System.Numerics.Vectors.xml
+³   ³   ³   ³   System.Runtime.CompilerServices.Unsafe.dll
+³   ³   ³   ³   System.Runtime.CompilerServices.Unsafe.xml
+³   ³   ³   ³   Telerik.WinControls.dll
+³   ³   ³   ³   Telerik.WinControls.RadDock.dll
+³   ³   ³   ³   Telerik.WinControls.RadDock.xml
+³   ³   ³   ³   Telerik.WinControls.Themes.Crystal.dll
+³   ³   ³   ³   Telerik.WinControls.Themes.Fluent.dll
+³   ³   ³   ³   Telerik.WinControls.Themes.FluentDark.dll
+³   ³   ³   ³   Telerik.WinControls.UI.dll
+³   ³   ³   ³   Telerik.WinControls.UI.xml
+³   ³   ³   ³   Telerik.WinControls.xml
+³   ³   ³   ³   TelerikCommon.dll
+³   ³   ³   ³   v8_context_snapshot.bin
+³   ³   ³   ³   vk_swiftshader.dll
+³   ³   ³   ³   vk_swiftshader_icd.json
+³   ³   ³   ³   vulkan-1.dll
+³   ³   ³   ³   
+³   ³   ³   ÃÄÄÄApi
+³   ³   ³   ³   ÀÄÄÄHandlers
+³   ³   ³   ³           UomHandler.cs
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄFonts
+³   ³   ³   ³       MATURASC.TTF
+³   ³   ³   ³       ROCK.TTF
+³   ³   ³   ³       ROCKB.TTF
+³   ³   ³   ³       SCRIPTBL.TTF
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄlocales
+³   ³   ³   ³       af.pak
+³   ³   ³   ³       af_FEMININE.pak
+³   ³   ³   ³       af_MASCULINE.pak
+³   ³   ³   ³       af_NEUTER.pak
+³   ³   ³   ³       am.pak
+³   ³   ³   ³       am_FEMININE.pak
+³   ³   ³   ³       am_MASCULINE.pak
+³   ³   ³   ³       am_NEUTER.pak
+³   ³   ³   ³       ar.pak
+³   ³   ³   ³       ar_FEMININE.pak
+³   ³   ³   ³       ar_MASCULINE.pak
+³   ³   ³   ³       ar_NEUTER.pak
+³   ³   ³   ³       bg.pak
+³   ³   ³   ³       bg_FEMININE.pak
+³   ³   ³   ³       bg_MASCULINE.pak
+³   ³   ³   ³       bg_NEUTER.pak
+³   ³   ³   ³       bn.pak
+³   ³   ³   ³       bn_FEMININE.pak
+³   ³   ³   ³       bn_MASCULINE.pak
+³   ³   ³   ³       bn_NEUTER.pak
+³   ³   ³   ³       ca.pak
+³   ³   ³   ³       ca_FEMININE.pak
+³   ³   ³   ³       ca_MASCULINE.pak
+³   ³   ³   ³       ca_NEUTER.pak
+³   ³   ³   ³       cs.pak
+³   ³   ³   ³       cs_FEMININE.pak
+³   ³   ³   ³       cs_MASCULINE.pak
+³   ³   ³   ³       cs_NEUTER.pak
+³   ³   ³   ³       da.pak
+³   ³   ³   ³       da_FEMININE.pak
+³   ³   ³   ³       da_MASCULINE.pak
+³   ³   ³   ³       da_NEUTER.pak
+³   ³   ³   ³       de.pak
+³   ³   ³   ³       de_FEMININE.pak
+³   ³   ³   ³       de_MASCULINE.pak
+³   ³   ³   ³       de_NEUTER.pak
+³   ³   ³   ³       el.pak
+³   ³   ³   ³       el_FEMININE.pak
+³   ³   ³   ³       el_MASCULINE.pak
+³   ³   ³   ³       el_NEUTER.pak
+³   ³   ³   ³       en-GB.pak
+³   ³   ³   ³       en-GB_FEMININE.pak
+³   ³   ³   ³       en-GB_MASCULINE.pak
+³   ³   ³   ³       en-GB_NEUTER.pak
+³   ³   ³   ³       en-US.pak
+³   ³   ³   ³       en-US_FEMININE.pak
+³   ³   ³   ³       en-US_MASCULINE.pak
+³   ³   ³   ³       en-US_NEUTER.pak
+³   ³   ³   ³       es-419.pak
+³   ³   ³   ³       es-419_FEMININE.pak
+³   ³   ³   ³       es-419_MASCULINE.pak
+³   ³   ³   ³       es-419_NEUTER.pak
+³   ³   ³   ³       es.pak
+³   ³   ³   ³       es_FEMININE.pak
+³   ³   ³   ³       es_MASCULINE.pak
+³   ³   ³   ³       es_NEUTER.pak
+³   ³   ³   ³       et.pak
+³   ³   ³   ³       et_FEMININE.pak
+³   ³   ³   ³       et_MASCULINE.pak
+³   ³   ³   ³       et_NEUTER.pak
+³   ³   ³   ³       fa.pak
+³   ³   ³   ³       fa_FEMININE.pak
+³   ³   ³   ³       fa_MASCULINE.pak
+³   ³   ³   ³       fa_NEUTER.pak
+³   ³   ³   ³       fi.pak
+³   ³   ³   ³       fil.pak
+³   ³   ³   ³       fil_FEMININE.pak
+³   ³   ³   ³       fil_MASCULINE.pak
+³   ³   ³   ³       fil_NEUTER.pak
+³   ³   ³   ³       fi_FEMININE.pak
+³   ³   ³   ³       fi_MASCULINE.pak
+³   ³   ³   ³       fi_NEUTER.pak
+³   ³   ³   ³       fr.pak
+³   ³   ³   ³       fr_FEMININE.pak
+³   ³   ³   ³       fr_MASCULINE.pak
+³   ³   ³   ³       fr_NEUTER.pak
+³   ³   ³   ³       gu.pak
+³   ³   ³   ³       gu_FEMININE.pak
+³   ³   ³   ³       gu_MASCULINE.pak
+³   ³   ³   ³       gu_NEUTER.pak
+³   ³   ³   ³       he.pak
+³   ³   ³   ³       he_FEMININE.pak
+³   ³   ³   ³       he_MASCULINE.pak
+³   ³   ³   ³       he_NEUTER.pak
+³   ³   ³   ³       hi.pak
+³   ³   ³   ³       hi_FEMININE.pak
+³   ³   ³   ³       hi_MASCULINE.pak
+³   ³   ³   ³       hi_NEUTER.pak
+³   ³   ³   ³       hr.pak
+³   ³   ³   ³       hr_FEMININE.pak
+³   ³   ³   ³       hr_MASCULINE.pak
+³   ³   ³   ³       hr_NEUTER.pak
+³   ³   ³   ³       hu.pak
+³   ³   ³   ³       hu_FEMININE.pak
+³   ³   ³   ³       hu_MASCULINE.pak
+³   ³   ³   ³       hu_NEUTER.pak
+³   ³   ³   ³       id.pak
+³   ³   ³   ³       id_FEMININE.pak
+³   ³   ³   ³       id_MASCULINE.pak
+³   ³   ³   ³       id_NEUTER.pak
+³   ³   ³   ³       it.pak
+³   ³   ³   ³       it_FEMININE.pak
+³   ³   ³   ³       it_MASCULINE.pak
+³   ³   ³   ³       it_NEUTER.pak
+³   ³   ³   ³       ja.pak
+³   ³   ³   ³       ja_FEMININE.pak
+³   ³   ³   ³       ja_MASCULINE.pak
+³   ³   ³   ³       ja_NEUTER.pak
+³   ³   ³   ³       kn.pak
+³   ³   ³   ³       kn_FEMININE.pak
+³   ³   ³   ³       kn_MASCULINE.pak
+³   ³   ³   ³       kn_NEUTER.pak
+³   ³   ³   ³       ko.pak
+³   ³   ³   ³       ko_FEMININE.pak
+³   ³   ³   ³       ko_MASCULINE.pak
+³   ³   ³   ³       ko_NEUTER.pak
+³   ³   ³   ³       lt.pak
+³   ³   ³   ³       lt_FEMININE.pak
+³   ³   ³   ³       lt_MASCULINE.pak
+³   ³   ³   ³       lt_NEUTER.pak
+³   ³   ³   ³       lv.pak
+³   ³   ³   ³       lv_FEMININE.pak
+³   ³   ³   ³       lv_MASCULINE.pak
+³   ³   ³   ³       lv_NEUTER.pak
+³   ³   ³   ³       ml.pak
+³   ³   ³   ³       ml_FEMININE.pak
+³   ³   ³   ³       ml_MASCULINE.pak
+³   ³   ³   ³       ml_NEUTER.pak
+³   ³   ³   ³       mr.pak
+³   ³   ³   ³       mr_FEMININE.pak
+³   ³   ³   ³       mr_MASCULINE.pak
+³   ³   ³   ³       mr_NEUTER.pak
+³   ³   ³   ³       ms.pak
+³   ³   ³   ³       ms_FEMININE.pak
+³   ³   ³   ³       ms_MASCULINE.pak
+³   ³   ³   ³       ms_NEUTER.pak
+³   ³   ³   ³       nb.pak
+³   ³   ³   ³       nb_FEMININE.pak
+³   ³   ³   ³       nb_MASCULINE.pak
+³   ³   ³   ³       nb_NEUTER.pak
+³   ³   ³   ³       nl.pak
+³   ³   ³   ³       nl_FEMININE.pak
+³   ³   ³   ³       nl_MASCULINE.pak
+³   ³   ³   ³       nl_NEUTER.pak
+³   ³   ³   ³       pl.pak
+³   ³   ³   ³       pl_FEMININE.pak
+³   ³   ³   ³       pl_MASCULINE.pak
+³   ³   ³   ³       pl_NEUTER.pak
+³   ³   ³   ³       pt-BR.pak
+³   ³   ³   ³       pt-BR_FEMININE.pak
+³   ³   ³   ³       pt-BR_MASCULINE.pak
+³   ³   ³   ³       pt-BR_NEUTER.pak
+³   ³   ³   ³       pt-PT.pak
+³   ³   ³   ³       pt-PT_FEMININE.pak
+³   ³   ³   ³       pt-PT_MASCULINE.pak
+³   ³   ³   ³       pt-PT_NEUTER.pak
+³   ³   ³   ³       ro.pak
+³   ³   ³   ³       ro_FEMININE.pak
+³   ³   ³   ³       ro_MASCULINE.pak
+³   ³   ³   ³       ro_NEUTER.pak
+³   ³   ³   ³       ru.pak
+³   ³   ³   ³       ru_FEMININE.pak
+³   ³   ³   ³       ru_MASCULINE.pak
+³   ³   ³   ³       ru_NEUTER.pak
+³   ³   ³   ³       sk.pak
+³   ³   ³   ³       sk_FEMININE.pak
+³   ³   ³   ³       sk_MASCULINE.pak
+³   ³   ³   ³       sk_NEUTER.pak
+³   ³   ³   ³       sl.pak
+³   ³   ³   ³       sl_FEMININE.pak
+³   ³   ³   ³       sl_MASCULINE.pak
+³   ³   ³   ³       sl_NEUTER.pak
+³   ³   ³   ³       sr.pak
+³   ³   ³   ³       sr_FEMININE.pak
+³   ³   ³   ³       sr_MASCULINE.pak
+³   ³   ³   ³       sr_NEUTER.pak
+³   ³   ³   ³       sv.pak
+³   ³   ³   ³       sv_FEMININE.pak
+³   ³   ³   ³       sv_MASCULINE.pak
+³   ³   ³   ³       sv_NEUTER.pak
+³   ³   ³   ³       sw.pak
+³   ³   ³   ³       sw_FEMININE.pak
+³   ³   ³   ³       sw_MASCULINE.pak
+³   ³   ³   ³       sw_NEUTER.pak
+³   ³   ³   ³       ta.pak
+³   ³   ³   ³       ta_FEMININE.pak
+³   ³   ³   ³       ta_MASCULINE.pak
+³   ³   ³   ³       ta_NEUTER.pak
+³   ³   ³   ³       te.pak
+³   ³   ³   ³       te_FEMININE.pak
+³   ³   ³   ³       te_MASCULINE.pak
+³   ³   ³   ³       te_NEUTER.pak
+³   ³   ³   ³       th.pak
+³   ³   ³   ³       th_FEMININE.pak
+³   ³   ³   ³       th_MASCULINE.pak
+³   ³   ³   ³       th_NEUTER.pak
+³   ³   ³   ³       tr.pak
+³   ³   ³   ³       tr_FEMININE.pak
+³   ³   ³   ³       tr_MASCULINE.pak
+³   ³   ³   ³       tr_NEUTER.pak
+³   ³   ³   ³       uk.pak
+³   ³   ³   ³       uk_FEMININE.pak
+³   ³   ³   ³       uk_MASCULINE.pak
+³   ³   ³   ³       uk_NEUTER.pak
+³   ³   ³   ³       ur.pak
+³   ³   ³   ³       ur_FEMININE.pak
+³   ³   ³   ³       ur_MASCULINE.pak
+³   ³   ³   ³       ur_NEUTER.pak
+³   ³   ³   ³       vi.pak
+³   ³   ³   ³       vi_FEMININE.pak
+³   ³   ³   ³       vi_MASCULINE.pak
+³   ³   ³   ³       vi_NEUTER.pak
+³   ³   ³   ³       zh-CN.pak
+³   ³   ³   ³       zh-CN_FEMININE.pak
+³   ³   ³   ³       zh-CN_MASCULINE.pak
+³   ³   ³   ³       zh-CN_NEUTER.pak
+³   ³   ³   ³       zh-TW.pak
+³   ³   ³   ³       zh-TW_FEMININE.pak
+³   ³   ³   ³       zh-TW_MASCULINE.pak
+³   ³   ³   ³       zh-TW_NEUTER.pak
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄlocalweb
+³   ³   ³   ³   ³   localweb.txt
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄcss
+³   ³   ³   ³   ³   ³   bootstrap-icons.min.css
+³   ³   ³   ³   ³   ³   bootstrap.min (1).css
+³   ³   ³   ³   ³   ³   bootstrap.min (2).css
+³   ³   ³   ³   ³   ³   bootstrap.min.css
+³   ³   ³   ³   ³   ³   bootstrapSandStone.min.css
+³   ³   ³   ³   ³   ³   
+³   ³   ³   ³   ³   ÀÄÄÄfonts
+³   ³   ³   ³   ³           bootstrap-icons.woff
+³   ³   ³   ³   ³           bootstrap-icons.woff2
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÃÄÄÄhtml
+³   ³   ³   ³   ³   ³   index.html
+³   ³   ³   ³   ³   ³   
+³   ³   ³   ³   ³   ÃÄÄÄauth
+³   ³   ³   ³   ³   ³       change_password.html
+³   ³   ³   ³   ³   ³       login.html
+³   ³   ³   ³   ³   ³       security.html
+³   ³   ³   ³   ³   ³       welcome.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄbilling
+³   ³   ³   ³   ³   ³       billing_form.html
+³   ³   ³   ³   ³   ³       billing_list.html
+³   ³   ³   ³   ³   ³       bill_search - Copy.html
+³   ³   ³   ³   ³   ³       bill_search.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄmasters
+³   ³   ³   ³   ³   ³       brands.html
+³   ³   ³   ³   ³   ³       categories.html
+³   ³   ³   ³   ³   ³       firms.html
+³   ³   ³   ³   ³   ³       products.html
+³   ³   ³   ³   ³   ³       product_models.html
+³   ³   ³   ³   ³   ³       taxes.html
+³   ³   ³   ³   ³   ³       uoms.html
+³   ³   ³   ³   ³   ³       users.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄpartials
+³   ³   ³   ³   ³   ³       footer.html
+³   ³   ³   ³   ³   ³       header.html
+³   ³   ³   ³   ³   ³       loader.html
+³   ³   ³   ³   ³   ³       modals.html
+³   ³   ³   ³   ³   ³       sidebar.html
+³   ³   ³   ³   ³   ³       topbar.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄreports
+³   ³   ³   ³   ³   ³       reports.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄsettings
+³   ³   ³   ³   ³   ³       financial_years.html
+³   ³   ³   ³   ³   ³       settings.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÀÄÄÄusers
+³   ³   ³   ³   ³           users.html
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÃÄÄÄimg
+³   ³   ³   ³   ³       footer-logo.png
+³   ³   ³   ³   ³       iconpng.png
+³   ³   ³   ³   ³       logo.webp
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄjs
+³   ³   ³   ³           api.js
+³   ³   ³   ³           app.js
+³   ³   ³   ³           auth.js
+³   ³   ³   ³           billing.js
+³   ³   ³   ³           bill_search.js
+³   ³   ³   ³           bootstrap.bundle.min.js
+³   ³   ³   ³           brands.js
+³   ³   ³   ³           categories.js
+³   ³   ³   ³           core.js
+³   ³   ³   ³           financial_years.js
+³   ³   ³   ³           firms.js
+³   ³   ³   ³           invoice_edit.js
+³   ³   ³   ³           popper.min.js
+³   ³   ³   ³           products.js
+³   ³   ³   ³           product_models.js
+³   ³   ³   ³           reports.js
+³   ³   ³   ³           security.js
+³   ³   ³   ³           settings.js
+³   ³   ³   ³           shell.js
+³   ³   ³   ³           taxes.js
+³   ³   ³   ³           uoms.js
+³   ³   ³   ³           users.js
+³   ³   ³   ³           _core.js
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄnl
+³   ³   ³   ³       PdfiumViewer.resources.dll
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄx64
+³   ³   ³           pdfium.dll
+³   ³   ³           SQLite.Interop.dll
+³   ³   ³           
+³   ³   ÃÄÄÄRelease
+³   ³   ³   ³   BouncyCastle.Crypto.dll
+³   ³   ³   ³   BouncyCastle.Cryptography.dll
+³   ³   ³   ³   BouncyCastle.Cryptography.xml
+³   ³   ³   ³   CefSharp.BrowserSubprocess.Core.dll
+³   ³   ³   ³   CefSharp.BrowserSubprocess.Core.pdb
+³   ³   ³   ³   CefSharp.BrowserSubprocess.exe
+³   ³   ³   ³   CefSharp.BrowserSubprocess.pdb
+³   ³   ³   ³   CefSharp.Core.dll
+³   ³   ³   ³   CefSharp.Core.pdb
+³   ³   ³   ³   CefSharp.Core.Runtime.dll
+³   ³   ³   ³   CefSharp.Core.Runtime.pdb
+³   ³   ³   ³   CefSharp.Core.Runtime.xml
+³   ³   ³   ³   CefSharp.Core.xml
+³   ³   ³   ³   CefSharp.dll
+³   ³   ³   ³   CefSharp.pdb
+³   ³   ³   ³   CefSharp.WinForms.dll
+³   ³   ³   ³   CefSharp.WinForms.pdb
+³   ³   ³   ³   CefSharp.WinForms.xml
+³   ³   ³   ³   CefSharp.xml
+³   ³   ³   ³   chrome_100_percent.pak
+³   ³   ³   ³   chrome_200_percent.pak
+³   ³   ³   ³   chrome_elf.dll
+³   ³   ³   ³   d3dcompiler_47.dll
+³   ³   ³   ³   dxcompiler.dll
+³   ³   ³   ³   dxil.dll
+³   ³   ³   ³   icudtl.dat
+³   ³   ³   ³   itextsharp.dll
+³   ³   ³   ³   itextsharp.xml
+³   ³   ³   ³   libcef.dll
+³   ³   ³   ³   libEGL.dll
+³   ³   ³   ³   libGLESv2.dll
+³   ³   ³   ³   logs.txt
+³   ³   ³   ³   Newtonsoft.Json.dll
+³   ³   ³   ³   Newtonsoft.Json.xml
+³   ³   ³   ³   PdfiumViewer.dll
+³   ³   ³   ³   PdfiumViewer.xml
+³   ³   ³   ³   report_639158642375627816.csv
+³   ³   ³   ³   resources.pak
+³   ³   ³   ³   SwiftBill.db
+³   ³   ³   ³   Swiftbill.exe
+³   ³   ³   ³   Swiftbill.exe.config
+³   ³   ³   ³   Swiftbill.pdb
+³   ³   ³   ³   System.Buffers.dll
+³   ³   ³   ³   System.Buffers.xml
+³   ³   ³   ³   System.Data.SQLite.dll
+³   ³   ³   ³   System.Data.SQLite.xml
+³   ³   ³   ³   System.Memory.dll
+³   ³   ³   ³   System.Memory.xml
+³   ³   ³   ³   System.Numerics.Vectors.dll
+³   ³   ³   ³   System.Numerics.Vectors.xml
+³   ³   ³   ³   System.Runtime.CompilerServices.Unsafe.dll
+³   ³   ³   ³   System.Runtime.CompilerServices.Unsafe.xml
+³   ³   ³   ³   Telerik.WinControls.dll
+³   ³   ³   ³   Telerik.WinControls.RadDock.dll
+³   ³   ³   ³   Telerik.WinControls.RadDock.xml
+³   ³   ³   ³   Telerik.WinControls.Themes.Crystal.dll
+³   ³   ³   ³   Telerik.WinControls.Themes.Fluent.dll
+³   ³   ³   ³   Telerik.WinControls.Themes.FluentDark.dll
+³   ³   ³   ³   Telerik.WinControls.UI.dll
+³   ³   ³   ³   Telerik.WinControls.UI.xml
+³   ³   ³   ³   Telerik.WinControls.xml
+³   ³   ³   ³   TelerikCommon.dll
+³   ³   ³   ³   v8_context_snapshot.bin
+³   ³   ³   ³   vk_swiftshader.dll
+³   ³   ³   ³   vk_swiftshader_icd.json
+³   ³   ³   ³   vulkan-1.dll
+³   ³   ³   ³   
+³   ³   ³   ÃÄÄÄApi
+³   ³   ³   ³   ÀÄÄÄHandlers
+³   ³   ³   ³           UomHandler.cs
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄFonts
+³   ³   ³   ³       MATURASC.TTF
+³   ³   ³   ³       ROCK.TTF
+³   ³   ³   ³       ROCKB.TTF
+³   ³   ³   ³       SCRIPTBL.TTF
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄlocales
+³   ³   ³   ³       af.pak
+³   ³   ³   ³       af_FEMININE.pak
+³   ³   ³   ³       af_MASCULINE.pak
+³   ³   ³   ³       af_NEUTER.pak
+³   ³   ³   ³       am.pak
+³   ³   ³   ³       am_FEMININE.pak
+³   ³   ³   ³       am_MASCULINE.pak
+³   ³   ³   ³       am_NEUTER.pak
+³   ³   ³   ³       ar.pak
+³   ³   ³   ³       ar_FEMININE.pak
+³   ³   ³   ³       ar_MASCULINE.pak
+³   ³   ³   ³       ar_NEUTER.pak
+³   ³   ³   ³       bg.pak
+³   ³   ³   ³       bg_FEMININE.pak
+³   ³   ³   ³       bg_MASCULINE.pak
+³   ³   ³   ³       bg_NEUTER.pak
+³   ³   ³   ³       bn.pak
+³   ³   ³   ³       bn_FEMININE.pak
+³   ³   ³   ³       bn_MASCULINE.pak
+³   ³   ³   ³       bn_NEUTER.pak
+³   ³   ³   ³       ca.pak
+³   ³   ³   ³       ca_FEMININE.pak
+³   ³   ³   ³       ca_MASCULINE.pak
+³   ³   ³   ³       ca_NEUTER.pak
+³   ³   ³   ³       cs.pak
+³   ³   ³   ³       cs_FEMININE.pak
+³   ³   ³   ³       cs_MASCULINE.pak
+³   ³   ³   ³       cs_NEUTER.pak
+³   ³   ³   ³       da.pak
+³   ³   ³   ³       da_FEMININE.pak
+³   ³   ³   ³       da_MASCULINE.pak
+³   ³   ³   ³       da_NEUTER.pak
+³   ³   ³   ³       de.pak
+³   ³   ³   ³       de_FEMININE.pak
+³   ³   ³   ³       de_MASCULINE.pak
+³   ³   ³   ³       de_NEUTER.pak
+³   ³   ³   ³       el.pak
+³   ³   ³   ³       el_FEMININE.pak
+³   ³   ³   ³       el_MASCULINE.pak
+³   ³   ³   ³       el_NEUTER.pak
+³   ³   ³   ³       en-GB.pak
+³   ³   ³   ³       en-GB_FEMININE.pak
+³   ³   ³   ³       en-GB_MASCULINE.pak
+³   ³   ³   ³       en-GB_NEUTER.pak
+³   ³   ³   ³       en-US.pak
+³   ³   ³   ³       en-US_FEMININE.pak
+³   ³   ³   ³       en-US_MASCULINE.pak
+³   ³   ³   ³       en-US_NEUTER.pak
+³   ³   ³   ³       es-419.pak
+³   ³   ³   ³       es-419_FEMININE.pak
+³   ³   ³   ³       es-419_MASCULINE.pak
+³   ³   ³   ³       es-419_NEUTER.pak
+³   ³   ³   ³       es.pak
+³   ³   ³   ³       es_FEMININE.pak
+³   ³   ³   ³       es_MASCULINE.pak
+³   ³   ³   ³       es_NEUTER.pak
+³   ³   ³   ³       et.pak
+³   ³   ³   ³       et_FEMININE.pak
+³   ³   ³   ³       et_MASCULINE.pak
+³   ³   ³   ³       et_NEUTER.pak
+³   ³   ³   ³       fa.pak
+³   ³   ³   ³       fa_FEMININE.pak
+³   ³   ³   ³       fa_MASCULINE.pak
+³   ³   ³   ³       fa_NEUTER.pak
+³   ³   ³   ³       fi.pak
+³   ³   ³   ³       fil.pak
+³   ³   ³   ³       fil_FEMININE.pak
+³   ³   ³   ³       fil_MASCULINE.pak
+³   ³   ³   ³       fil_NEUTER.pak
+³   ³   ³   ³       fi_FEMININE.pak
+³   ³   ³   ³       fi_MASCULINE.pak
+³   ³   ³   ³       fi_NEUTER.pak
+³   ³   ³   ³       fr.pak
+³   ³   ³   ³       fr_FEMININE.pak
+³   ³   ³   ³       fr_MASCULINE.pak
+³   ³   ³   ³       fr_NEUTER.pak
+³   ³   ³   ³       gu.pak
+³   ³   ³   ³       gu_FEMININE.pak
+³   ³   ³   ³       gu_MASCULINE.pak
+³   ³   ³   ³       gu_NEUTER.pak
+³   ³   ³   ³       he.pak
+³   ³   ³   ³       he_FEMININE.pak
+³   ³   ³   ³       he_MASCULINE.pak
+³   ³   ³   ³       he_NEUTER.pak
+³   ³   ³   ³       hi.pak
+³   ³   ³   ³       hi_FEMININE.pak
+³   ³   ³   ³       hi_MASCULINE.pak
+³   ³   ³   ³       hi_NEUTER.pak
+³   ³   ³   ³       hr.pak
+³   ³   ³   ³       hr_FEMININE.pak
+³   ³   ³   ³       hr_MASCULINE.pak
+³   ³   ³   ³       hr_NEUTER.pak
+³   ³   ³   ³       hu.pak
+³   ³   ³   ³       hu_FEMININE.pak
+³   ³   ³   ³       hu_MASCULINE.pak
+³   ³   ³   ³       hu_NEUTER.pak
+³   ³   ³   ³       id.pak
+³   ³   ³   ³       id_FEMININE.pak
+³   ³   ³   ³       id_MASCULINE.pak
+³   ³   ³   ³       id_NEUTER.pak
+³   ³   ³   ³       it.pak
+³   ³   ³   ³       it_FEMININE.pak
+³   ³   ³   ³       it_MASCULINE.pak
+³   ³   ³   ³       it_NEUTER.pak
+³   ³   ³   ³       ja.pak
+³   ³   ³   ³       ja_FEMININE.pak
+³   ³   ³   ³       ja_MASCULINE.pak
+³   ³   ³   ³       ja_NEUTER.pak
+³   ³   ³   ³       kn.pak
+³   ³   ³   ³       kn_FEMININE.pak
+³   ³   ³   ³       kn_MASCULINE.pak
+³   ³   ³   ³       kn_NEUTER.pak
+³   ³   ³   ³       ko.pak
+³   ³   ³   ³       ko_FEMININE.pak
+³   ³   ³   ³       ko_MASCULINE.pak
+³   ³   ³   ³       ko_NEUTER.pak
+³   ³   ³   ³       lt.pak
+³   ³   ³   ³       lt_FEMININE.pak
+³   ³   ³   ³       lt_MASCULINE.pak
+³   ³   ³   ³       lt_NEUTER.pak
+³   ³   ³   ³       lv.pak
+³   ³   ³   ³       lv_FEMININE.pak
+³   ³   ³   ³       lv_MASCULINE.pak
+³   ³   ³   ³       lv_NEUTER.pak
+³   ³   ³   ³       ml.pak
+³   ³   ³   ³       ml_FEMININE.pak
+³   ³   ³   ³       ml_MASCULINE.pak
+³   ³   ³   ³       ml_NEUTER.pak
+³   ³   ³   ³       mr.pak
+³   ³   ³   ³       mr_FEMININE.pak
+³   ³   ³   ³       mr_MASCULINE.pak
+³   ³   ³   ³       mr_NEUTER.pak
+³   ³   ³   ³       ms.pak
+³   ³   ³   ³       ms_FEMININE.pak
+³   ³   ³   ³       ms_MASCULINE.pak
+³   ³   ³   ³       ms_NEUTER.pak
+³   ³   ³   ³       nb.pak
+³   ³   ³   ³       nb_FEMININE.pak
+³   ³   ³   ³       nb_MASCULINE.pak
+³   ³   ³   ³       nb_NEUTER.pak
+³   ³   ³   ³       nl.pak
+³   ³   ³   ³       nl_FEMININE.pak
+³   ³   ³   ³       nl_MASCULINE.pak
+³   ³   ³   ³       nl_NEUTER.pak
+³   ³   ³   ³       pl.pak
+³   ³   ³   ³       pl_FEMININE.pak
+³   ³   ³   ³       pl_MASCULINE.pak
+³   ³   ³   ³       pl_NEUTER.pak
+³   ³   ³   ³       pt-BR.pak
+³   ³   ³   ³       pt-BR_FEMININE.pak
+³   ³   ³   ³       pt-BR_MASCULINE.pak
+³   ³   ³   ³       pt-BR_NEUTER.pak
+³   ³   ³   ³       pt-PT.pak
+³   ³   ³   ³       pt-PT_FEMININE.pak
+³   ³   ³   ³       pt-PT_MASCULINE.pak
+³   ³   ³   ³       pt-PT_NEUTER.pak
+³   ³   ³   ³       ro.pak
+³   ³   ³   ³       ro_FEMININE.pak
+³   ³   ³   ³       ro_MASCULINE.pak
+³   ³   ³   ³       ro_NEUTER.pak
+³   ³   ³   ³       ru.pak
+³   ³   ³   ³       ru_FEMININE.pak
+³   ³   ³   ³       ru_MASCULINE.pak
+³   ³   ³   ³       ru_NEUTER.pak
+³   ³   ³   ³       sk.pak
+³   ³   ³   ³       sk_FEMININE.pak
+³   ³   ³   ³       sk_MASCULINE.pak
+³   ³   ³   ³       sk_NEUTER.pak
+³   ³   ³   ³       sl.pak
+³   ³   ³   ³       sl_FEMININE.pak
+³   ³   ³   ³       sl_MASCULINE.pak
+³   ³   ³   ³       sl_NEUTER.pak
+³   ³   ³   ³       sr.pak
+³   ³   ³   ³       sr_FEMININE.pak
+³   ³   ³   ³       sr_MASCULINE.pak
+³   ³   ³   ³       sr_NEUTER.pak
+³   ³   ³   ³       sv.pak
+³   ³   ³   ³       sv_FEMININE.pak
+³   ³   ³   ³       sv_MASCULINE.pak
+³   ³   ³   ³       sv_NEUTER.pak
+³   ³   ³   ³       sw.pak
+³   ³   ³   ³       sw_FEMININE.pak
+³   ³   ³   ³       sw_MASCULINE.pak
+³   ³   ³   ³       sw_NEUTER.pak
+³   ³   ³   ³       ta.pak
+³   ³   ³   ³       ta_FEMININE.pak
+³   ³   ³   ³       ta_MASCULINE.pak
+³   ³   ³   ³       ta_NEUTER.pak
+³   ³   ³   ³       te.pak
+³   ³   ³   ³       te_FEMININE.pak
+³   ³   ³   ³       te_MASCULINE.pak
+³   ³   ³   ³       te_NEUTER.pak
+³   ³   ³   ³       th.pak
+³   ³   ³   ³       th_FEMININE.pak
+³   ³   ³   ³       th_MASCULINE.pak
+³   ³   ³   ³       th_NEUTER.pak
+³   ³   ³   ³       tr.pak
+³   ³   ³   ³       tr_FEMININE.pak
+³   ³   ³   ³       tr_MASCULINE.pak
+³   ³   ³   ³       tr_NEUTER.pak
+³   ³   ³   ³       uk.pak
+³   ³   ³   ³       uk_FEMININE.pak
+³   ³   ³   ³       uk_MASCULINE.pak
+³   ³   ³   ³       uk_NEUTER.pak
+³   ³   ³   ³       ur.pak
+³   ³   ³   ³       ur_FEMININE.pak
+³   ³   ³   ³       ur_MASCULINE.pak
+³   ³   ³   ³       ur_NEUTER.pak
+³   ³   ³   ³       vi.pak
+³   ³   ³   ³       vi_FEMININE.pak
+³   ³   ³   ³       vi_MASCULINE.pak
+³   ³   ³   ³       vi_NEUTER.pak
+³   ³   ³   ³       zh-CN.pak
+³   ³   ³   ³       zh-CN_FEMININE.pak
+³   ³   ³   ³       zh-CN_MASCULINE.pak
+³   ³   ³   ³       zh-CN_NEUTER.pak
+³   ³   ³   ³       zh-TW.pak
+³   ³   ³   ³       zh-TW_FEMININE.pak
+³   ³   ³   ³       zh-TW_MASCULINE.pak
+³   ³   ³   ³       zh-TW_NEUTER.pak
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄlocalweb
+³   ³   ³   ³   ³   localweb.txt
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄcss
+³   ³   ³   ³   ³   ³   bootstrap-icons.min.css
+³   ³   ³   ³   ³   ³   bootstrap.min (1).css
+³   ³   ³   ³   ³   ³   bootstrap.min (2).css
+³   ³   ³   ³   ³   ³   bootstrap.min.css
+³   ³   ³   ³   ³   ³   bootstrapSandStone.min.css
+³   ³   ³   ³   ³   ³   
+³   ³   ³   ³   ³   ÀÄÄÄfonts
+³   ³   ³   ³   ³           bootstrap-icons.woff
+³   ³   ³   ³   ³           bootstrap-icons.woff2
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÃÄÄÄhtml
+³   ³   ³   ³   ³   ³   index.html
+³   ³   ³   ³   ³   ³   
+³   ³   ³   ³   ³   ÃÄÄÄauth
+³   ³   ³   ³   ³   ³       change_password.html
+³   ³   ³   ³   ³   ³       login.html
+³   ³   ³   ³   ³   ³       security.html
+³   ³   ³   ³   ³   ³       welcome.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄbilling
+³   ³   ³   ³   ³   ³       billing_form.html
+³   ³   ³   ³   ³   ³       billing_list.html
+³   ³   ³   ³   ³   ³       bill_search - Copy.html
+³   ³   ³   ³   ³   ³       bill_search.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄmasters
+³   ³   ³   ³   ³   ³       brands.html
+³   ³   ³   ³   ³   ³       categories.html
+³   ³   ³   ³   ³   ³       firms.html
+³   ³   ³   ³   ³   ³       products.html
+³   ³   ³   ³   ³   ³       product_models.html
+³   ³   ³   ³   ³   ³       taxes.html
+³   ³   ³   ³   ³   ³       uoms.html
+³   ³   ³   ³   ³   ³       users.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄpartials
+³   ³   ³   ³   ³   ³       footer.html
+³   ³   ³   ³   ³   ³       header.html
+³   ³   ³   ³   ³   ³       loader.html
+³   ³   ³   ³   ³   ³       modals.html
+³   ³   ³   ³   ³   ³       sidebar.html
+³   ³   ³   ³   ³   ³       topbar.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄreports
+³   ³   ³   ³   ³   ³       reports.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÃÄÄÄsettings
+³   ³   ³   ³   ³   ³       financial_years.html
+³   ³   ³   ³   ³   ³       settings.html
+³   ³   ³   ³   ³   ³       
+³   ³   ³   ³   ³   ÀÄÄÄusers
+³   ³   ³   ³   ³           users.html
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÃÄÄÄimg
+³   ³   ³   ³   ³       footer-logo.png
+³   ³   ³   ³   ³       iconpng.png
+³   ³   ³   ³   ³       logo.webp
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄjs
+³   ³   ³   ³           api.js
+³   ³   ³   ³           app.js
+³   ³   ³   ³           auth.js
+³   ³   ³   ³           billing.js
+³   ³   ³   ³           bill_search.js
+³   ³   ³   ³           bootstrap.bundle.min.js
+³   ³   ³   ³           brands.js
+³   ³   ³   ³           categories.js
+³   ³   ³   ³           core.js
+³   ³   ³   ³           financial_years.js
+³   ³   ³   ³           firms.js
+³   ³   ³   ³           invoice_edit.js
+³   ³   ³   ³           popper.min.js
+³   ³   ³   ³           products.js
+³   ³   ³   ³           product_models.js
+³   ³   ³   ³           reports.js
+³   ³   ³   ³           security.js
+³   ³   ³   ³           settings.js
+³   ³   ³   ³           shell.js
+³   ³   ³   ³           taxes.js
+³   ³   ³   ³           uoms.js
+³   ³   ³   ³           users.js
+³   ³   ³   ³           _core.js
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄnl
+³   ³   ³   ³       PdfiumViewer.resources.dll
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄtemp
+³   ³   ³   ³       bill_1.pdf
+³   ³   ³   ³       bill_10.pdf
+³   ³   ³   ³       bill_11.pdf
+³   ³   ³   ³       bill_12.pdf
+³   ³   ³   ³       bill_2.pdf
+³   ³   ³   ³       bill_3.pdf
+³   ³   ³   ³       bill_4.pdf
+³   ³   ³   ³       bill_5.pdf
+³   ³   ³   ³       bill_6.pdf
+³   ³   ³   ³       bill_7.pdf
+³   ³   ³   ³       bill_8.pdf
+³   ³   ³   ³       bill_9.pdf
+³   ³   ³   ³       report_639143565434422902.pdf
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄx64
+³   ³   ³           pdfium.dll
+³   ³   ³           SQLite.Interop.dll
+³   ³   ³           
+³   ³   ÀÄÄÄx64
+³   ³       ³   BouncyCastle.Crypto.dll
+³   ³       ³   BouncyCastle.Cryptography.dll
+³   ³       ³   BouncyCastle.Cryptography.xml
+³   ³       ³   CefSharp.BrowserSubprocess.Core.dll
+³   ³       ³   CefSharp.BrowserSubprocess.Core.pdb
+³   ³       ³   CefSharp.BrowserSubprocess.exe
+³   ³       ³   CefSharp.BrowserSubprocess.pdb
+³   ³       ³   CefSharp.Core.dll
+³   ³       ³   CefSharp.Core.pdb
+³   ³       ³   CefSharp.Core.Runtime.dll
+³   ³       ³   CefSharp.Core.Runtime.pdb
+³   ³       ³   CefSharp.Core.Runtime.xml
+³   ³       ³   CefSharp.Core.xml
+³   ³       ³   CefSharp.dll
+³   ³       ³   CefSharp.pdb
+³   ³       ³   CefSharp.WinForms.dll
+³   ³       ³   CefSharp.WinForms.pdb
+³   ³       ³   CefSharp.WinForms.xml
+³   ³       ³   CefSharp.xml
+³   ³       ³   chrome_100_percent.pak
+³   ³       ³   chrome_200_percent.pak
+³   ³       ³   chrome_elf.dll
+³   ³       ³   d3dcompiler_47.dll
+³   ³       ³   dxcompiler.dll
+³   ³       ³   dxil.dll
+³   ³       ³   icudtl.dat
+³   ³       ³   itextsharp.dll
+³   ³       ³   itextsharp.xml
+³   ³       ³   libcef.dll
+³   ³       ³   libEGL.dll
+³   ³       ³   libGLESv2.dll
+³   ³       ³   logs.txt
+³   ³       ³   Newtonsoft.Json.dll
+³   ³       ³   Newtonsoft.Json.xml
+³   ³       ³   PdfiumViewer.dll
+³   ³       ³   PdfiumViewer.xml
+³   ³       ³   resources.pak
+³   ³       ³   SwiftBill.db
+³   ³       ³   Swiftbill.exe
+³   ³       ³   Swiftbill.exe.config
+³   ³       ³   Swiftbill.pdb
+³   ³       ³   System.Buffers.dll
+³   ³       ³   System.Buffers.xml
+³   ³       ³   System.Data.SQLite.dll
+³   ³       ³   System.Data.SQLite.xml
+³   ³       ³   System.Memory.dll
+³   ³       ³   System.Memory.xml
+³   ³       ³   System.Numerics.Vectors.dll
+³   ³       ³   System.Numerics.Vectors.xml
+³   ³       ³   System.Runtime.CompilerServices.Unsafe.dll
+³   ³       ³   System.Runtime.CompilerServices.Unsafe.xml
+³   ³       ³   Telerik.WinControls.dll
+³   ³       ³   Telerik.WinControls.RadDock.dll
+³   ³       ³   Telerik.WinControls.RadDock.xml
+³   ³       ³   Telerik.WinControls.Themes.Crystal.dll
+³   ³       ³   Telerik.WinControls.Themes.Fluent.dll
+³   ³       ³   Telerik.WinControls.Themes.FluentDark.dll
+³   ³       ³   Telerik.WinControls.UI.dll
+³   ³       ³   Telerik.WinControls.UI.xml
+³   ³       ³   Telerik.WinControls.xml
+³   ³       ³   TelerikCommon.dll
+³   ³       ³   v8_context_snapshot.bin
+³   ³       ³   vk_swiftshader.dll
+³   ³       ³   vk_swiftshader_icd.json
+³   ³       ³   vulkan-1.dll
+³   ³       ³   
+³   ³       ÃÄÄÄApi
+³   ³       ³   ÀÄÄÄHandlers
+³   ³       ³           UomHandler.cs
+³   ³       ³           
+³   ³       ÃÄÄÄFonts
+³   ³       ³       MATURASC.TTF
+³   ³       ³       ROCK.TTF
+³   ³       ³       ROCKB.TTF
+³   ³       ³       SCRIPTBL.TTF
+³   ³       ³       
+³   ³       ÃÄÄÄlocales
+³   ³       ³       af.pak
+³   ³       ³       af_FEMININE.pak
+³   ³       ³       af_MASCULINE.pak
+³   ³       ³       af_NEUTER.pak
+³   ³       ³       am.pak
+³   ³       ³       am_FEMININE.pak
+³   ³       ³       am_MASCULINE.pak
+³   ³       ³       am_NEUTER.pak
+³   ³       ³       ar.pak
+³   ³       ³       ar_FEMININE.pak
+³   ³       ³       ar_MASCULINE.pak
+³   ³       ³       ar_NEUTER.pak
+³   ³       ³       bg.pak
+³   ³       ³       bg_FEMININE.pak
+³   ³       ³       bg_MASCULINE.pak
+³   ³       ³       bg_NEUTER.pak
+³   ³       ³       bn.pak
+³   ³       ³       bn_FEMININE.pak
+³   ³       ³       bn_MASCULINE.pak
+³   ³       ³       bn_NEUTER.pak
+³   ³       ³       ca.pak
+³   ³       ³       ca_FEMININE.pak
+³   ³       ³       ca_MASCULINE.pak
+³   ³       ³       ca_NEUTER.pak
+³   ³       ³       cs.pak
+³   ³       ³       cs_FEMININE.pak
+³   ³       ³       cs_MASCULINE.pak
+³   ³       ³       cs_NEUTER.pak
+³   ³       ³       da.pak
+³   ³       ³       da_FEMININE.pak
+³   ³       ³       da_MASCULINE.pak
+³   ³       ³       da_NEUTER.pak
+³   ³       ³       de.pak
+³   ³       ³       de_FEMININE.pak
+³   ³       ³       de_MASCULINE.pak
+³   ³       ³       de_NEUTER.pak
+³   ³       ³       el.pak
+³   ³       ³       el_FEMININE.pak
+³   ³       ³       el_MASCULINE.pak
+³   ³       ³       el_NEUTER.pak
+³   ³       ³       en-GB.pak
+³   ³       ³       en-GB_FEMININE.pak
+³   ³       ³       en-GB_MASCULINE.pak
+³   ³       ³       en-GB_NEUTER.pak
+³   ³       ³       en-US.pak
+³   ³       ³       en-US_FEMININE.pak
+³   ³       ³       en-US_MASCULINE.pak
+³   ³       ³       en-US_NEUTER.pak
+³   ³       ³       es-419.pak
+³   ³       ³       es-419_FEMININE.pak
+³   ³       ³       es-419_MASCULINE.pak
+³   ³       ³       es-419_NEUTER.pak
+³   ³       ³       es.pak
+³   ³       ³       es_FEMININE.pak
+³   ³       ³       es_MASCULINE.pak
+³   ³       ³       es_NEUTER.pak
+³   ³       ³       et.pak
+³   ³       ³       et_FEMININE.pak
+³   ³       ³       et_MASCULINE.pak
+³   ³       ³       et_NEUTER.pak
+³   ³       ³       fa.pak
+³   ³       ³       fa_FEMININE.pak
+³   ³       ³       fa_MASCULINE.pak
+³   ³       ³       fa_NEUTER.pak
+³   ³       ³       fi.pak
+³   ³       ³       fil.pak
+³   ³       ³       fil_FEMININE.pak
+³   ³       ³       fil_MASCULINE.pak
+³   ³       ³       fil_NEUTER.pak
+³   ³       ³       fi_FEMININE.pak
+³   ³       ³       fi_MASCULINE.pak
+³   ³       ³       fi_NEUTER.pak
+³   ³       ³       fr.pak
+³   ³       ³       fr_FEMININE.pak
+³   ³       ³       fr_MASCULINE.pak
+³   ³       ³       fr_NEUTER.pak
+³   ³       ³       gu.pak
+³   ³       ³       gu_FEMININE.pak
+³   ³       ³       gu_MASCULINE.pak
+³   ³       ³       gu_NEUTER.pak
+³   ³       ³       he.pak
+³   ³       ³       he_FEMININE.pak
+³   ³       ³       he_MASCULINE.pak
+³   ³       ³       he_NEUTER.pak
+³   ³       ³       hi.pak
+³   ³       ³       hi_FEMININE.pak
+³   ³       ³       hi_MASCULINE.pak
+³   ³       ³       hi_NEUTER.pak
+³   ³       ³       hr.pak
+³   ³       ³       hr_FEMININE.pak
+³   ³       ³       hr_MASCULINE.pak
+³   ³       ³       hr_NEUTER.pak
+³   ³       ³       hu.pak
+³   ³       ³       hu_FEMININE.pak
+³   ³       ³       hu_MASCULINE.pak
+³   ³       ³       hu_NEUTER.pak
+³   ³       ³       id.pak
+³   ³       ³       id_FEMININE.pak
+³   ³       ³       id_MASCULINE.pak
+³   ³       ³       id_NEUTER.pak
+³   ³       ³       it.pak
+³   ³       ³       it_FEMININE.pak
+³   ³       ³       it_MASCULINE.pak
+³   ³       ³       it_NEUTER.pak
+³   ³       ³       ja.pak
+³   ³       ³       ja_FEMININE.pak
+³   ³       ³       ja_MASCULINE.pak
+³   ³       ³       ja_NEUTER.pak
+³   ³       ³       kn.pak
+³   ³       ³       kn_FEMININE.pak
+³   ³       ³       kn_MASCULINE.pak
+³   ³       ³       kn_NEUTER.pak
+³   ³       ³       ko.pak
+³   ³       ³       ko_FEMININE.pak
+³   ³       ³       ko_MASCULINE.pak
+³   ³       ³       ko_NEUTER.pak
+³   ³       ³       lt.pak
+³   ³       ³       lt_FEMININE.pak
+³   ³       ³       lt_MASCULINE.pak
+³   ³       ³       lt_NEUTER.pak
+³   ³       ³       lv.pak
+³   ³       ³       lv_FEMININE.pak
+³   ³       ³       lv_MASCULINE.pak
+³   ³       ³       lv_NEUTER.pak
+³   ³       ³       ml.pak
+³   ³       ³       ml_FEMININE.pak
+³   ³       ³       ml_MASCULINE.pak
+³   ³       ³       ml_NEUTER.pak
+³   ³       ³       mr.pak
+³   ³       ³       mr_FEMININE.pak
+³   ³       ³       mr_MASCULINE.pak
+³   ³       ³       mr_NEUTER.pak
+³   ³       ³       ms.pak
+³   ³       ³       ms_FEMININE.pak
+³   ³       ³       ms_MASCULINE.pak
+³   ³       ³       ms_NEUTER.pak
+³   ³       ³       nb.pak
+³   ³       ³       nb_FEMININE.pak
+³   ³       ³       nb_MASCULINE.pak
+³   ³       ³       nb_NEUTER.pak
+³   ³       ³       nl.pak
+³   ³       ³       nl_FEMININE.pak
+³   ³       ³       nl_MASCULINE.pak
+³   ³       ³       nl_NEUTER.pak
+³   ³       ³       pl.pak
+³   ³       ³       pl_FEMININE.pak
+³   ³       ³       pl_MASCULINE.pak
+³   ³       ³       pl_NEUTER.pak
+³   ³       ³       pt-BR.pak
+³   ³       ³       pt-BR_FEMININE.pak
+³   ³       ³       pt-BR_MASCULINE.pak
+³   ³       ³       pt-BR_NEUTER.pak
+³   ³       ³       pt-PT.pak
+³   ³       ³       pt-PT_FEMININE.pak
+³   ³       ³       pt-PT_MASCULINE.pak
+³   ³       ³       pt-PT_NEUTER.pak
+³   ³       ³       ro.pak
+³   ³       ³       ro_FEMININE.pak
+³   ³       ³       ro_MASCULINE.pak
+³   ³       ³       ro_NEUTER.pak
+³   ³       ³       ru.pak
+³   ³       ³       ru_FEMININE.pak
+³   ³       ³       ru_MASCULINE.pak
+³   ³       ³       ru_NEUTER.pak
+³   ³       ³       sk.pak
+³   ³       ³       sk_FEMININE.pak
+³   ³       ³       sk_MASCULINE.pak
+³   ³       ³       sk_NEUTER.pak
+³   ³       ³       sl.pak
+³   ³       ³       sl_FEMININE.pak
+³   ³       ³       sl_MASCULINE.pak
+³   ³       ³       sl_NEUTER.pak
+³   ³       ³       sr.pak
+³   ³       ³       sr_FEMININE.pak
+³   ³       ³       sr_MASCULINE.pak
+³   ³       ³       sr_NEUTER.pak
+³   ³       ³       sv.pak
+³   ³       ³       sv_FEMININE.pak
+³   ³       ³       sv_MASCULINE.pak
+³   ³       ³       sv_NEUTER.pak
+³   ³       ³       sw.pak
+³   ³       ³       sw_FEMININE.pak
+³   ³       ³       sw_MASCULINE.pak
+³   ³       ³       sw_NEUTER.pak
+³   ³       ³       ta.pak
+³   ³       ³       ta_FEMININE.pak
+³   ³       ³       ta_MASCULINE.pak
+³   ³       ³       ta_NEUTER.pak
+³   ³       ³       te.pak
+³   ³       ³       te_FEMININE.pak
+³   ³       ³       te_MASCULINE.pak
+³   ³       ³       te_NEUTER.pak
+³   ³       ³       th.pak
+³   ³       ³       th_FEMININE.pak
+³   ³       ³       th_MASCULINE.pak
+³   ³       ³       th_NEUTER.pak
+³   ³       ³       tr.pak
+³   ³       ³       tr_FEMININE.pak
+³   ³       ³       tr_MASCULINE.pak
+³   ³       ³       tr_NEUTER.pak
+³   ³       ³       uk.pak
+³   ³       ³       uk_FEMININE.pak
+³   ³       ³       uk_MASCULINE.pak
+³   ³       ³       uk_NEUTER.pak
+³   ³       ³       ur.pak
+³   ³       ³       ur_FEMININE.pak
+³   ³       ³       ur_MASCULINE.pak
+³   ³       ³       ur_NEUTER.pak
+³   ³       ³       vi.pak
+³   ³       ³       vi_FEMININE.pak
+³   ³       ³       vi_MASCULINE.pak
+³   ³       ³       vi_NEUTER.pak
+³   ³       ³       zh-CN.pak
+³   ³       ³       zh-CN_FEMININE.pak
+³   ³       ³       zh-CN_MASCULINE.pak
+³   ³       ³       zh-CN_NEUTER.pak
+³   ³       ³       zh-TW.pak
+³   ³       ³       zh-TW_FEMININE.pak
+³   ³       ³       zh-TW_MASCULINE.pak
+³   ³       ³       zh-TW_NEUTER.pak
+³   ³       ³       
+³   ³       ÃÄÄÄlocalweb
+³   ³       ³   ³   localweb.txt
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄcss
+³   ³       ³   ³   ³   bootstrap-icons.min.css
+³   ³       ³   ³   ³   bootstrap.min (1).css
+³   ³       ³   ³   ³   bootstrap.min (2).css
+³   ³       ³   ³   ³   bootstrap.min.css
+³   ³       ³   ³   ³   bootstrapSandStone.min.css
+³   ³       ³   ³   ³   styles.css
+³   ³       ³   ³   ³   
+³   ³       ³   ³   ÀÄÄÄfonts
+³   ³       ³   ³           bootstrap-icons.woff
+³   ³       ³   ³           bootstrap-icons.woff2
+³   ³       ³   ³           
+³   ³       ³   ÃÄÄÄhtml
+³   ³       ³   ³   ³   index.html
+³   ³       ³   ³   ³   
+³   ³       ³   ³   ÃÄÄÄauth
+³   ³       ³   ³   ³       change_password.html
+³   ³       ³   ³   ³       login.html
+³   ³       ³   ³   ³       security.html
+³   ³       ³   ³   ³       welcome.html
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄbilling
+³   ³       ³   ³   ³       billing_form.html
+³   ³       ³   ³   ³       billing_list.html
+³   ³       ³   ³   ³       bill_search - Copy.html
+³   ³       ³   ³   ³       bill_search.html
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄmasters
+³   ³       ³   ³   ³       brands.html
+³   ³       ³   ³   ³       categories.html
+³   ³       ³   ³   ³       firms.html
+³   ³       ³   ³   ³       products.html
+³   ³       ³   ³   ³       product_models.html
+³   ³       ³   ³   ³       taxes.html
+³   ³       ³   ³   ³       uoms.html
+³   ³       ³   ³   ³       users.html
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄpartials
+³   ³       ³   ³   ³       footer.html
+³   ³       ³   ³   ³       header.html
+³   ³       ³   ³   ³       loader.html
+³   ³       ³   ³   ³       modals.html
+³   ³       ³   ³   ³       sidebar.html
+³   ³       ³   ³   ³       topbar.html
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄreports
+³   ³       ³   ³   ³       reports.html
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄsettings
+³   ³       ³   ³   ³       financial_years.html
+³   ³       ³   ³   ³       settings.html
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÀÄÄÄusers
+³   ³       ³   ³           users.html
+³   ³       ³   ³           
+³   ³       ³   ÃÄÄÄimg
+³   ³       ³   ³       footer-logo.png
+³   ³       ³   ³       iconpng.png
+³   ³       ³   ³       logo.webp
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄjs
+³   ³       ³           api.js
+³   ³       ³           app.js
+³   ³       ³           auth.js
+³   ³       ³           billing.js
+³   ³       ³           bill_search.js
+³   ³       ³           bootstrap.bundle.min.js
+³   ³       ³           brands.js
+³   ³       ³           categories.js
+³   ³       ³           core.js
+³   ³       ³           financial_years.js
+³   ³       ³           firms.js
+³   ³       ³           invoice_edit.js
+³   ³       ³           popper.min.js
+³   ³       ³           products.js
+³   ³       ³           product_models.js
+³   ³       ³           reports.js
+³   ³       ³           security.js
+³   ³       ³           settings.js
+³   ³       ³           shell.js
+³   ³       ³           taxes.js
+³   ³       ³           uoms.js
+³   ³       ³           users.js
+³   ³       ³           _core.js
+³   ³       ³           
+³   ³       ÃÄÄÄnl
+³   ³       ³       PdfiumViewer.resources.dll
+³   ³       ³       
+³   ³       ÀÄÄÄx64
+³   ³               pdfium.dll
+³   ³               SQLite.Interop.dll
+³   ³               
+³   ÀÄÄÄx86
+³       ÀÄÄÄx64
+ÃÄÄÄBrowserHandlers
+³       CustomRequestHandler.cs
+³       
+ÃÄÄÄCustom
+³       Globals.cs
+³       
+ÃÄÄÄData
+³       DbConfig.cs
+³       DbInitializer.cs
+³       
+ÃÄÄÄFonts
+³       MATURASC.TTF
+³       ROCK.TTF
+³       ROCKB.TTF
+³       SCRIPTBL.TTF
+³       
+ÃÄÄÄHelpers
+³       AuditLogger.cs
+³       
+ÃÄÄÄlib
+³   ÀÄÄÄRCWF
+³       ÀÄÄÄ2021.2.615.40
+³               app.manifest
+³               distribution.xml
+³               MediaFoundation.dll
+³               Microsoft.AnalysisServices.AdomdClient.dll
+³               Microsoft.MSXML.dll
+³               Microsoft.Toolkit.Uwp.Notifications.dll
+³               RadControlSpy.dll
+³               System.ValueTuple.dll
+³               Telerik.Documents.SpreadsheetStreaming.dll
+³               Telerik.Documents.SpreadsheetStreaming.xml
+³               Telerik.WinControls.ChartView.dll
+³               Telerik.WinControls.ChartView.XML
+³               Telerik.WinControls.dll
+³               Telerik.WinControls.GridView.dll
+³               Telerik.WinControls.GridView.XML
+³               Telerik.WinControls.PdfViewer.dll
+³               Telerik.WinControls.PdfViewer.XML
+³               Telerik.WinControls.PivotGrid.dll
+³               Telerik.WinControls.PivotGrid.XML
+³               Telerik.WinControls.RadChart.dll
+³               Telerik.WinControls.RadChart.xml
+³               Telerik.WinControls.RadDiagram.dll
+³               Telerik.WinControls.RadDiagram.XML
+³               Telerik.WinControls.RadDock.dll
+³               Telerik.WinControls.RadDock.XML
+³               Telerik.WinControls.RadMap.dll
+³               Telerik.WinControls.RadMap.XML
+³               Telerik.WinControls.RadMarkupEditor.dll
+³               Telerik.WinControls.RadMarkupEditor.XML
+³               Telerik.WinControls.RadSpreadsheet.dll
+³               Telerik.WinControls.RadSpreadsheet.dll.config
+³               Telerik.WinControls.RadSpreadsheet.XML
+³               Telerik.WinControls.RadToastNotification.Design.dll
+³               Telerik.WinControls.RadToastNotification.dll
+³               Telerik.WinControls.RadToastNotification.xml
+³               Telerik.WinControls.RadWebCam.dll
+³               Telerik.WinControls.RadWebCam.XML
+³               Telerik.WinControls.RichTextEditor.dll
+³               Telerik.WinControls.RichTextEditor.XML
+³               Telerik.WinControls.Scheduler.dll
+³               Telerik.WinControls.Scheduler.XML
+³               Telerik.WinControls.SpellChecker.dll
+³               Telerik.WinControls.SpellChecker.XML
+³               Telerik.WinControls.SyntaxEditor.dll
+³               Telerik.WinControls.SyntaxEditor.XML
+³               Telerik.WinControls.Themes.Aqua.dll
+³               Telerik.WinControls.Themes.Breeze.dll
+³               Telerik.WinControls.Themes.Crystal.dll
+³               Telerik.WinControls.Themes.CrystalDark.dll
+³               Telerik.WinControls.Themes.Desert.dll
+³               Telerik.WinControls.Themes.Fluent.dll
+³               Telerik.WinControls.Themes.FluentDark.dll
+³               Telerik.WinControls.Themes.HighContrastBlack.dll
+³               Telerik.WinControls.Themes.Material.dll
+³               Telerik.WinControls.Themes.MaterialBlueGrey.dll
+³               Telerik.WinControls.Themes.MaterialPink.dll
+³               Telerik.WinControls.Themes.MaterialTeal.dll
+³               Telerik.WinControls.Themes.Office2007Black.dll
+³               Telerik.WinControls.Themes.Office2007Silver.dll
+³               Telerik.WinControls.Themes.Office2010Black.dll
+³               Telerik.WinControls.Themes.Office2010Blue.dll
+³               Telerik.WinControls.Themes.Office2010Silver.dll
+³               Telerik.WinControls.Themes.Office2013Dark.dll
+³               Telerik.WinControls.Themes.Office2013Light.dll
+³               Telerik.WinControls.Themes.Office2019.dll
+³               Telerik.WinControls.Themes.TelerikMetro.dll
+³               Telerik.WinControls.Themes.TelerikMetroBlue.dll
+³               Telerik.WinControls.Themes.TelerikMetroTouch.dll
+³               Telerik.WinControls.Themes.VisualStudio2012Dark.dll
+³               Telerik.WinControls.Themes.VisualStudio2012Light.dll
+³               Telerik.WinControls.Themes.Windows7.dll
+³               Telerik.WinControls.Themes.Windows8.dll
+³               Telerik.WinControls.UI.Design.dll
+³               Telerik.WinControls.UI.dll
+³               Telerik.WinControls.UI.XML
+³               Telerik.WinControls.XML
+³               Telerik.Windows.Documents.CMapUtils.dll
+³               Telerik.Windows.Documents.CMapUtils.xml
+³               Telerik.Windows.Documents.Core.dll
+³               Telerik.Windows.Documents.Core.xml
+³               Telerik.Windows.Documents.Fixed.dll
+³               Telerik.Windows.Documents.Fixed.xml
+³               Telerik.Windows.Documents.Flow.dll
+³               Telerik.Windows.Documents.Flow.FormatProviders.Doc.dll
+³               Telerik.Windows.Documents.Flow.FormatProviders.Doc.xml
+³               Telerik.Windows.Documents.Flow.FormatProviders.Pdf.dll
+³               Telerik.Windows.Documents.Flow.FormatProviders.Pdf.xml
+³               Telerik.Windows.Documents.Flow.xml
+³               Telerik.Windows.Documents.Spreadsheet.dll
+³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll
+³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.xml
+³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf.dll
+³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf.xml
+³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Xls.dll
+³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Xls.xml
+³               Telerik.Windows.Documents.Spreadsheet.xml
+³               Telerik.Windows.MediaFoundation.dll
+³               Telerik.Windows.Zip.dll
+³               Telerik.Windows.Zip.xml
+³               TelerikCommon.dll
+³               TelerikData.dll
+³               TelerikData.XML
+³               TelerikExport.dll
+³               TelerikExport.XML
+³               TelerikProviderForGoogleAnalytics.dll
+³               ThemeViewer.exe
+³               ThemeViewer.exe.config
+³               VisualStyleBuilder.Design.dll
+³               VisualStyleBuilder.exe
+³               VisualStyleBuilder.exe.config
+³               
+ÃÄÄÄlocalweb
+³   ³   localweb.txt
+³   ³   
+³   ÃÄÄÄcss
+³   ³   ³   bootstrap-icons.min.css
+³   ³   ³   bootstrap.min (1).css
+³   ³   ³   bootstrap.min (2).css
+³   ³   ³   bootstrap.min.css
+³   ³   ³   bootstrapSandStone.min.css
+³   ³   ³   styles.css
+³   ³   ³   
+³   ³   ÀÄÄÄfonts
+³   ³           bootstrap-icons.woff
+³   ³           bootstrap-icons.woff2
+³   ³           
+³   ÃÄÄÄhtml
+³   ³   ³   index.html
+³   ³   ³   
+³   ³   ÃÄÄÄauth
+³   ³   ³       change_password.html
+³   ³   ³       login.html
+³   ³   ³       security.html
+³   ³   ³       welcome.html
+³   ³   ³       
+³   ³   ÃÄÄÄbilling
+³   ³   ³       billing_form.html
+³   ³   ³       billing_list.html
+³   ³   ³       bill_search - Copy.html
+³   ³   ³       bill_search.html
+³   ³   ³       invoice_edit.html
+³   ³   ³       
+³   ³   ÃÄÄÄmasters
+³   ³   ³       brands.html
+³   ³   ³       categories.html
+³   ³   ³       firms.html
+³   ³   ³       products.html
+³   ³   ³       product_models.html
+³   ³   ³       taxes.html
+³   ³   ³       uoms.html
+³   ³   ³       users.html
+³   ³   ³       
+³   ³   ÃÄÄÄpartials
+³   ³   ³       footer.html
+³   ³   ³       header.html
+³   ³   ³       loader.html
+³   ³   ³       modals.html
+³   ³   ³       sidebar.html
+³   ³   ³       topbar.html
+³   ³   ³       
+³   ³   ÃÄÄÄreports
+³   ³   ³       reports.html
+³   ³   ³       
+³   ³   ÃÄÄÄsettings
+³   ³   ³       financial_years.html
+³   ³   ³       settings.html
+³   ³   ³       
+³   ³   ÀÄÄÄusers
+³   ³           users.html
+³   ³           
+³   ÃÄÄÄimg
+³   ³       footer-logo.png
+³   ³       iconpng.png
+³   ³       logo.webp
+³   ³       
+³   ÀÄÄÄjs
+³           api.js
+³           app.js
+³           auth.js
+³           billing.js
+³           bill_search.js
+³           bootstrap.bundle.min.js
+³           brands.js
+³           categories.js
+³           core.js
+³           financial_years.js
+³           firms.js
+³           invoice_edit.js
+³           popper.min.js
+³           products.js
+³           product_models.js
+³           reports.js
+³           security.js
+³           settings.js
+³           shell.js
+³           taxes.js
+³           uoms.js
+³           users.js
+³           _core.js
+³           
+ÃÄÄÄobj
+³   ÀÄÄÄx64
+³       ÃÄÄÄDebug
+³       ³   ³   .NETFramework,Version=v4.7.2.AssemblyAttributes.cs
+³       ³   ³   DesignTimeResolveAssemblyReferencesInput.cache
+³       ³   ³   Swiftbill.exe
+³       ³   ³   swiftbill.exe.licenses
+³       ³   ³   Swiftbill.pdb
+³       ³   ³   Swift_Bill.csproj.AssemblyReference.cache
+³       ³   ³   Swift_Bill.csproj.CopyComplete
+³       ³   ³   Swift_Bill.csproj.CoreCompileInputs.cache
+³       ³   ³   Swift_Bill.csproj.FileListAbsolute.txt
+³       ³   ³   Swift_Bill.csproj.GenerateResource.cache
+³       ³   ³   Swift_Bill.exe
+³       ³   ³   swift_bill.exe.licenses
+³       ³   ³   Swift_Bill.MainForm.resources
+³       ³   ³   Swift_Bill.pdb
+³       ³   ³   Swift_Bill.Properties.Resources.resources
+³       ³   ³   
+³       ³   ÀÄÄÄTempPE
+³       ÃÄÄÄRelease
+³       ³   ³   .NETFramework,Version=v4.7.2.AssemblyAttributes.cs
+³       ³   ³   DesignTimeResolveAssemblyReferences.cache
+³       ³   ³   DesignTimeResolveAssemblyReferencesInput.cache
+³       ³   ³   Swiftbill.exe
+³       ³   ³   swiftbill.exe.licenses
+³       ³   ³   Swiftbill.pdb
+³       ³   ³   Swift_Bill.csproj.AssemblyReference.cache
+³       ³   ³   Swift_Bill.csproj.CopyComplete
+³       ³   ³   Swift_Bill.csproj.CoreCompileInputs.cache
+³       ³   ³   Swift_Bill.csproj.FileListAbsolute.txt
+³       ³   ³   Swift_Bill.csproj.GenerateResource.cache
+³       ³   ³   Swift_Bill.MainForm.resources
+³       ³   ³   Swift_Bill.Properties.Resources.resources
+³       ³   ³   
+³       ³   ÀÄÄÄTempPE
+³       ÀÄÄÄx64
+³           ³   .NETFramework,Version=v4.7.2.AssemblyAttributes.cs
+³           ³   DesignTimeResolveAssemblyReferencesInput.cache
+³           ³   Swiftbill.exe
+³           ³   swiftbill.exe.licenses
+³           ³   Swiftbill.pdb
+³           ³   Swift_Bill.csproj.AssemblyReference.cache
+³           ³   Swift_Bill.csproj.CopyComplete
+³           ³   Swift_Bill.csproj.CoreCompileInputs.cache
+³           ³   Swift_Bill.csproj.FileListAbsolute.txt
+³           ³   Swift_Bill.csproj.GenerateResource.cache
+³           ³   Swift_Bill.MainForm.resources
+³           ³   Swift_Bill.Properties.Resources.resources
+³           ³   
+³           ÀÄÄÄTempPE
+ÃÄÄÄpackages
+³   ÃÄÄÄBouncyCastle.1.8.9
+³   ³   ³   .signature.p7s
+³   ³   ³   BouncyCastle.1.8.9.nupkg
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÀÄÄÄlib
+³   ³           BouncyCastle.Crypto.dll
+³   ³           
+³   ÃÄÄÄBouncyCastle.Cryptography.2.6.2
+³   ³   ³   .signature.p7s
+³   ³   ³   BouncyCastle.Cryptography.2.6.2.nupkg
+³   ³   ³   LICENSE.md
+³   ³   ³   packageIcon.png
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÀÄÄÄlib
+³   ³       ÃÄÄÄnet461
+³   ³       ³       BouncyCastle.Cryptography.dll
+³   ³       ³       BouncyCastle.Cryptography.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet6.0
+³   ³       ³       BouncyCastle.Cryptography.dll
+³   ³       ³       BouncyCastle.Cryptography.xml
+³   ³       ³       
+³   ³       ÀÄÄÄnetstandard2.0
+³   ³               BouncyCastle.Cryptography.dll
+³   ³               BouncyCastle.Cryptography.xml
+³   ³               
+³   ÃÄÄÄCefSharp.Common.146.0.100
+³   ³   ³   .signature.p7s
+³   ³   ³   CefSharp.Common.146.0.100.nupkg
+³   ³   ³   LICENSE
+³   ³   ³   
+³   ³   ÃÄÄÄbuild
+³   ³   ³       app.config.x64.transform
+³   ³   ³       app.config.x86.transform
+³   ³   ³       CefSharp.Common.props
+³   ³   ³       CefSharp.Common.targets
+³   ³   ³       
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³       CefSharp.Common.props
+³   ³   ³       CefSharp.Common.targets
+³   ³   ³       
+³   ³   ÃÄÄÄCefSharp
+³   ³   ³   ÃÄÄÄx64
+³   ³   ³   ³       CefSharp.BrowserSubprocess.Core.dll
+³   ³   ³   ³       CefSharp.BrowserSubprocess.Core.pdb
+³   ³   ³   ³       CefSharp.BrowserSubprocess.exe
+³   ³   ³   ³       CefSharp.BrowserSubprocess.pdb
+³   ³   ³   ³       CefSharp.Core.Runtime.dll
+³   ³   ³   ³       CefSharp.Core.Runtime.pdb
+³   ³   ³   ³       CefSharp.Core.Runtime.xml
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄx86
+³   ³   ³           CefSharp.BrowserSubprocess.Core.dll
+³   ³   ³           CefSharp.BrowserSubprocess.Core.pdb
+³   ³   ³           CefSharp.BrowserSubprocess.exe
+³   ³   ³           CefSharp.BrowserSubprocess.pdb
+³   ³   ³           CefSharp.Core.Runtime.dll
+³   ³   ³           CefSharp.Core.Runtime.pdb
+³   ³   ³           CefSharp.Core.Runtime.xml
+³   ³   ³           
+³   ³   ÃÄÄÄlib
+³   ³   ³   ÀÄÄÄnet462
+³   ³   ³           CefSharp.Core.dll
+³   ³   ³           CefSharp.Core.pdb
+³   ³   ³           CefSharp.Core.XML
+³   ³   ³           CefSharp.dll
+³   ³   ³           CefSharp.pdb
+³   ³   ³           CefSharp.XML
+³   ³   ³           
+³   ³   ÀÄÄÄsrc
+³   ³       ÃÄÄÄCefSharp
+³   ³       ³   ³   AcceleratedPaintInfo.cs
+³   ³       ³   ³   AsyncExtensions.cs
+³   ³       ³   ³   BindingOptions.cs
+³   ³       ³   ³   CefCustomScheme.cs
+³   ³       ³   ³   CefLibraryHandle.cs
+³   ³       ³   ³   CefRuntime.cs
+³   ³       ³   ³   CefSharpSettings.cs
+³   ³       ³   ³   Cookie.cs
+³   ³       ³   ³   DefaultApp.cs
+³   ³       ³   ³   DependencyChecker.cs
+³   ³       ³   ³   DomNode.cs
+³   ³       ³   ³   DownloadItem.cs
+³   ³       ³   ³   IApp.cs
+³   ³       ³   ³   IBrowser.cs
+³   ³       ³   ³   IBrowserHost.cs
+³   ³       ³   ³   IBrowserSettings.cs
+³   ³       ³   ³   IChromiumWebBrowserBase.cs
+³   ³       ³   ³   IContextMenuParams.cs
+³   ³       ³   ³   ICookieManager.cs
+³   ³       ³   ³   IDomNode.cs
+³   ³       ³   ³   IDragData.cs
+³   ³       ³   ³   IFrame.cs
+³   ³       ³   ³   IImage.cs
+³   ³       ³   ³   IJavascriptObjectRepository.cs
+³   ³       ³   ³   IMenuModel.cs
+³   ³       ³   ³   IPopupFeatures.cs
+³   ³       ³   ³   IPostData.cs
+³   ³       ³   ³   IPostDataElement.cs
+³   ³       ³   ³   IRegistration.cs
+³   ³       ³   ³   IRequest.cs
+³   ³       ³   ³   IRequestContext.cs
+³   ³       ³   ³   IResourceRequestHandlerFactory.cs
+³   ³       ³   ³   IResponse.cs
+³   ³       ³   ³   IResponseFilter.cs
+³   ³       ³   ³   ISchemeRegistrar.cs
+³   ³       ³   ³   ISslInfo.cs
+³   ³       ³   ³   IUrlRequest.cs
+³   ³       ³   ³   IUrlRequestClient.cs
+³   ³       ³   ³   IValue.cs
+³   ³       ³   ³   IWebBrowser.cs
+³   ³       ³   ³   IWindowInfo.cs
+³   ³       ³   ³   JavascriptException.cs
+³   ³       ³   ³   JavascriptIgnoreAttribute.cs
+³   ³       ³   ³   JavascriptResponse.cs
+³   ³       ³   ³   JavascriptStackFrame.cs
+³   ³       ³   ³   LoadUrlAsyncResponse.cs
+³   ³       ³   ³   NavigationEntry.cs
+³   ³       ³   ³   PdfPrintSettings.cs
+³   ³       ³   ³   PostDataExtensions.cs
+³   ³       ³   ³   ProxyOptions.cs
+³   ³       ³   ³   RequestContextExtensions.cs
+³   ³       ³   ³   ResourceHandler.cs
+³   ³       ³   ³   ResourceRequestHandlerFactory.cs
+³   ³       ³   ³   ResourceRequestHandlerFactoryItem.cs
+³   ³       ³   ³   SslStatus.cs
+³   ³       ³   ³   UrlParts.cs
+³   ³       ³   ³   UrlRequestClient.cs
+³   ³       ³   ³   WaitForNavigationAsyncResponse.cs
+³   ³       ³   ³   WaitForSelectorAsyncResponse.cs
+³   ³       ³   ³   WebBrowserExtensions.cs
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄCallback
+³   ³       ³   ³       IAuthCallback.cs
+³   ³       ³   ³       IBeforeDownloadCallback.cs
+³   ³       ³   ³       ICallback.cs
+³   ³       ³   ³       ICompletionCallback.cs
+³   ³       ³   ³       IDeleteCookiesCallback.cs
+³   ³       ³   ³       IDevToolsMessageObserver.cs
+³   ³       ³   ³       IDownloadItemCallback.cs
+³   ³       ³   ³       IFileDialogCallback.cs
+³   ³       ³   ³       IJavascriptCallback.cs
+³   ³       ³   ³       IJsDialogCallback.cs
+³   ³       ³   ³       IMediaAccessCallback.cs
+³   ³       ³   ³       IPermissionPromptCallback.cs
+³   ³       ³   ³       IPrintToPdfCallback.cs
+³   ³       ³   ³       IRequestCallback.cs
+³   ³       ³   ³       IResolveCallback.cs
+³   ³       ³   ³       IResourceReadCallback.cs
+³   ³       ³   ³       IResourceSkipCallback.cs
+³   ³       ³   ³       IRunContextMenuCallback.cs
+³   ³       ³   ³       IRunFileDialogCallback.cs
+³   ³       ³   ³       ISelectClientCertificateCallback.cs
+³   ³       ³   ³       ISetCookieCallback.cs
+³   ³       ³   ³       NoOpCompletionCallback.cs
+³   ³       ³   ³       TaskCompletionCallback.cs
+³   ³       ³   ³       TaskDeleteCookiesCallback.cs
+³   ³       ³   ³       TaskPrintToPdfCallback.cs
+³   ³       ³   ³       TaskResolveCallback.cs
+³   ³       ³   ³       TaskSetCookieCallback.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄEnums
+³   ³       ³   ³       AlphaType.cs
+³   ³       ³   ³       CefErrorCode.cs
+³   ³       ³   ³       CefEventFlags.cs
+³   ³       ³   ³       CefFileDialogMode.cs
+³   ³       ³   ³       CefFocusSource.cs
+³   ³       ³   ³       CefJsDialogType.cs
+³   ³       ³   ³       CefMenuCommand.cs
+³   ³       ³   ³       CefPdfPrintMarginType.cs
+³   ³       ³   ³       CefReturnValue.cs
+³   ³       ³   ³       CefRuntimeStyle.cs
+³   ³       ³   ³       CefState.cs
+³   ³       ³   ³       CefTerminationStatus.cs
+³   ³       ³   ³       CefThreadIds.cs
+³   ³       ³   ³       CertStatus.cs
+³   ³       ³   ³       ChannelLayout.cs
+³   ³       ³   ³       ColorType.cs
+³   ³       ³   ³       CompositionUnderlineStyle.cs
+³   ³       ³   ³       ContentSettingTypes.cs
+³   ³       ³   ³       ContentSettingValues.cs
+³   ³       ³   ³       ContextMenuEditState.cs
+³   ³       ³   ³       ContextMenuMediaState.cs
+³   ³       ³   ³       ContextMenuMediaType.cs
+³   ³       ³   ³       ContextMenuType.cs
+³   ³       ³   ³       CookiePriority.cs
+³   ³       ³   ³       CookieSameSite.cs
+³   ³       ³   ³       CursorType.cs
+³   ³       ³   ³       DragOperationsMask.cs
+³   ³       ³   ³       FilterStatus.cs
+³   ³       ³   ³       KeyEventType.cs
+³   ³       ³   ³       KeyType.cs
+³   ³       ³   ³       LogSeverity.cs
+³   ³       ³   ³       MediaAccessPermissionType.cs
+³   ³       ³   ³       MenuItemType.cs
+³   ³       ³   ³       MouseButtonType.cs
+³   ³       ³   ³       PaintElementType.cs
+³   ³       ³   ³       PermissionRequestResult.cs
+³   ³       ³   ³       PermissionRequestType.cs
+³   ³       ³   ³       PointerType.cs
+³   ³       ³   ³       PostDataElementType.cs
+³   ³       ³   ³       ReferrerPolicy.cs
+³   ³       ³   ³       ResourceType.cs
+³   ³       ³   ³       ResultCode.cs
+³   ³       ³   ³       SchemeOptions.cs
+³   ³       ³   ³       SslContentStatus.cs
+³   ³       ³   ³       SslVersion.cs
+³   ³       ³   ³       TextInputMode.cs
+³   ³       ³   ³       TouchEventType.cs
+³   ³       ³   ³       TransitionType.cs
+³   ³       ³   ³       UrlRequestFlags.cs
+³   ³       ³   ³       UrlRequestStatus.cs
+³   ³       ³   ³       ValueType.cs
+³   ³       ³   ³       WindowOpenDisposition.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄEvent
+³   ³       ³   ³       AddressChangedEventArgs.cs
+³   ³       ³   ³       ConsoleMessageEventArgs.cs
+³   ³       ³   ³       FrameLoadEndEventArgs.cs
+³   ³       ³   ³       FrameLoadStartEventArgs.cs
+³   ³       ³   ³       JavascriptBindingCompleteEventArgs.cs
+³   ³       ³   ³       JavascriptBindingEventArgs.cs
+³   ³       ³   ³       JavascriptBindingMultipleCompleteEventArgs.cs
+³   ³       ³   ³       JavascriptMessageReceivedEventArgs.cs
+³   ³       ³   ³       LoadErrorEventArgs.cs
+³   ³       ³   ³       LoadingStateChangedEventArgs.cs
+³   ³       ³   ³       StatusMessageEventHandler.cs
+³   ³       ³   ³       TitleChangedEventArgs.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄHandler
+³   ³       ³   ³       AccessibilityHandler.cs
+³   ³       ³   ³       AudioHandler.cs
+³   ³       ³   ³       BrowserProcessHandler.cs
+³   ³       ³   ³       ContextMenuHandler.cs
+³   ³       ³   ³       CookieAccessFilter.cs
+³   ³       ³   ³       DialogHandler.cs
+³   ³       ³   ³       DisplayHandler.cs
+³   ³       ³   ³       DownloadHandler.cs
+³   ³       ³   ³       DragHandler .cs
+³   ³       ³   ³       FindHandler.cs
+³   ³       ³   ³       FocusHandler.cs
+³   ³       ³   ³       FrameHandler.cs
+³   ³       ³   ³       IAccessibilityHandler.cs
+³   ³       ³   ³       IAudioHandler.cs
+³   ³       ³   ³       IBrowserProcessHandler.cs
+³   ³       ³   ³       IContextMenuHandler.cs
+³   ³       ³   ³       ICookieAccessFilter.cs
+³   ³       ³   ³       IDialogHandler.cs
+³   ³       ³   ³       IDisplayHandler.cs
+³   ³       ³   ³       IDownloadHandler.cs
+³   ³       ³   ³       IDragHandler.cs
+³   ³       ³   ³       IFindHandler.cs
+³   ³       ³   ³       IFocusHandler.cs
+³   ³       ³   ³       IFrameHandler.cs
+³   ³       ³   ³       IJsDialogHandler.cs
+³   ³       ³   ³       IKeyboardHandler.cs
+³   ³       ³   ³       ILifeSpanHandler.cs
+³   ³       ³   ³       ILoadHandler.cs
+³   ³       ³   ³       IPermissionHandler.cs
+³   ³       ³   ³       IRenderProcessMessageHandler.cs
+³   ³       ³   ³       IRequestContextHandler.cs
+³   ³       ³   ³       IRequestHandler.cs
+³   ³       ³   ³       IResourceHandler.cs
+³   ³       ³   ³       IResourceRequestHandler.cs
+³   ³       ³   ³       JsDialogHandler.cs
+³   ³       ³   ³       KeyboardHandler.cs
+³   ³       ³   ³       LifeSpanHandler.cs
+³   ³       ³   ³       LoadHandler.cs
+³   ³       ³   ³       PermissionHandler.cs
+³   ³       ³   ³       RequestContextHandler.cs
+³   ³       ³   ³       RequestHandler.cs
+³   ³       ³   ³       ResourceRequestHandler.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄInternals
+³   ³       ³   ³   ³   BaseTimeConverter.cs
+³   ³       ³   ³   ³   BrowserRefCounter.cs
+³   ³       ³   ³   ³   ByteArrayResourceHandler.cs
+³   ³       ³   ³   ³   CefSharpArguments.cs
+³   ³       ³   ³   ³   CefThread.cs
+³   ³       ³   ³   ³   CefTimeUtils.cs
+³   ³       ³   ³   ³   CommandLineArgDictionary.cs
+³   ³       ³   ³   ³   CommandLineArgsParser.cs
+³   ³       ³   ³   ³   ConcurrentMethodRunnerQueue.cs
+³   ³       ³   ³   ³   CookieManagerDecorator.cs
+³   ³       ³   ³   ³   FileResourceHandler.cs
+³   ³       ³   ³   ³   FramePendingTaskRepository.cs
+³   ³       ³   ³   ³   FreezableBase.cs
+³   ³       ³   ³   ³   GlobalContextInitialized.cs
+³   ³       ³   ³   ³   HeaderNameValueCollection.cs
+³   ³       ³   ³   ³   IBaseTimeConverter.cs
+³   ³       ³   ³   ³   IBrowserAdapter.cs
+³   ³       ³   ³   ³   IBrowserRefCounter.cs
+³   ³       ³   ³   ³   IJavascriptCallbackFactory.cs
+³   ³       ³   ³   ³   IJavascriptObjectRepositoryInternal.cs
+³   ³       ³   ³   ³   IMethodRunnerQueue.cs
+³   ³       ³   ³   ³   InitializeAsyncBrowserProcessHandler.cs
+³   ³       ³   ³   ³   InMemoryResourceRequestHandler.cs
+³   ³       ³   ³   ³   IntPtrExtensions.cs
+³   ³       ³   ³   ³   IRenderWebBrowser.cs
+³   ³       ³   ³   ³   ITaskScheduler.cs
+³   ³       ³   ³   ³   IWebBrowserInternal.cs
+³   ³       ³   ³   ³   JavascriptCallback.cs
+³   ³       ³   ³   ³   JavascriptMethod.cs
+³   ³       ³   ³   ³   JavascriptObject.cs
+³   ³       ³   ³   ³   JavascriptObjectRepository.cs
+³   ³       ³   ³   ³   JavascriptProperty.cs
+³   ³       ³   ³   ³   MethodInvocation.cs
+³   ³       ³   ³   ³   MethodInvocationCompleteArgs.cs
+³   ³       ³   ³   ³   MethodInvocationResult.cs
+³   ³       ³   ³   ³   MethodParameter.cs
+³   ³       ³   ³   ³   MethodRunnerQueue.cs
+³   ³       ³   ³   ³   MimeTypeMapping.cs
+³   ³       ³   ³   ³   NoFocusHandler.cs
+³   ³       ³   ³   ³   NoOpBrowserRefCounter.cs
+³   ³       ³   ³   ³   ParentProcessMonitor.cs
+³   ³       ³   ³   ³   PathCheck.cs
+³   ³       ³   ³   ³   PendingTaskRepository.cs
+³   ³       ³   ³   ³   ReflectionUtils.cs
+³   ³       ³   ³   ³   RenderprocessClientFactory.cs
+³   ³       ³   ³   ³   StringCheck.cs
+³   ³       ³   ³   ³   TaskExtensions.cs
+³   ³       ³   ³   ³   TaskTimeoutExtensions.cs
+³   ³       ³   ³   ³   TryCallMethodResult.cs
+³   ³       ³   ³   ³   
+³   ³       ³   ³   ÃÄÄÄJson
+³   ³       ³   ³   ³       JsonEnumConverter.cs
+³   ³       ³   ³   ³       JsonEnumConverterFactory.cs
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄPartial
+³   ³       ³   ³   ³       ChromiumWebBrowser.Partial.cs
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÃÄÄÄTasks
+³   ³       ³   ³   ³       LimitedConcurrencyLevelTaskScheduler.cs
+³   ³       ³   ³   ³       SyncContextTaskCompletionSource.cs
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÀÄÄÄWcf
+³   ³       ³   ³           BrowserProcessResponse.cs
+³   ³       ³   ³           BrowserProcessService.cs
+³   ³       ³   ³           BrowserProcessServiceHost.cs
+³   ³       ³   ³           IBrowserProcess.cs
+³   ³       ³   ³           JavascriptCallbackEndpointBehavior.cs
+³   ³       ³   ³           JavascriptCallbackSurrogate.cs
+³   ³       ³   ³           WcfExtensions.cs
+³   ³       ³   ³           
+³   ³       ³   ÃÄÄÄJavascriptBinding
+³   ³       ³   ³       CamelCaseJavascriptNameConverter.cs
+³   ³       ³   ³       IJavascriptNameConverter.cs
+³   ³       ³   ³       JavascriptBindingExtensions.cs
+³   ³       ³   ³       JavascriptBindingSettings.cs
+³   ³       ³   ³       LegacyCamelCaseJavascriptNameConverter.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄLagacy
+³   ³       ³   ³       ResourceHandler.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄModelBinding
+³   ³       ³   ³       BindingMemberInfo.cs
+³   ³       ³   ³       DefaultBinder.cs
+³   ³       ³   ³       IAsyncMethodInterceptor.cs
+³   ³       ³   ³       IBinder.cs
+³   ³       ³   ³       IMethodInterceptor.cs
+³   ³       ³   ³       IPropertyInterceptor.cs
+³   ³       ³   ³       ModelBindingExtensions.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄobj
+³   ³       ³   ³   ÀÄÄÄRelease
+³   ³       ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+³   ³       ³   ³           
+³   ³       ³   ÃÄÄÄPreferences
+³   ³       ³   ³       SetPreferenceResponse.cs
+³   ³       ³   ³       SetProxyResponse.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄProperties
+³   ³       ³   ³       AssemblyInfo.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄRenderProcess
+³   ³       ³   ³       IRenderProcessHandler.cs
+³   ³       ³   ³       IV8Context.cs
+³   ³       ³   ³       V8Exception.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄResponseFilter
+³   ³       ³   ³       StreamResponseFilter.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄSchemeHandler
+³   ³       ³   ³       FolderSchemeHandlerFactory.cs
+³   ³       ³   ³       ISchemeHandlerFactory.cs
+³   ³       ³   ³       OwinResourceHandler.cs
+³   ³       ³   ³       OwinSchemeHandlerFactory.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄStructs
+³   ³       ³   ³       AudioParamaters.cs
+³   ³       ³   ³       CompositionUnderline.cs
+³   ³       ³   ³       CursorInfo.cs
+³   ³       ³   ³       DomRect.cs
+³   ³       ³   ³       DraggableRegion.cs
+³   ³       ³   ³       KeyEvent.cs
+³   ³       ³   ³       MouseEvent.cs
+³   ³       ³   ³       Point.cs
+³   ³       ³   ³       Range.cs
+³   ³       ³   ³       Rect.cs
+³   ³       ³   ³       ResolveCallbackResult.cs
+³   ³       ³   ³       ScreenInfo.cs
+³   ³       ³   ³       Size.cs
+³   ³       ³   ³       TouchEvent.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄVisitor
+³   ³       ³   ³       ICookieVisitor.cs
+³   ³       ³   ³       INavigationEntryVisitor.cs
+³   ³       ³   ³       IStringVisitor.cs
+³   ³       ³   ³       TaskCookieVisitor.cs
+³   ³       ³   ³       TaskNavigationEntryVisitor.cs
+³   ³       ³   ³       TaskStringVisitor.cs
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄWeb
+³   ³       ³           HtmlString.cs
+³   ³       ³           JsonString.cs
+³   ³       ³           
+³   ³       ÃÄÄÄCefSharp.BrowserSubprocess
+³   ³       ³   ³   Program.cs
+³   ³       ³   ³   Program.netcore.cs
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄobj
+³   ³       ³   ³   ÃÄÄÄx64
+³   ³       ³   ³   ³   ÀÄÄÄRelease
+³   ³       ³   ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+³   ³       ³   ³   ³           
+³   ³       ³   ³   ÀÄÄÄx86
+³   ³       ³   ³       ÀÄÄÄRelease
+³   ³       ³   ³               .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+³   ³       ³   ³               
+³   ³       ³   ÀÄÄÄProperties
+³   ³       ³           AssemblyInfo.cs
+³   ³       ³           
+³   ³       ÃÄÄÄCefSharp.BrowserSubprocess.Core
+³   ³       ³   ³   AssemblyInfo.cpp
+³   ³       ³   ³   BindObjectAsyncHandler.h
+³   ³       ³   ³   BrowserSubprocessExecutable.h
+³   ³       ³   ³   Cef.h
+³   ³       ³   ³   CefAppUnmanagedWrapper.cpp
+³   ³       ³   ³   CefAppUnmanagedWrapper.h
+³   ³       ³   ³   CefBrowserWrapper.h
+³   ³       ³   ³   JavascriptBindingSettings.h
+³   ³       ³   ³   JavascriptCallbackRegistry.cpp
+³   ³       ³   ³   JavascriptCallbackRegistry.h
+³   ³       ³   ³   JavascriptCallbackWrapper.h
+³   ³       ³   ³   JavascriptMethodHandler.cpp
+³   ³       ³   ³   JavascriptMethodHandler.h
+³   ³       ³   ³   JavascriptMethodWrapper.cpp
+³   ³       ³   ³   JavascriptMethodWrapper.h
+³   ³       ³   ³   JavascriptObjectWrapper.cpp
+³   ³       ³   ³   JavascriptObjectWrapper.h
+³   ³       ³   ³   JavascriptPostMessageHandler.h
+³   ³       ³   ³   JavascriptPromiseHandler.h
+³   ³       ³   ³   JavascriptPromiseResolverCatch.h
+³   ³       ³   ³   JavascriptPromiseResolverThen.h
+³   ³       ³   ³   JavascriptPropertyHandler.h
+³   ³       ³   ³   JavascriptPropertyWrapper.cpp
+³   ³       ³   ³   JavascriptPropertyWrapper.h
+³   ³       ³   ³   JavascriptRootObjectWrapper.cpp
+³   ³       ³   ³   JavascriptRootObjectWrapper.h
+³   ³       ³   ³   RegisterBoundObjectHandler.h
+³   ³       ³   ³   RegisterBoundObjectRegistry.h
+³   ³       ³   ³   resource.h
+³   ³       ³   ³   Stdafx.cpp
+³   ³       ³   ³   Stdafx.h
+³   ³       ³   ³   SubProcess.h
+³   ³       ³   ³   SubProcessApp.h
+³   ³       ³   ³   TypeUtils.cpp
+³   ³       ³   ³   TypeUtils.h
+³   ³       ³   ³   vcclr_local.h
+³   ³       ³   ³   WcfBrowserSubprocessExecutable.h
+³   ³       ³   ³   WcfEnabledSubProcess.cpp
+³   ³       ³   ³   WcfEnabledSubProcess.h
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄAsync
+³   ³       ³   ³       JavascriptAsyncMethodCallback.cpp
+³   ³       ³   ³       JavascriptAsyncMethodCallback.h
+³   ³       ³   ³       JavascriptAsyncMethodHandler.cpp
+³   ³       ³   ³       JavascriptAsyncMethodHandler.h
+³   ³       ³   ³       JavascriptAsyncMethodWrapper.cpp
+³   ³       ³   ³       JavascriptAsyncMethodWrapper.h
+³   ³       ³   ³       JavascriptAsyncObjectWrapper.cpp
+³   ³       ³   ³       JavascriptAsyncObjectWrapper.h
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄobj
+³   ³       ³   ³   ÃÄÄÄWin32
+³   ³       ³   ³   ³   ÀÄÄÄRelease
+³   ³       ³   ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+³   ³       ³   ³   ³           
+³   ³       ³   ³   ÀÄÄÄx64
+³   ³       ³   ³       ÀÄÄÄRelease
+³   ³       ³   ³               .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+³   ³       ³   ³               
+³   ³       ³   ÃÄÄÄSerialization
+³   ³       ³   ³       JsObjectsSerialization.cpp
+³   ³       ³   ³       JsObjectsSerialization.h
+³   ³       ³   ³       V8Serialization.cpp
+³   ³       ³   ³       V8Serialization.h
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄWrapper
+³   ³       ³           Browser.cpp
+³   ³       ³           Browser.h
+³   ³       ³           Frame.cpp
+³   ³       ³           Frame.h
+³   ³       ³           V8Context.h
+³   ³       ³           
+³   ³       ÃÄÄÄCefSharp.Core
+³   ³       ³   ³   BrowserSettings.cs
+³   ³       ³   ³   BrowserSettings.netcore.cs
+³   ³       ³   ³   Cef.cs
+³   ³       ³   ³   CefSettingsBase.cs
+³   ³       ³   ³   DevToolsExtensions.cs
+³   ³       ³   ³   DragData.cs
+³   ³       ³   ³   Initializer.cs
+³   ³       ³   ³   ManagedCefBrowserAdapter.cs
+³   ³       ³   ³   ModuleInitializerAttribute.cs
+³   ³       ³   ³   NativeMethodWrapper.cs
+³   ³       ³   ³   ObjectFactory.cs
+³   ³       ³   ³   PostData.cs
+³   ³       ³   ³   PostData.netcore.cs
+³   ³       ³   ³   PostDataElement.cs
+³   ³       ³   ³   PostDataElement.netcore.cs
+³   ³       ³   ³   Request.cs
+³   ³       ³   ³   Request.netcore.cs
+³   ³       ³   ³   RequestContext.cs
+³   ³       ³   ³   RequestContext.netcore.cs
+³   ³       ³   ³   RequestContextBuilder.cs
+³   ³       ³   ³   RequestContextSettings.cs
+³   ³       ³   ³   UrlRequest.cs
+³   ³       ³   ³   UrlRequest.netcore.cs
+³   ³       ³   ³   WebBrowserExtensionsEx.cs
+³   ³       ³   ³   WindowInfo.cs
+³   ³       ³   ³   WindowInfo.netcore.cs
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄBrowserSubprocess
+³   ³       ³   ³       SelfHost.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄDevTools
+³   ³       ³   ³       DevToolsClient.cs
+³   ³       ³   ³       DevToolsClient.Generated.cs
+³   ³       ³   ³       DevToolsClient.Generated.netcore.cs
+³   ³       ³   ³       DevToolsClient.Partial.cs
+³   ³       ³   ³       DevToolsClientException.cs
+³   ³       ³   ³       DevToolsDomainBase.cs
+³   ³       ³   ³       DevToolsDomainEntityBase.cs
+³   ³       ³   ³       DevToolsDomainErrorResponse.cs
+³   ³       ³   ³       DevToolsDomainEventArgsBase.cs
+³   ³       ³   ³       DevToolsDomainResponseBase.cs
+³   ³       ³   ³       DevToolsErrorEventArgs.cs
+³   ³       ³   ³       DevToolsEventArgs.cs
+³   ³       ³   ³       DevToolsMethodResponse.cs
+³   ³       ³   ³       DevToolsMethodResponseContext.cs
+³   ³       ³   ³       EventProxy.cs
+³   ³       ³   ³       Headers.cs
+³   ³       ³   ³       IDevToolsClient.cs
+³   ³       ³   ³       IEventProxy.cs
+³   ³       ³   ³       MemoryDumpConfig.cs
+³   ³       ³   ³       TargetFilter.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄFluent
+³   ³       ³   ³       DownloadHandler.cs
+³   ³       ³   ³       DownloadHandlerBuilder.cs
+³   ³       ³   ³       UrlRequestClient.cs
+³   ³       ³   ³       UrlRequestClientBuilder.cs
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄobj
+³   ³       ³   ³   ÀÄÄÄRelease
+³   ³       ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+³   ³       ³   ³           
+³   ³       ³   ÀÄÄÄProperties
+³   ³       ³           AssemblyInfo.cs
+³   ³       ³           
+³   ³       ÀÄÄÄCefSharp.Core.Runtime
+³   ³           ³   AssemblyInfo.cpp
+³   ³           ³   BrowserSettings.h
+³   ³           ³   Cef.h
+³   ³           ³   CefSettingsBase.h
+³   ³           ³   CookieManager.cpp
+³   ³           ³   CookieManager.h
+³   ³           ³   DragData.h
+³   ³           ³   ManagedCefBrowserAdapter.cpp
+³   ³           ³   ManagedCefBrowserAdapter.h
+³   ³           ³   NativeMethodWrapper.cpp
+³   ³           ³   NativeMethodWrapper.h
+³   ³           ³   PopupFeatures.h
+³   ³           ³   PostData.h
+³   ³           ³   PostDataElement.h
+³   ³           ³   Request.cpp
+³   ³           ³   Request.h
+³   ³           ³   RequestContext.cpp
+³   ³           ³   RequestContext.h
+³   ³           ³   RequestContextSettings.h
+³   ³           ³   resource.h
+³   ³           ³   Stdafx.cpp
+³   ³           ³   Stdafx.h
+³   ³           ³   UrlRequest.cpp
+³   ³           ³   UrlRequest.h
+³   ³           ³   vcclr_local.h
+³   ³           ³   WindowInfo.h
+³   ³           ³   
+³   ³           ÃÄÄÄInternals
+³   ³           ³   ³   CefAuthCallbackWrapper.h
+³   ³           ³   ³   CefBeforeDownloadCallbackWrapper.h
+³   ³           ³   ³   CefBrowserHostWrapper.cpp
+³   ³           ³   ³   CefBrowserHostWrapper.h
+³   ³           ³   ³   CefBrowserWrapper.cpp
+³   ³           ³   ³   CefBrowserWrapper.h
+³   ³           ³   ³   CefCallbackWrapper.h
+³   ³           ³   ³   CefCertificateCallbackWrapper.h
+³   ³           ³   ³   CefCompletionCallbackAdapter.h
+³   ³           ³   ³   CefContextMenuParamsWrapper.cpp
+³   ³           ³   ³   CefContextMenuParamsWrapper.h
+³   ³           ³   ³   CefCookieAccessFilterAdapter.h
+³   ³           ³   ³   CefCookieVisitorAdapter.h
+³   ³           ³   ³   CefDeleteCookiesCallbackAdapter.h
+³   ³           ³   ³   CefDevToolsMessageObserverAdapter.h
+³   ³           ³   ³   CefDownloadItemCallbackWrapper.h
+³   ³           ³   ³   CefFileDialogCallbackWrapper.h
+³   ³           ³   ³   CefFrameWrapper.cpp
+³   ³           ³   ³   CefFrameWrapper.h
+³   ³           ³   ³   CefImageWrapper.h
+³   ³           ³   ³   CefJSDialogCallbackWrapper.h
+³   ³           ³   ³   CefMediaAccessCallbackWrapper.h
+³   ³           ³   ³   CefMenuModelWrapper.h
+³   ³           ³   ³   CefNavigationEntryVisitorAdapter.h
+³   ³           ³   ³   CefPdfPrintCallbackWrapper.h
+³   ³           ³   ³   CefPermissionPromptCallbackWrapper.h
+³   ³           ³   ³   CefRefCountManaged.cpp
+³   ³           ³   ³   CefRefCountManaged.h
+³   ³           ³   ³   CefRegistrationWrapper.h
+³   ³           ³   ³   CefRequestCallbackWrapper.h
+³   ³           ³   ³   CefRequestContextHandlerAdapter.cpp
+³   ³           ³   ³   CefRequestContextHandlerAdapter.h
+³   ³           ³   ³   CefResolveCallbackAdapter.h
+³   ³           ³   ³   CefResourceHandlerAdapter.cpp
+³   ³           ³   ³   CefResourceHandlerAdapter.h
+³   ³           ³   ³   CefResourceReadCallbackWrapper.h
+³   ³           ³   ³   CefResourceRequestHandlerAdapter.h
+³   ³           ³   ³   CefResourceSkipCallbackWrapper.h
+³   ³           ³   ³   CefResponseFilterAdapter.h
+³   ³           ³   ³   CefResponseWrapper.h
+³   ³           ³   ³   CefRunContextMenuCallbackWrapper.h
+³   ³           ³   ³   CefRunFileDialogCallbackAdapter.h
+³   ³           ³   ³   CefSchemeHandlerFactoryAdapter.h
+³   ³           ³   ³   CefSchemeRegistrarWrapper.h
+³   ³           ³   ³   CefSetCookieCallbackAdapter.h
+³   ³           ³   ³   CefSharpApp.h
+³   ³           ³   ³   CefSslInfoWrapper.h
+³   ³           ³   ³   CefStringVisitorAdapter.h
+³   ³           ³   ³   CefTaskDelegate.h
+³   ³           ³   ³   CefTaskScheduler.h
+³   ³           ³   ³   CefTaskWrapper.h
+³   ³           ³   ³   CefUrlRequestClientAdapter.cpp
+³   ³           ³   ³   CefUrlRequestClientAdapter.h
+³   ³           ³   ³   CefValueWrapper.cpp
+³   ³           ³   ³   CefValueWrapper.h
+³   ³           ³   ³   CefWrapper.h
+³   ³           ³   ³   CefWriteHandlerWrapper.h
+³   ³           ³   ³   ClientAdapter.cpp
+³   ³           ³   ³   ClientAdapter.h
+³   ³           ³   ³   JavascriptCallbackFactory.cpp
+³   ³           ³   ³   JavascriptCallbackFactory.h
+³   ³           ³   ³   JavascriptCallbackProxy.cpp
+³   ³           ³   ³   JavascriptCallbackProxy.h
+³   ³           ³   ³   MCefRefPtr.h
+³   ³           ³   ³   RenderClientAdapter.h
+³   ³           ³   ³   ReportUnhandledExceptions.h
+³   ³           ³   ³   StringUtils.h
+³   ³           ³   ³   TypeConversion.h
+³   ³           ³   ³   
+³   ³           ³   ÃÄÄÄMessaging
+³   ³           ³   ³       Messages.h
+³   ³           ³   ³       
+³   ³           ³   ÀÄÄÄSerialization
+³   ³           ³           JsObjectsSerialization.cpp
+³   ³           ³           JsObjectsSerialization.h
+³   ³           ³           ObjectsSerialization.cpp
+³   ³           ³           ObjectsSerialization.h
+³   ³           ³           Primitives.cpp
+³   ³           ³           Primitives.h
+³   ³           ³           V8Serialization.cpp
+³   ³           ³           V8Serialization.h
+³   ³           ³           
+³   ³           ÀÄÄÄobj
+³   ³               ÃÄÄÄWin32
+³   ³               ³   ÀÄÄÄRelease
+³   ³               ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+³   ³               ³           
+³   ³               ÀÄÄÄx64
+³   ³                   ÀÄÄÄRelease
+³   ³                           .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+³   ³                           
+³   ÃÄÄÄCefSharp.WinForms.146.0.100
+³   ³   ³   .signature.p7s
+³   ³   ³   CefSharp.WinForms.146.0.100.nupkg
+³   ³   ³   LICENSE
+³   ³   ³   Readme.txt
+³   ³   ³   
+³   ³   ÃÄÄÄlib
+³   ³   ³   ÀÄÄÄnet462
+³   ³   ³           CefSharp.WinForms.dll
+³   ³   ³           CefSharp.WinForms.pdb
+³   ³   ³           CefSharp.WinForms.XML
+³   ³   ³           
+³   ³   ÀÄÄÄsrc
+³   ³       ÀÄÄÄCefSharp.WinForms
+³   ³           ³   CefSettings.cs
+³   ³           ³   ChromiumWebBrowser.cs
+³   ³           ³   ChromiumWebBrowserDesigner.cs
+³   ³           ³   IWinFormsChromiumWebBrowser.cs
+³   ³           ³   IWinFormsWebBrowser.cs
+³   ³           ³   WebBrowserExtensions.cs
+³   ³           ³   
+³   ³           ÃÄÄÄExperimental
+³   ³           ³       ChromiumRenderWidgetHandleFinder.cs
+³   ³           ³       ChromiumWidgetNativeWindow.cs
+³   ³           ³       
+³   ³           ÃÄÄÄHandler
+³   ³           ³       DisplayHandler.cs
+³   ³           ³       LifeSpanHandler.cs
+³   ³           ³       LifeSpanHandlerBuilder.cs
+³   ³           ³       LoadHandler.cs
+³   ³           ³       PopupCreation.cs
+³   ³           ³       
+³   ³           ÃÄÄÄHost
+³   ³           ³       ChromiumHostControl.cs
+³   ³           ³       ChromiumHostControlBase.cs
+³   ³           ³       
+³   ³           ÃÄÄÄInternals
+³   ³           ³       ControlExtensions.cs
+³   ³           ³       DefaultFocusHandler.cs
+³   ³           ³       NativeMethods.cs
+³   ³           ³       ParentFormMessageInterceptor.cs
+³   ³           ³       
+³   ³           ÃÄÄÄobj
+³   ³           ³   ÀÄÄÄRelease
+³   ³           ³       ÀÄÄÄnet462
+³   ³           ³               .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+³   ³           ³               
+³   ³           ÀÄÄÄProperties
+³   ³                   AssemblyInfo.cs
+³   ³                   
+³   ÃÄÄÄchromiumembeddedframework.runtime.win-x64.146.0.10
+³   ³   ³   .signature.p7s
+³   ³   ³   chromiumembeddedframework.runtime.win-x64.146.0.10.nupkg
+³   ³   ³   LICENSE.txt
+³   ³   ³   README.txt
+³   ³   ³   
+³   ³   ÃÄÄÄbuild
+³   ³   ³       chromiumembeddedframework.runtime.win-x64.props
+³   ³   ³       
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³       chromiumembeddedframework.runtime.win-x64.props
+³   ³   ³       
+³   ³   ÃÄÄÄCEF
+³   ³   ³   ÀÄÄÄwin-x64
+³   ³   ³       ÀÄÄÄlocales
+³   ³   ³               af.pak
+³   ³   ³               af_FEMININE.pak
+³   ³   ³               af_MASCULINE.pak
+³   ³   ³               af_NEUTER.pak
+³   ³   ³               am.pak
+³   ³   ³               am_FEMININE.pak
+³   ³   ³               am_MASCULINE.pak
+³   ³   ³               am_NEUTER.pak
+³   ³   ³               ar.pak
+³   ³   ³               ar_FEMININE.pak
+³   ³   ³               ar_MASCULINE.pak
+³   ³   ³               ar_NEUTER.pak
+³   ³   ³               bg.pak
+³   ³   ³               bg_FEMININE.pak
+³   ³   ³               bg_MASCULINE.pak
+³   ³   ³               bg_NEUTER.pak
+³   ³   ³               bn.pak
+³   ³   ³               bn_FEMININE.pak
+³   ³   ³               bn_MASCULINE.pak
+³   ³   ³               bn_NEUTER.pak
+³   ³   ³               ca.pak
+³   ³   ³               ca_FEMININE.pak
+³   ³   ³               ca_MASCULINE.pak
+³   ³   ³               ca_NEUTER.pak
+³   ³   ³               cs.pak
+³   ³   ³               cs_FEMININE.pak
+³   ³   ³               cs_MASCULINE.pak
+³   ³   ³               cs_NEUTER.pak
+³   ³   ³               da.pak
+³   ³   ³               da_FEMININE.pak
+³   ³   ³               da_MASCULINE.pak
+³   ³   ³               da_NEUTER.pak
+³   ³   ³               de.pak
+³   ³   ³               de_FEMININE.pak
+³   ³   ³               de_MASCULINE.pak
+³   ³   ³               de_NEUTER.pak
+³   ³   ³               el.pak
+³   ³   ³               el_FEMININE.pak
+³   ³   ³               el_MASCULINE.pak
+³   ³   ³               el_NEUTER.pak
+³   ³   ³               en-GB.pak
+³   ³   ³               en-GB_FEMININE.pak
+³   ³   ³               en-GB_MASCULINE.pak
+³   ³   ³               en-GB_NEUTER.pak
+³   ³   ³               en-US.pak
+³   ³   ³               en-US_FEMININE.pak
+³   ³   ³               en-US_MASCULINE.pak
+³   ³   ³               en-US_NEUTER.pak
+³   ³   ³               es-419.pak
+³   ³   ³               es-419_FEMININE.pak
+³   ³   ³               es-419_MASCULINE.pak
+³   ³   ³               es-419_NEUTER.pak
+³   ³   ³               es.pak
+³   ³   ³               es_FEMININE.pak
+³   ³   ³               es_MASCULINE.pak
+³   ³   ³               es_NEUTER.pak
+³   ³   ³               et.pak
+³   ³   ³               et_FEMININE.pak
+³   ³   ³               et_MASCULINE.pak
+³   ³   ³               et_NEUTER.pak
+³   ³   ³               fa.pak
+³   ³   ³               fa_FEMININE.pak
+³   ³   ³               fa_MASCULINE.pak
+³   ³   ³               fa_NEUTER.pak
+³   ³   ³               fi.pak
+³   ³   ³               fil.pak
+³   ³   ³               fil_FEMININE.pak
+³   ³   ³               fil_MASCULINE.pak
+³   ³   ³               fil_NEUTER.pak
+³   ³   ³               fi_FEMININE.pak
+³   ³   ³               fi_MASCULINE.pak
+³   ³   ³               fi_NEUTER.pak
+³   ³   ³               fr.pak
+³   ³   ³               fr_FEMININE.pak
+³   ³   ³               fr_MASCULINE.pak
+³   ³   ³               fr_NEUTER.pak
+³   ³   ³               gu.pak
+³   ³   ³               gu_FEMININE.pak
+³   ³   ³               gu_MASCULINE.pak
+³   ³   ³               gu_NEUTER.pak
+³   ³   ³               he.pak
+³   ³   ³               he_FEMININE.pak
+³   ³   ³               he_MASCULINE.pak
+³   ³   ³               he_NEUTER.pak
+³   ³   ³               hi.pak
+³   ³   ³               hi_FEMININE.pak
+³   ³   ³               hi_MASCULINE.pak
+³   ³   ³               hi_NEUTER.pak
+³   ³   ³               hr.pak
+³   ³   ³               hr_FEMININE.pak
+³   ³   ³               hr_MASCULINE.pak
+³   ³   ³               hr_NEUTER.pak
+³   ³   ³               hu.pak
+³   ³   ³               hu_FEMININE.pak
+³   ³   ³               hu_MASCULINE.pak
+³   ³   ³               hu_NEUTER.pak
+³   ³   ³               id.pak
+³   ³   ³               id_FEMININE.pak
+³   ³   ³               id_MASCULINE.pak
+³   ³   ³               id_NEUTER.pak
+³   ³   ³               it.pak
+³   ³   ³               it_FEMININE.pak
+³   ³   ³               it_MASCULINE.pak
+³   ³   ³               it_NEUTER.pak
+³   ³   ³               ja.pak
+³   ³   ³               ja_FEMININE.pak
+³   ³   ³               ja_MASCULINE.pak
+³   ³   ³               ja_NEUTER.pak
+³   ³   ³               kn.pak
+³   ³   ³               kn_FEMININE.pak
+³   ³   ³               kn_MASCULINE.pak
+³   ³   ³               kn_NEUTER.pak
+³   ³   ³               ko.pak
+³   ³   ³               ko_FEMININE.pak
+³   ³   ³               ko_MASCULINE.pak
+³   ³   ³               ko_NEUTER.pak
+³   ³   ³               lt.pak
+³   ³   ³               lt_FEMININE.pak
+³   ³   ³               lt_MASCULINE.pak
+³   ³   ³               lt_NEUTER.pak
+³   ³   ³               lv.pak
+³   ³   ³               lv_FEMININE.pak
+³   ³   ³               lv_MASCULINE.pak
+³   ³   ³               lv_NEUTER.pak
+³   ³   ³               ml.pak
+³   ³   ³               ml_FEMININE.pak
+³   ³   ³               ml_MASCULINE.pak
+³   ³   ³               ml_NEUTER.pak
+³   ³   ³               mr.pak
+³   ³   ³               mr_FEMININE.pak
+³   ³   ³               mr_MASCULINE.pak
+³   ³   ³               mr_NEUTER.pak
+³   ³   ³               ms.pak
+³   ³   ³               ms_FEMININE.pak
+³   ³   ³               ms_MASCULINE.pak
+³   ³   ³               ms_NEUTER.pak
+³   ³   ³               nb.pak
+³   ³   ³               nb_FEMININE.pak
+³   ³   ³               nb_MASCULINE.pak
+³   ³   ³               nb_NEUTER.pak
+³   ³   ³               nl.pak
+³   ³   ³               nl_FEMININE.pak
+³   ³   ³               nl_MASCULINE.pak
+³   ³   ³               nl_NEUTER.pak
+³   ³   ³               pl.pak
+³   ³   ³               pl_FEMININE.pak
+³   ³   ³               pl_MASCULINE.pak
+³   ³   ³               pl_NEUTER.pak
+³   ³   ³               pt-BR.pak
+³   ³   ³               pt-BR_FEMININE.pak
+³   ³   ³               pt-BR_MASCULINE.pak
+³   ³   ³               pt-BR_NEUTER.pak
+³   ³   ³               pt-PT.pak
+³   ³   ³               pt-PT_FEMININE.pak
+³   ³   ³               pt-PT_MASCULINE.pak
+³   ³   ³               pt-PT_NEUTER.pak
+³   ³   ³               ro.pak
+³   ³   ³               ro_FEMININE.pak
+³   ³   ³               ro_MASCULINE.pak
+³   ³   ³               ro_NEUTER.pak
+³   ³   ³               ru.pak
+³   ³   ³               ru_FEMININE.pak
+³   ³   ³               ru_MASCULINE.pak
+³   ³   ³               ru_NEUTER.pak
+³   ³   ³               sk.pak
+³   ³   ³               sk_FEMININE.pak
+³   ³   ³               sk_MASCULINE.pak
+³   ³   ³               sk_NEUTER.pak
+³   ³   ³               sl.pak
+³   ³   ³               sl_FEMININE.pak
+³   ³   ³               sl_MASCULINE.pak
+³   ³   ³               sl_NEUTER.pak
+³   ³   ³               sr.pak
+³   ³   ³               sr_FEMININE.pak
+³   ³   ³               sr_MASCULINE.pak
+³   ³   ³               sr_NEUTER.pak
+³   ³   ³               sv.pak
+³   ³   ³               sv_FEMININE.pak
+³   ³   ³               sv_MASCULINE.pak
+³   ³   ³               sv_NEUTER.pak
+³   ³   ³               sw.pak
+³   ³   ³               sw_FEMININE.pak
+³   ³   ³               sw_MASCULINE.pak
+³   ³   ³               sw_NEUTER.pak
+³   ³   ³               ta.pak
+³   ³   ³               ta_FEMININE.pak
+³   ³   ³               ta_MASCULINE.pak
+³   ³   ³               ta_NEUTER.pak
+³   ³   ³               te.pak
+³   ³   ³               te_FEMININE.pak
+³   ³   ³               te_MASCULINE.pak
+³   ³   ³               te_NEUTER.pak
+³   ³   ³               th.pak
+³   ³   ³               th_FEMININE.pak
+³   ³   ³               th_MASCULINE.pak
+³   ³   ³               th_NEUTER.pak
+³   ³   ³               tr.pak
+³   ³   ³               tr_FEMININE.pak
+³   ³   ³               tr_MASCULINE.pak
+³   ³   ³               tr_NEUTER.pak
+³   ³   ³               uk.pak
+³   ³   ³               uk_FEMININE.pak
+³   ³   ³               uk_MASCULINE.pak
+³   ³   ³               uk_NEUTER.pak
+³   ³   ³               ur.pak
+³   ³   ³               ur_FEMININE.pak
+³   ³   ³               ur_MASCULINE.pak
+³   ³   ³               ur_NEUTER.pak
+³   ³   ³               vi.pak
+³   ³   ³               vi_FEMININE.pak
+³   ³   ³               vi_MASCULINE.pak
+³   ³   ³               vi_NEUTER.pak
+³   ³   ³               zh-CN.pak
+³   ³   ³               zh-CN_FEMININE.pak
+³   ³   ³               zh-CN_MASCULINE.pak
+³   ³   ³               zh-CN_NEUTER.pak
+³   ³   ³               zh-TW.pak
+³   ³   ³               zh-TW_FEMININE.pak
+³   ³   ³               zh-TW_MASCULINE.pak
+³   ³   ³               zh-TW_NEUTER.pak
+³   ³   ³               
+³   ³   ÃÄÄÄimages
+³   ³   ³       cef128x128.png
+³   ³   ³       
+³   ³   ÀÄÄÄruntimes
+³   ³       ÀÄÄÄwin-x64
+³   ³           ÀÄÄÄnative
+³   ³                   chrome_100_percent.pak
+³   ³                   chrome_200_percent.pak
+³   ³                   chrome_elf.dll
+³   ³                   d3dcompiler_47.dll
+³   ³                   dxcompiler.dll
+³   ³                   dxil.dll
+³   ³                   icudtl.dat
+³   ³                   libcef.dll
+³   ³                   libEGL.dll
+³   ³                   libGLESv2.dll
+³   ³                   resources.pak
+³   ³                   v8_context_snapshot.bin
+³   ³                   vk_swiftshader.dll
+³   ³                   vk_swiftshader_icd.json
+³   ³                   vulkan-1.dll
+³   ³                   
+³   ÃÄÄÄchromiumembeddedframework.runtime.win-x86.146.0.10
+³   ³   ³   .signature.p7s
+³   ³   ³   chromiumembeddedframework.runtime.win-x86.146.0.10.nupkg
+³   ³   ³   LICENSE.txt
+³   ³   ³   README.txt
+³   ³   ³   
+³   ³   ÃÄÄÄbuild
+³   ³   ³       chromiumembeddedframework.runtime.win-x86.props
+³   ³   ³       
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³       chromiumembeddedframework.runtime.win-x86.props
+³   ³   ³       
+³   ³   ÃÄÄÄCEF
+³   ³   ³   ÀÄÄÄwin-x86
+³   ³   ³       ÀÄÄÄlocales
+³   ³   ³               af.pak
+³   ³   ³               af_FEMININE.pak
+³   ³   ³               af_MASCULINE.pak
+³   ³   ³               af_NEUTER.pak
+³   ³   ³               am.pak
+³   ³   ³               am_FEMININE.pak
+³   ³   ³               am_MASCULINE.pak
+³   ³   ³               am_NEUTER.pak
+³   ³   ³               ar.pak
+³   ³   ³               ar_FEMININE.pak
+³   ³   ³               ar_MASCULINE.pak
+³   ³   ³               ar_NEUTER.pak
+³   ³   ³               bg.pak
+³   ³   ³               bg_FEMININE.pak
+³   ³   ³               bg_MASCULINE.pak
+³   ³   ³               bg_NEUTER.pak
+³   ³   ³               bn.pak
+³   ³   ³               bn_FEMININE.pak
+³   ³   ³               bn_MASCULINE.pak
+³   ³   ³               bn_NEUTER.pak
+³   ³   ³               ca.pak
+³   ³   ³               ca_FEMININE.pak
+³   ³   ³               ca_MASCULINE.pak
+³   ³   ³               ca_NEUTER.pak
+³   ³   ³               cs.pak
+³   ³   ³               cs_FEMININE.pak
+³   ³   ³               cs_MASCULINE.pak
+³   ³   ³               cs_NEUTER.pak
+³   ³   ³               da.pak
+³   ³   ³               da_FEMININE.pak
+³   ³   ³               da_MASCULINE.pak
+³   ³   ³               da_NEUTER.pak
+³   ³   ³               de.pak
+³   ³   ³               de_FEMININE.pak
+³   ³   ³               de_MASCULINE.pak
+³   ³   ³               de_NEUTER.pak
+³   ³   ³               el.pak
+³   ³   ³               el_FEMININE.pak
+³   ³   ³               el_MASCULINE.pak
+³   ³   ³               el_NEUTER.pak
+³   ³   ³               en-GB.pak
+³   ³   ³               en-GB_FEMININE.pak
+³   ³   ³               en-GB_MASCULINE.pak
+³   ³   ³               en-GB_NEUTER.pak
+³   ³   ³               en-US.pak
+³   ³   ³               en-US_FEMININE.pak
+³   ³   ³               en-US_MASCULINE.pak
+³   ³   ³               en-US_NEUTER.pak
+³   ³   ³               es-419.pak
+³   ³   ³               es-419_FEMININE.pak
+³   ³   ³               es-419_MASCULINE.pak
+³   ³   ³               es-419_NEUTER.pak
+³   ³   ³               es.pak
+³   ³   ³               es_FEMININE.pak
+³   ³   ³               es_MASCULINE.pak
+³   ³   ³               es_NEUTER.pak
+³   ³   ³               et.pak
+³   ³   ³               et_FEMININE.pak
+³   ³   ³               et_MASCULINE.pak
+³   ³   ³               et_NEUTER.pak
+³   ³   ³               fa.pak
+³   ³   ³               fa_FEMININE.pak
+³   ³   ³               fa_MASCULINE.pak
+³   ³   ³               fa_NEUTER.pak
+³   ³   ³               fi.pak
+³   ³   ³               fil.pak
+³   ³   ³               fil_FEMININE.pak
+³   ³   ³               fil_MASCULINE.pak
+³   ³   ³               fil_NEUTER.pak
+³   ³   ³               fi_FEMININE.pak
+³   ³   ³               fi_MASCULINE.pak
+³   ³   ³               fi_NEUTER.pak
+³   ³   ³               fr.pak
+³   ³   ³               fr_FEMININE.pak
+³   ³   ³               fr_MASCULINE.pak
+³   ³   ³               fr_NEUTER.pak
+³   ³   ³               gu.pak
+³   ³   ³               gu_FEMININE.pak
+³   ³   ³               gu_MASCULINE.pak
+³   ³   ³               gu_NEUTER.pak
+³   ³   ³               he.pak
+³   ³   ³               he_FEMININE.pak
+³   ³   ³               he_MASCULINE.pak
+³   ³   ³               he_NEUTER.pak
+³   ³   ³               hi.pak
+³   ³   ³               hi_FEMININE.pak
+³   ³   ³               hi_MASCULINE.pak
+³   ³   ³               hi_NEUTER.pak
+³   ³   ³               hr.pak
+³   ³   ³               hr_FEMININE.pak
+³   ³   ³               hr_MASCULINE.pak
+³   ³   ³               hr_NEUTER.pak
+³   ³   ³               hu.pak
+³   ³   ³               hu_FEMININE.pak
+³   ³   ³               hu_MASCULINE.pak
+³   ³   ³               hu_NEUTER.pak
+³   ³   ³               id.pak
+³   ³   ³               id_FEMININE.pak
+³   ³   ³               id_MASCULINE.pak
+³   ³   ³               id_NEUTER.pak
+³   ³   ³               it.pak
+³   ³   ³               it_FEMININE.pak
+³   ³   ³               it_MASCULINE.pak
+³   ³   ³               it_NEUTER.pak
+³   ³   ³               ja.pak
+³   ³   ³               ja_FEMININE.pak
+³   ³   ³               ja_MASCULINE.pak
+³   ³   ³               ja_NEUTER.pak
+³   ³   ³               kn.pak
+³   ³   ³               kn_FEMININE.pak
+³   ³   ³               kn_MASCULINE.pak
+³   ³   ³               kn_NEUTER.pak
+³   ³   ³               ko.pak
+³   ³   ³               ko_FEMININE.pak
+³   ³   ³               ko_MASCULINE.pak
+³   ³   ³               ko_NEUTER.pak
+³   ³   ³               lt.pak
+³   ³   ³               lt_FEMININE.pak
+³   ³   ³               lt_MASCULINE.pak
+³   ³   ³               lt_NEUTER.pak
+³   ³   ³               lv.pak
+³   ³   ³               lv_FEMININE.pak
+³   ³   ³               lv_MASCULINE.pak
+³   ³   ³               lv_NEUTER.pak
+³   ³   ³               ml.pak
+³   ³   ³               ml_FEMININE.pak
+³   ³   ³               ml_MASCULINE.pak
+³   ³   ³               ml_NEUTER.pak
+³   ³   ³               mr.pak
+³   ³   ³               mr_FEMININE.pak
+³   ³   ³               mr_MASCULINE.pak
+³   ³   ³               mr_NEUTER.pak
+³   ³   ³               ms.pak
+³   ³   ³               ms_FEMININE.pak
+³   ³   ³               ms_MASCULINE.pak
+³   ³   ³               ms_NEUTER.pak
+³   ³   ³               nb.pak
+³   ³   ³               nb_FEMININE.pak
+³   ³   ³               nb_MASCULINE.pak
+³   ³   ³               nb_NEUTER.pak
+³   ³   ³               nl.pak
+³   ³   ³               nl_FEMININE.pak
+³   ³   ³               nl_MASCULINE.pak
+³   ³   ³               nl_NEUTER.pak
+³   ³   ³               pl.pak
+³   ³   ³               pl_FEMININE.pak
+³   ³   ³               pl_MASCULINE.pak
+³   ³   ³               pl_NEUTER.pak
+³   ³   ³               pt-BR.pak
+³   ³   ³               pt-BR_FEMININE.pak
+³   ³   ³               pt-BR_MASCULINE.pak
+³   ³   ³               pt-BR_NEUTER.pak
+³   ³   ³               pt-PT.pak
+³   ³   ³               pt-PT_FEMININE.pak
+³   ³   ³               pt-PT_MASCULINE.pak
+³   ³   ³               pt-PT_NEUTER.pak
+³   ³   ³               ro.pak
+³   ³   ³               ro_FEMININE.pak
+³   ³   ³               ro_MASCULINE.pak
+³   ³   ³               ro_NEUTER.pak
+³   ³   ³               ru.pak
+³   ³   ³               ru_FEMININE.pak
+³   ³   ³               ru_MASCULINE.pak
+³   ³   ³               ru_NEUTER.pak
+³   ³   ³               sk.pak
+³   ³   ³               sk_FEMININE.pak
+³   ³   ³               sk_MASCULINE.pak
+³   ³   ³               sk_NEUTER.pak
+³   ³   ³               sl.pak
+³   ³   ³               sl_FEMININE.pak
+³   ³   ³               sl_MASCULINE.pak
+³   ³   ³               sl_NEUTER.pak
+³   ³   ³               sr.pak
+³   ³   ³               sr_FEMININE.pak
+³   ³   ³               sr_MASCULINE.pak
+³   ³   ³               sr_NEUTER.pak
+³   ³   ³               sv.pak
+³   ³   ³               sv_FEMININE.pak
+³   ³   ³               sv_MASCULINE.pak
+³   ³   ³               sv_NEUTER.pak
+³   ³   ³               sw.pak
+³   ³   ³               sw_FEMININE.pak
+³   ³   ³               sw_MASCULINE.pak
+³   ³   ³               sw_NEUTER.pak
+³   ³   ³               ta.pak
+³   ³   ³               ta_FEMININE.pak
+³   ³   ³               ta_MASCULINE.pak
+³   ³   ³               ta_NEUTER.pak
+³   ³   ³               te.pak
+³   ³   ³               te_FEMININE.pak
+³   ³   ³               te_MASCULINE.pak
+³   ³   ³               te_NEUTER.pak
+³   ³   ³               th.pak
+³   ³   ³               th_FEMININE.pak
+³   ³   ³               th_MASCULINE.pak
+³   ³   ³               th_NEUTER.pak
+³   ³   ³               tr.pak
+³   ³   ³               tr_FEMININE.pak
+³   ³   ³               tr_MASCULINE.pak
+³   ³   ³               tr_NEUTER.pak
+³   ³   ³               uk.pak
+³   ³   ³               uk_FEMININE.pak
+³   ³   ³               uk_MASCULINE.pak
+³   ³   ³               uk_NEUTER.pak
+³   ³   ³               ur.pak
+³   ³   ³               ur_FEMININE.pak
+³   ³   ³               ur_MASCULINE.pak
+³   ³   ³               ur_NEUTER.pak
+³   ³   ³               vi.pak
+³   ³   ³               vi_FEMININE.pak
+³   ³   ³               vi_MASCULINE.pak
+³   ³   ³               vi_NEUTER.pak
+³   ³   ³               zh-CN.pak
+³   ³   ³               zh-CN_FEMININE.pak
+³   ³   ³               zh-CN_MASCULINE.pak
+³   ³   ³               zh-CN_NEUTER.pak
+³   ³   ³               zh-TW.pak
+³   ³   ³               zh-TW_FEMININE.pak
+³   ³   ³               zh-TW_MASCULINE.pak
+³   ³   ³               zh-TW_NEUTER.pak
+³   ³   ³               
+³   ³   ÃÄÄÄimages
+³   ³   ³       cef128x128.png
+³   ³   ³       
+³   ³   ÀÄÄÄruntimes
+³   ³       ÀÄÄÄwin-x86
+³   ³           ÀÄÄÄnative
+³   ³                   chrome_100_percent.pak
+³   ³                   chrome_200_percent.pak
+³   ³                   chrome_elf.dll
+³   ³                   d3dcompiler_47.dll
+³   ³                   icudtl.dat
+³   ³                   libcef.dll
+³   ³                   libEGL.dll
+³   ³                   libGLESv2.dll
+³   ³                   resources.pak
+³   ³                   v8_context_snapshot.bin
+³   ³                   vk_swiftshader.dll
+³   ³                   vk_swiftshader_icd.json
+³   ³                   vulkan-1.dll
+³   ³                   
+³   ÃÄÄÄiTextSharp.5.5.13.5
+³   ³   ³   .signature.p7s
+³   ³   ³   gnu-agpl-v3.0.md
+³   ³   ³   iTextSharp.5.5.13.5.nupkg
+³   ³   ³   LICENSE.md
+³   ³   ³   notice.txt
+³   ³   ³   
+³   ³   ÀÄÄÄlib
+³   ³       ÀÄÄÄnet461
+³   ³               itextsharp.dll
+³   ³               iTextSharp.xml
+³   ³               
+³   ÃÄÄÄNewtonsoft.Json.13.0.4
+³   ³   ³   .signature.p7s
+³   ³   ³   LICENSE.md
+³   ³   ³   Newtonsoft.Json.13.0.4.nupkg
+³   ³   ³   packageIcon.png
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÀÄÄÄlib
+³   ³       ÃÄÄÄnet20
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet35
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet40
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet45
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet6.0
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnetstandard1.0
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnetstandard1.3
+³   ³       ³       Newtonsoft.Json.dll
+³   ³       ³       Newtonsoft.Json.xml
+³   ³       ³       
+³   ³       ÀÄÄÄnetstandard2.0
+³   ³               Newtonsoft.Json.dll
+³   ³               Newtonsoft.Json.xml
+³   ³               
+³   ÃÄÄÄPdfiumViewer.2.13.0.0
+³   ³   ³   .signature.p7s
+³   ³   ³   PdfiumViewer.2.13.0.0.nupkg
+³   ³   ³   
+³   ³   ÃÄÄÄlib
+³   ³   ³   ÀÄÄÄnet20
+³   ³   ³       ³   PdfiumViewer.dll
+³   ³   ³       ³   PdfiumViewer.xml
+³   ³   ³       ³   
+³   ³   ³       ÀÄÄÄnl
+³   ³   ³               PdfiumViewer.resources.dll
+³   ³   ³               
+³   ³   ÀÄÄÄTools
+³   ³           Install.ps1
+³   ³           
+³   ÃÄÄÄPdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256
+³   ³   ³   .signature.p7s
+³   ³   ³   PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256.nupkg
+³   ³   ³   
+³   ³   ÀÄÄÄBuild
+³   ³       ³   PdfiumViewer.Native.x86_64.v8-xfa.props
+³   ³       ³   
+³   ³       ÀÄÄÄx64
+³   ³               pdfium.dll
+³   ³               
+³   ÃÄÄÄStub.System.Data.SQLite.Core.NetFramework.1.0.119.0
+³   ³   ³   .signature.p7s
+³   ³   ³   Stub.System.Data.SQLite.Core.NetFramework.1.0.119.0.nupkg
+³   ³   ³   
+³   ³   ÃÄÄÄbuild
+³   ³   ³   ÃÄÄÄnet20
+³   ³   ³   ³   ³   Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄx64
+³   ³   ³   ³   ³       SQLite.Interop.dll
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄx86
+³   ³   ³   ³           SQLite.Interop.dll
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄnet40
+³   ³   ³   ³   ³   Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄx64
+³   ³   ³   ³   ³       SQLite.Interop.dll
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄx86
+³   ³   ³   ³           SQLite.Interop.dll
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄnet45
+³   ³   ³   ³   ³   Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄx64
+³   ³   ³   ³   ³       SQLite.Interop.dll
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄx86
+³   ³   ³   ³           SQLite.Interop.dll
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄnet451
+³   ³   ³   ³   ³   Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄx64
+³   ³   ³   ³   ³       SQLite.Interop.dll
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄx86
+³   ³   ³   ³           SQLite.Interop.dll
+³   ³   ³   ³           
+³   ³   ³   ÀÄÄÄnet46
+³   ³   ³       ³   Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³       ³   
+³   ³   ³       ÃÄÄÄx64
+³   ³   ³       ³       SQLite.Interop.dll
+³   ³   ³       ³       
+³   ³   ³       ÀÄÄÄx86
+³   ³   ³               SQLite.Interop.dll
+³   ³   ³               
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³   ÃÄÄÄnet20
+³   ³   ³   ³       Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄnet40
+³   ³   ³   ³       Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄnet45
+³   ³   ³   ³       Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄnet451
+³   ³   ³   ³       Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄnet46
+³   ³   ³           Stub.System.Data.SQLite.Core.NetFramework.targets
+³   ³   ³           
+³   ³   ÀÄÄÄlib
+³   ³       ÃÄÄÄnet20
+³   ³       ³       System.Data.SQLite.dll
+³   ³       ³       System.Data.SQLite.dll.altconfig
+³   ³       ³       System.Data.SQLite.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet40
+³   ³       ³       System.Data.SQLite.dll
+³   ³       ³       System.Data.SQLite.dll.altconfig
+³   ³       ³       System.Data.SQLite.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet45
+³   ³       ³       System.Data.SQLite.dll
+³   ³       ³       System.Data.SQLite.dll.altconfig
+³   ³       ³       System.Data.SQLite.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnet451
+³   ³       ³       System.Data.SQLite.dll
+³   ³       ³       System.Data.SQLite.dll.altconfig
+³   ³       ³       System.Data.SQLite.xml
+³   ³       ³       
+³   ³       ÀÄÄÄnet46
+³   ³               System.Data.SQLite.dll
+³   ³               System.Data.SQLite.dll.altconfig
+³   ³               System.Data.SQLite.xml
+³   ³               
+³   ÃÄÄÄSystem.Buffers.4.6.1
+³   ³   ³   .signature.p7s
+³   ³   ³   Icon.png
+³   ³   ³   PACKAGE.md
+³   ³   ³   System.Buffers.4.6.1.nupkg
+³   ³   ³   
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³   ÃÄÄÄnet461
+³   ³   ³   ³       System.Buffers.targets
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄnet462
+³   ³   ³           _._
+³   ³   ³           
+³   ³   ÀÄÄÄlib
+³   ³       ÃÄÄÄnet462
+³   ³       ³       System.Buffers.dll
+³   ³       ³       System.Buffers.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnetcoreapp2.0
+³   ³       ³       _._
+³   ³       ³       
+³   ³       ÃÄÄÄnetstandard2.0
+³   ³       ³       System.Buffers.dll
+³   ³       ³       System.Buffers.xml
+³   ³       ³       
+³   ³       ÀÄÄÄnetstandard2.1
+³   ³               _._
+³   ³               
+³   ÃÄÄÄSystem.Data.SQLite.Core.1.0.119.0
+³   ³       .signature.p7s
+³   ³       System.Data.SQLite.Core.1.0.119.0.nupkg
+³   ³       
+³   ÃÄÄÄSystem.Memory.4.6.3
+³   ³   ³   .signature.p7s
+³   ³   ³   Icon.png
+³   ³   ³   PACKAGE.md
+³   ³   ³   System.Memory.4.6.3.nupkg
+³   ³   ³   
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³   ÃÄÄÄnet461
+³   ³   ³   ³       System.Memory.targets
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄnet462
+³   ³   ³           _._
+³   ³   ³           
+³   ³   ÀÄÄÄlib
+³   ³       ÃÄÄÄnet462
+³   ³       ³       System.Memory.dll
+³   ³       ³       System.Memory.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnetcoreapp2.1
+³   ³       ³       _._
+³   ³       ³       
+³   ³       ÃÄÄÄnetstandard2.0
+³   ³       ³       System.Memory.dll
+³   ³       ³       System.Memory.xml
+³   ³       ³       
+³   ³       ÀÄÄÄnetstandard2.1
+³   ³               _._
+³   ³               
+³   ÃÄÄÄSystem.Numerics.Vectors.4.6.1
+³   ³   ³   .signature.p7s
+³   ³   ³   Icon.png
+³   ³   ³   PACKAGE.md
+³   ³   ³   System.Numerics.Vectors.4.6.1.nupkg
+³   ³   ³   
+³   ³   ÃÄÄÄbuildTransitive
+³   ³   ³   ÃÄÄÄnet461
+³   ³   ³   ³       System.Numerics.Vectors.targets
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄnet462
+³   ³   ³           _._
+³   ³   ³           
+³   ³   ÀÄÄÄlib
+³   ³       ÃÄÄÄnet462
+³   ³       ³       System.Numerics.Vectors.dll
+³   ³       ³       System.Numerics.Vectors.xml
+³   ³       ³       
+³   ³       ÃÄÄÄnetcoreapp2.0
+³   ³       ³       _._
+³   ³       ³       
+³   ³       ÃÄÄÄnetstandard2.0
+³   ³       ³       System.Numerics.Vectors.dll
+³   ³       ³       System.Numerics.Vectors.xml
+³   ³       ³       
+³   ³       ÀÄÄÄnetstandard2.1
+³   ³               _._
+³   ³               
+³   ÀÄÄÄSystem.Runtime.CompilerServices.Unsafe.6.1.2
+³       ³   .signature.p7s
+³       ³   Icon.png
+³       ³   PACKAGE.md
+³       ³   System.Runtime.CompilerServices.Unsafe.6.1.2.nupkg
+³       ³   
+³       ÃÄÄÄbuildTransitive
+³       ³   ÃÄÄÄnet461
+³       ³   ³       System.Runtime.CompilerServices.Unsafe.targets
+³       ³   ³       
+³       ³   ÃÄÄÄnet462
+³       ³   ³       _._
+³       ³   ³       
+³       ³   ÃÄÄÄnet6.0
+³       ³   ³       _._
+³       ³   ³       
+³       ³   ÀÄÄÄnetcoreapp2.0
+³       ³           System.Runtime.CompilerServices.Unsafe.targets
+³       ³           
+³       ÀÄÄÄlib
+³           ÃÄÄÄnet462
+³           ³       System.Runtime.CompilerServices.Unsafe.dll
+³           ³       System.Runtime.CompilerServices.Unsafe.xml
+³           ³       
+³           ÃÄÄÄnet6.0
+³           ³       System.Runtime.CompilerServices.Unsafe.dll
+³           ³       System.Runtime.CompilerServices.Unsafe.xml
+³           ³       
+³           ÃÄÄÄnet7.0
+³           ³       _._
+³           ³       
+³           ÀÄÄÄnetstandard2.0
+³                   System.Runtime.CompilerServices.Unsafe.dll
+³                   System.Runtime.CompilerServices.Unsafe.xml
+³                   
+ÃÄÄÄPrinting
+³       ReportsPrinter.cs
+³       
+ÃÄÄÄProperties
+³       AssemblyInfo.cs
+³       licenses.licx
+³       Resources.Designer.cs
+³       Resources.resx
+³       Settings.Designer.cs
+³       Settings.settings
+³       
+ÃÄÄÄServices
+³       ReceiptPrinter.cs
+³       ReportsService.cs
+³       
+ÀÄÄÄSwift Bill_Backup_2026.04.16_08.53.40
+    ³   App.config
+    ³   app.manifest
+    ³   MainForm.cs
+    ³   MainForm.Designer.cs
+    ³   MainForm.resx
+    ³   packages.config
+    ³   Program.cs
+    ³   Swift Bill.sln
+    ³   Swift_Bill.csproj
+    ³   
+    ÃÄÄÄ.vs
+    ³   ÀÄÄÄSwift Bill
+    ³       ÃÄÄÄconfig
+    ³       ³       applicationhost.config
+    ³       ³       
+    ³       ÀÄÄÄv16
+    ÃÄÄÄbin
+    ³   ÃÄÄÄDebug
+    ³   ³   ³   CefSharp.BrowserSubprocess.Core.dll
+    ³   ³   ³   CefSharp.BrowserSubprocess.Core.pdb
+    ³   ³   ³   CefSharp.BrowserSubprocess.exe
+    ³   ³   ³   CefSharp.BrowserSubprocess.pdb
+    ³   ³   ³   CefSharp.Core.dll
+    ³   ³   ³   CefSharp.Core.pdb
+    ³   ³   ³   CefSharp.Core.Runtime.dll
+    ³   ³   ³   CefSharp.Core.Runtime.pdb
+    ³   ³   ³   CefSharp.Core.Runtime.xml
+    ³   ³   ³   CefSharp.Core.xml
+    ³   ³   ³   CefSharp.dll
+    ³   ³   ³   CefSharp.pdb
+    ³   ³   ³   CefSharp.WinForms.dll
+    ³   ³   ³   CefSharp.WinForms.pdb
+    ³   ³   ³   CefSharp.WinForms.xml
+    ³   ³   ³   CefSharp.xml
+    ³   ³   ³   chrome_100_percent.pak
+    ³   ³   ³   chrome_200_percent.pak
+    ³   ³   ³   chrome_elf.dll
+    ³   ³   ³   d3dcompiler_47.dll
+    ³   ³   ³   debug.log
+    ³   ³   ³   icudtl.dat
+    ³   ³   ³   libcef.dll
+    ³   ³   ³   libEGL.dll
+    ³   ³   ³   libGLESv2.dll
+    ³   ³   ³   resources.pak
+    ³   ³   ³   Swift_Bill.exe
+    ³   ³   ³   Swift_Bill.exe.config
+    ³   ³   ³   Swift_Bill.pdb
+    ³   ³   ³   Telerik.WinControls.dll
+    ³   ³   ³   Telerik.WinControls.RadDock.dll
+    ³   ³   ³   Telerik.WinControls.RadDock.xml
+    ³   ³   ³   Telerik.WinControls.Themes.Crystal.dll
+    ³   ³   ³   Telerik.WinControls.Themes.Fluent.dll
+    ³   ³   ³   Telerik.WinControls.Themes.FluentDark.dll
+    ³   ³   ³   Telerik.WinControls.UI.dll
+    ³   ³   ³   Telerik.WinControls.UI.xml
+    ³   ³   ³   Telerik.WinControls.xml
+    ³   ³   ³   TelerikCommon.dll
+    ³   ³   ³   v8_context_snapshot.bin
+    ³   ³   ³   vk_swiftshader.dll
+    ³   ³   ³   vk_swiftshader_icd.json
+    ³   ³   ³   vulkan-1.dll
+    ³   ³   ³   
+    ³   ³   ÀÄÄÄlocales
+    ³   ³           af.pak
+    ³   ³           af_FEMININE.pak
+    ³   ³           af_MASCULINE.pak
+    ³   ³           af_NEUTER.pak
+    ³   ³           am.pak
+    ³   ³           am_FEMININE.pak
+    ³   ³           am_MASCULINE.pak
+    ³   ³           am_NEUTER.pak
+    ³   ³           ar.pak
+    ³   ³           ar_FEMININE.pak
+    ³   ³           ar_MASCULINE.pak
+    ³   ³           ar_NEUTER.pak
+    ³   ³           bg.pak
+    ³   ³           bg_FEMININE.pak
+    ³   ³           bg_MASCULINE.pak
+    ³   ³           bg_NEUTER.pak
+    ³   ³           bn.pak
+    ³   ³           bn_FEMININE.pak
+    ³   ³           bn_MASCULINE.pak
+    ³   ³           bn_NEUTER.pak
+    ³   ³           ca.pak
+    ³   ³           ca_FEMININE.pak
+    ³   ³           ca_MASCULINE.pak
+    ³   ³           ca_NEUTER.pak
+    ³   ³           cs.pak
+    ³   ³           cs_FEMININE.pak
+    ³   ³           cs_MASCULINE.pak
+    ³   ³           cs_NEUTER.pak
+    ³   ³           da.pak
+    ³   ³           da_FEMININE.pak
+    ³   ³           da_MASCULINE.pak
+    ³   ³           da_NEUTER.pak
+    ³   ³           de.pak
+    ³   ³           de_FEMININE.pak
+    ³   ³           de_MASCULINE.pak
+    ³   ³           de_NEUTER.pak
+    ³   ³           el.pak
+    ³   ³           el_FEMININE.pak
+    ³   ³           el_MASCULINE.pak
+    ³   ³           el_NEUTER.pak
+    ³   ³           en-GB.pak
+    ³   ³           en-GB_FEMININE.pak
+    ³   ³           en-GB_MASCULINE.pak
+    ³   ³           en-GB_NEUTER.pak
+    ³   ³           en-US.pak
+    ³   ³           en-US_FEMININE.pak
+    ³   ³           en-US_MASCULINE.pak
+    ³   ³           en-US_NEUTER.pak
+    ³   ³           es-419.pak
+    ³   ³           es-419_FEMININE.pak
+    ³   ³           es-419_MASCULINE.pak
+    ³   ³           es-419_NEUTER.pak
+    ³   ³           es.pak
+    ³   ³           es_FEMININE.pak
+    ³   ³           es_MASCULINE.pak
+    ³   ³           es_NEUTER.pak
+    ³   ³           et.pak
+    ³   ³           et_FEMININE.pak
+    ³   ³           et_MASCULINE.pak
+    ³   ³           et_NEUTER.pak
+    ³   ³           fa.pak
+    ³   ³           fa_FEMININE.pak
+    ³   ³           fa_MASCULINE.pak
+    ³   ³           fa_NEUTER.pak
+    ³   ³           fi.pak
+    ³   ³           fil.pak
+    ³   ³           fil_FEMININE.pak
+    ³   ³           fil_MASCULINE.pak
+    ³   ³           fil_NEUTER.pak
+    ³   ³           fi_FEMININE.pak
+    ³   ³           fi_MASCULINE.pak
+    ³   ³           fi_NEUTER.pak
+    ³   ³           fr.pak
+    ³   ³           fr_FEMININE.pak
+    ³   ³           fr_MASCULINE.pak
+    ³   ³           fr_NEUTER.pak
+    ³   ³           gu.pak
+    ³   ³           gu_FEMININE.pak
+    ³   ³           gu_MASCULINE.pak
+    ³   ³           gu_NEUTER.pak
+    ³   ³           he.pak
+    ³   ³           he_FEMININE.pak
+    ³   ³           he_MASCULINE.pak
+    ³   ³           he_NEUTER.pak
+    ³   ³           hi.pak
+    ³   ³           hi_FEMININE.pak
+    ³   ³           hi_MASCULINE.pak
+    ³   ³           hi_NEUTER.pak
+    ³   ³           hr.pak
+    ³   ³           hr_FEMININE.pak
+    ³   ³           hr_MASCULINE.pak
+    ³   ³           hr_NEUTER.pak
+    ³   ³           hu.pak
+    ³   ³           hu_FEMININE.pak
+    ³   ³           hu_MASCULINE.pak
+    ³   ³           hu_NEUTER.pak
+    ³   ³           id.pak
+    ³   ³           id_FEMININE.pak
+    ³   ³           id_MASCULINE.pak
+    ³   ³           id_NEUTER.pak
+    ³   ³           it.pak
+    ³   ³           it_FEMININE.pak
+    ³   ³           it_MASCULINE.pak
+    ³   ³           it_NEUTER.pak
+    ³   ³           ja.pak
+    ³   ³           ja_FEMININE.pak
+    ³   ³           ja_MASCULINE.pak
+    ³   ³           ja_NEUTER.pak
+    ³   ³           kn.pak
+    ³   ³           kn_FEMININE.pak
+    ³   ³           kn_MASCULINE.pak
+    ³   ³           kn_NEUTER.pak
+    ³   ³           ko.pak
+    ³   ³           ko_FEMININE.pak
+    ³   ³           ko_MASCULINE.pak
+    ³   ³           ko_NEUTER.pak
+    ³   ³           lt.pak
+    ³   ³           lt_FEMININE.pak
+    ³   ³           lt_MASCULINE.pak
+    ³   ³           lt_NEUTER.pak
+    ³   ³           lv.pak
+    ³   ³           lv_FEMININE.pak
+    ³   ³           lv_MASCULINE.pak
+    ³   ³           lv_NEUTER.pak
+    ³   ³           ml.pak
+    ³   ³           ml_FEMININE.pak
+    ³   ³           ml_MASCULINE.pak
+    ³   ³           ml_NEUTER.pak
+    ³   ³           mr.pak
+    ³   ³           mr_FEMININE.pak
+    ³   ³           mr_MASCULINE.pak
+    ³   ³           mr_NEUTER.pak
+    ³   ³           ms.pak
+    ³   ³           ms_FEMININE.pak
+    ³   ³           ms_MASCULINE.pak
+    ³   ³           ms_NEUTER.pak
+    ³   ³           nb.pak
+    ³   ³           nb_FEMININE.pak
+    ³   ³           nb_MASCULINE.pak
+    ³   ³           nb_NEUTER.pak
+    ³   ³           nl.pak
+    ³   ³           nl_FEMININE.pak
+    ³   ³           nl_MASCULINE.pak
+    ³   ³           nl_NEUTER.pak
+    ³   ³           pl.pak
+    ³   ³           pl_FEMININE.pak
+    ³   ³           pl_MASCULINE.pak
+    ³   ³           pl_NEUTER.pak
+    ³   ³           pt-BR.pak
+    ³   ³           pt-BR_FEMININE.pak
+    ³   ³           pt-BR_MASCULINE.pak
+    ³   ³           pt-BR_NEUTER.pak
+    ³   ³           pt-PT.pak
+    ³   ³           pt-PT_FEMININE.pak
+    ³   ³           pt-PT_MASCULINE.pak
+    ³   ³           pt-PT_NEUTER.pak
+    ³   ³           ro.pak
+    ³   ³           ro_FEMININE.pak
+    ³   ³           ro_MASCULINE.pak
+    ³   ³           ro_NEUTER.pak
+    ³   ³           ru.pak
+    ³   ³           ru_FEMININE.pak
+    ³   ³           ru_MASCULINE.pak
+    ³   ³           ru_NEUTER.pak
+    ³   ³           sk.pak
+    ³   ³           sk_FEMININE.pak
+    ³   ³           sk_MASCULINE.pak
+    ³   ³           sk_NEUTER.pak
+    ³   ³           sl.pak
+    ³   ³           sl_FEMININE.pak
+    ³   ³           sl_MASCULINE.pak
+    ³   ³           sl_NEUTER.pak
+    ³   ³           sr.pak
+    ³   ³           sr_FEMININE.pak
+    ³   ³           sr_MASCULINE.pak
+    ³   ³           sr_NEUTER.pak
+    ³   ³           sv.pak
+    ³   ³           sv_FEMININE.pak
+    ³   ³           sv_MASCULINE.pak
+    ³   ³           sv_NEUTER.pak
+    ³   ³           sw.pak
+    ³   ³           sw_FEMININE.pak
+    ³   ³           sw_MASCULINE.pak
+    ³   ³           sw_NEUTER.pak
+    ³   ³           ta.pak
+    ³   ³           ta_FEMININE.pak
+    ³   ³           ta_MASCULINE.pak
+    ³   ³           ta_NEUTER.pak
+    ³   ³           te.pak
+    ³   ³           te_FEMININE.pak
+    ³   ³           te_MASCULINE.pak
+    ³   ³           te_NEUTER.pak
+    ³   ³           th.pak
+    ³   ³           th_FEMININE.pak
+    ³   ³           th_MASCULINE.pak
+    ³   ³           th_NEUTER.pak
+    ³   ³           tr.pak
+    ³   ³           tr_FEMININE.pak
+    ³   ³           tr_MASCULINE.pak
+    ³   ³           tr_NEUTER.pak
+    ³   ³           uk.pak
+    ³   ³           uk_FEMININE.pak
+    ³   ³           uk_MASCULINE.pak
+    ³   ³           uk_NEUTER.pak
+    ³   ³           ur.pak
+    ³   ³           ur_FEMININE.pak
+    ³   ³           ur_MASCULINE.pak
+    ³   ³           ur_NEUTER.pak
+    ³   ³           vi.pak
+    ³   ³           vi_FEMININE.pak
+    ³   ³           vi_MASCULINE.pak
+    ³   ³           vi_NEUTER.pak
+    ³   ³           zh-CN.pak
+    ³   ³           zh-CN_FEMININE.pak
+    ³   ³           zh-CN_MASCULINE.pak
+    ³   ³           zh-CN_NEUTER.pak
+    ³   ³           zh-TW.pak
+    ³   ³           zh-TW_FEMININE.pak
+    ³   ³           zh-TW_MASCULINE.pak
+    ³   ³           zh-TW_NEUTER.pak
+    ³   ³           
+    ³   ÀÄÄÄRelease
+    ÃÄÄÄlib
+    ³   ÀÄÄÄRCWF
+    ³       ÀÄÄÄ2021.2.615.40
+    ³               app.manifest
+    ³               distribution.xml
+    ³               MediaFoundation.dll
+    ³               Microsoft.AnalysisServices.AdomdClient.dll
+    ³               Microsoft.MSXML.dll
+    ³               Microsoft.Toolkit.Uwp.Notifications.dll
+    ³               RadControlSpy.dll
+    ³               System.ValueTuple.dll
+    ³               Telerik.Documents.SpreadsheetStreaming.dll
+    ³               Telerik.Documents.SpreadsheetStreaming.xml
+    ³               Telerik.WinControls.ChartView.dll
+    ³               Telerik.WinControls.ChartView.XML
+    ³               Telerik.WinControls.dll
+    ³               Telerik.WinControls.GridView.dll
+    ³               Telerik.WinControls.GridView.XML
+    ³               Telerik.WinControls.PdfViewer.dll
+    ³               Telerik.WinControls.PdfViewer.XML
+    ³               Telerik.WinControls.PivotGrid.dll
+    ³               Telerik.WinControls.PivotGrid.XML
+    ³               Telerik.WinControls.RadChart.dll
+    ³               Telerik.WinControls.RadChart.xml
+    ³               Telerik.WinControls.RadDiagram.dll
+    ³               Telerik.WinControls.RadDiagram.XML
+    ³               Telerik.WinControls.RadDock.dll
+    ³               Telerik.WinControls.RadDock.XML
+    ³               Telerik.WinControls.RadMap.dll
+    ³               Telerik.WinControls.RadMap.XML
+    ³               Telerik.WinControls.RadMarkupEditor.dll
+    ³               Telerik.WinControls.RadMarkupEditor.XML
+    ³               Telerik.WinControls.RadSpreadsheet.dll
+    ³               Telerik.WinControls.RadSpreadsheet.dll.config
+    ³               Telerik.WinControls.RadSpreadsheet.XML
+    ³               Telerik.WinControls.RadToastNotification.Design.dll
+    ³               Telerik.WinControls.RadToastNotification.dll
+    ³               Telerik.WinControls.RadToastNotification.xml
+    ³               Telerik.WinControls.RadWebCam.dll
+    ³               Telerik.WinControls.RadWebCam.XML
+    ³               Telerik.WinControls.RichTextEditor.dll
+    ³               Telerik.WinControls.RichTextEditor.XML
+    ³               Telerik.WinControls.Scheduler.dll
+    ³               Telerik.WinControls.Scheduler.XML
+    ³               Telerik.WinControls.SpellChecker.dll
+    ³               Telerik.WinControls.SpellChecker.XML
+    ³               Telerik.WinControls.SyntaxEditor.dll
+    ³               Telerik.WinControls.SyntaxEditor.XML
+    ³               Telerik.WinControls.Themes.Aqua.dll
+    ³               Telerik.WinControls.Themes.Breeze.dll
+    ³               Telerik.WinControls.Themes.Crystal.dll
+    ³               Telerik.WinControls.Themes.CrystalDark.dll
+    ³               Telerik.WinControls.Themes.Desert.dll
+    ³               Telerik.WinControls.Themes.Fluent.dll
+    ³               Telerik.WinControls.Themes.FluentDark.dll
+    ³               Telerik.WinControls.Themes.HighContrastBlack.dll
+    ³               Telerik.WinControls.Themes.Material.dll
+    ³               Telerik.WinControls.Themes.MaterialBlueGrey.dll
+    ³               Telerik.WinControls.Themes.MaterialPink.dll
+    ³               Telerik.WinControls.Themes.MaterialTeal.dll
+    ³               Telerik.WinControls.Themes.Office2007Black.dll
+    ³               Telerik.WinControls.Themes.Office2007Silver.dll
+    ³               Telerik.WinControls.Themes.Office2010Black.dll
+    ³               Telerik.WinControls.Themes.Office2010Blue.dll
+    ³               Telerik.WinControls.Themes.Office2010Silver.dll
+    ³               Telerik.WinControls.Themes.Office2013Dark.dll
+    ³               Telerik.WinControls.Themes.Office2013Light.dll
+    ³               Telerik.WinControls.Themes.Office2019.dll
+    ³               Telerik.WinControls.Themes.TelerikMetro.dll
+    ³               Telerik.WinControls.Themes.TelerikMetroBlue.dll
+    ³               Telerik.WinControls.Themes.TelerikMetroTouch.dll
+    ³               Telerik.WinControls.Themes.VisualStudio2012Dark.dll
+    ³               Telerik.WinControls.Themes.VisualStudio2012Light.dll
+    ³               Telerik.WinControls.Themes.Windows7.dll
+    ³               Telerik.WinControls.Themes.Windows8.dll
+    ³               Telerik.WinControls.UI.Design.dll
+    ³               Telerik.WinControls.UI.dll
+    ³               Telerik.WinControls.UI.XML
+    ³               Telerik.WinControls.XML
+    ³               Telerik.Windows.Documents.CMapUtils.dll
+    ³               Telerik.Windows.Documents.CMapUtils.xml
+    ³               Telerik.Windows.Documents.Core.dll
+    ³               Telerik.Windows.Documents.Core.xml
+    ³               Telerik.Windows.Documents.Fixed.dll
+    ³               Telerik.Windows.Documents.Fixed.xml
+    ³               Telerik.Windows.Documents.Flow.dll
+    ³               Telerik.Windows.Documents.Flow.FormatProviders.Doc.dll
+    ³               Telerik.Windows.Documents.Flow.FormatProviders.Doc.xml
+    ³               Telerik.Windows.Documents.Flow.FormatProviders.Pdf.dll
+    ³               Telerik.Windows.Documents.Flow.FormatProviders.Pdf.xml
+    ³               Telerik.Windows.Documents.Flow.xml
+    ³               Telerik.Windows.Documents.Spreadsheet.dll
+    ³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll
+    ³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.xml
+    ³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf.dll
+    ³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf.xml
+    ³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Xls.dll
+    ³               Telerik.Windows.Documents.Spreadsheet.FormatProviders.Xls.xml
+    ³               Telerik.Windows.Documents.Spreadsheet.xml
+    ³               Telerik.Windows.MediaFoundation.dll
+    ³               Telerik.Windows.Zip.dll
+    ³               Telerik.Windows.Zip.xml
+    ³               TelerikCommon.dll
+    ³               TelerikData.dll
+    ³               TelerikData.XML
+    ³               TelerikExport.dll
+    ³               TelerikExport.XML
+    ³               TelerikProviderForGoogleAnalytics.dll
+    ³               ThemeViewer.exe
+    ³               ThemeViewer.exe.config
+    ³               VisualStyleBuilder.Design.dll
+    ³               VisualStyleBuilder.exe
+    ³               VisualStyleBuilder.exe.config
+    ³               
+    ÃÄÄÄlocalweb
+    ³   ÃÄÄÄcss
+    ³   ³       bootstrap.min.css
+    ³   ³       
+    ³   ÃÄÄÄhtml
+    ³   ³       billing_form.html
+    ³   ³       
+    ³   ÀÄÄÄjs
+    ³           bootstrap.bundle.min.js
+    ³           JavaScript1.js
+    ³           
+    ÃÄÄÄMainForm
+    ÃÄÄÄobj
+    ³   ÀÄÄÄx86
+    ³       ÀÄÄÄDebug
+    ³           ³   .NETFramework,Version=v4.7.2.AssemblyAttributes.cs
+    ³           ³   DesignTimeResolveAssemblyReferences.cache
+    ³           ³   DesignTimeResolveAssemblyReferencesInput.cache
+    ³           ³   Swift_Bill.csproj.AssemblyReference.cache
+    ³           ³   Swift_Bill.csproj.CopyComplete
+    ³           ³   Swift_Bill.csproj.CoreCompileInputs.cache
+    ³           ³   Swift_Bill.csproj.FileListAbsolute.txt
+    ³           ³   Swift_Bill.csproj.GenerateResource.cache
+    ³           ³   Swift_Bill.exe
+    ³           ³   swift_bill.exe.licenses
+    ³           ³   Swift_Bill.MainForm.resources
+    ³           ³   Swift_Bill.pdb
+    ³           ³   Swift_Bill.Properties.Resources.resources
+    ³           ³   
+    ³           ÀÄÄÄTempPE
+    ÃÄÄÄpackages
+    ³   ÃÄÄÄCefSharp.Common.146.0.100
+    ³   ³   ³   .signature.p7s
+    ³   ³   ³   CefSharp.Common.146.0.100.nupkg
+    ³   ³   ³   LICENSE
+    ³   ³   ³   
+    ³   ³   ÃÄÄÄbuild
+    ³   ³   ³       app.config.x64.transform
+    ³   ³   ³       app.config.x86.transform
+    ³   ³   ³       CefSharp.Common.props
+    ³   ³   ³       CefSharp.Common.targets
+    ³   ³   ³       
+    ³   ³   ÃÄÄÄbuildTransitive
+    ³   ³   ³       CefSharp.Common.props
+    ³   ³   ³       CefSharp.Common.targets
+    ³   ³   ³       
+    ³   ³   ÃÄÄÄCefSharp
+    ³   ³   ³   ÃÄÄÄx64
+    ³   ³   ³   ³       CefSharp.BrowserSubprocess.Core.dll
+    ³   ³   ³   ³       CefSharp.BrowserSubprocess.Core.pdb
+    ³   ³   ³   ³       CefSharp.BrowserSubprocess.exe
+    ³   ³   ³   ³       CefSharp.BrowserSubprocess.pdb
+    ³   ³   ³   ³       CefSharp.Core.Runtime.dll
+    ³   ³   ³   ³       CefSharp.Core.Runtime.pdb
+    ³   ³   ³   ³       CefSharp.Core.Runtime.xml
+    ³   ³   ³   ³       
+    ³   ³   ³   ÀÄÄÄx86
+    ³   ³   ³           CefSharp.BrowserSubprocess.Core.dll
+    ³   ³   ³           CefSharp.BrowserSubprocess.Core.pdb
+    ³   ³   ³           CefSharp.BrowserSubprocess.exe
+    ³   ³   ³           CefSharp.BrowserSubprocess.pdb
+    ³   ³   ³           CefSharp.Core.Runtime.dll
+    ³   ³   ³           CefSharp.Core.Runtime.pdb
+    ³   ³   ³           CefSharp.Core.Runtime.xml
+    ³   ³   ³           
+    ³   ³   ÃÄÄÄlib
+    ³   ³   ³   ÀÄÄÄnet462
+    ³   ³   ³           CefSharp.Core.dll
+    ³   ³   ³           CefSharp.Core.pdb
+    ³   ³   ³           CefSharp.Core.XML
+    ³   ³   ³           CefSharp.dll
+    ³   ³   ³           CefSharp.pdb
+    ³   ³   ³           CefSharp.XML
+    ³   ³   ³           
+    ³   ³   ÀÄÄÄsrc
+    ³   ³       ÃÄÄÄCefSharp
+    ³   ³       ³   ³   AcceleratedPaintInfo.cs
+    ³   ³       ³   ³   AsyncExtensions.cs
+    ³   ³       ³   ³   BindingOptions.cs
+    ³   ³       ³   ³   CefCustomScheme.cs
+    ³   ³       ³   ³   CefLibraryHandle.cs
+    ³   ³       ³   ³   CefRuntime.cs
+    ³   ³       ³   ³   CefSharpSettings.cs
+    ³   ³       ³   ³   Cookie.cs
+    ³   ³       ³   ³   DefaultApp.cs
+    ³   ³       ³   ³   DependencyChecker.cs
+    ³   ³       ³   ³   DomNode.cs
+    ³   ³       ³   ³   DownloadItem.cs
+    ³   ³       ³   ³   IApp.cs
+    ³   ³       ³   ³   IBrowser.cs
+    ³   ³       ³   ³   IBrowserHost.cs
+    ³   ³       ³   ³   IBrowserSettings.cs
+    ³   ³       ³   ³   IChromiumWebBrowserBase.cs
+    ³   ³       ³   ³   IContextMenuParams.cs
+    ³   ³       ³   ³   ICookieManager.cs
+    ³   ³       ³   ³   IDomNode.cs
+    ³   ³       ³   ³   IDragData.cs
+    ³   ³       ³   ³   IFrame.cs
+    ³   ³       ³   ³   IImage.cs
+    ³   ³       ³   ³   IJavascriptObjectRepository.cs
+    ³   ³       ³   ³   IMenuModel.cs
+    ³   ³       ³   ³   IPopupFeatures.cs
+    ³   ³       ³   ³   IPostData.cs
+    ³   ³       ³   ³   IPostDataElement.cs
+    ³   ³       ³   ³   IRegistration.cs
+    ³   ³       ³   ³   IRequest.cs
+    ³   ³       ³   ³   IRequestContext.cs
+    ³   ³       ³   ³   IResourceRequestHandlerFactory.cs
+    ³   ³       ³   ³   IResponse.cs
+    ³   ³       ³   ³   IResponseFilter.cs
+    ³   ³       ³   ³   ISchemeRegistrar.cs
+    ³   ³       ³   ³   ISslInfo.cs
+    ³   ³       ³   ³   IUrlRequest.cs
+    ³   ³       ³   ³   IUrlRequestClient.cs
+    ³   ³       ³   ³   IValue.cs
+    ³   ³       ³   ³   IWebBrowser.cs
+    ³   ³       ³   ³   IWindowInfo.cs
+    ³   ³       ³   ³   JavascriptException.cs
+    ³   ³       ³   ³   JavascriptIgnoreAttribute.cs
+    ³   ³       ³   ³   JavascriptResponse.cs
+    ³   ³       ³   ³   JavascriptStackFrame.cs
+    ³   ³       ³   ³   LoadUrlAsyncResponse.cs
+    ³   ³       ³   ³   NavigationEntry.cs
+    ³   ³       ³   ³   PdfPrintSettings.cs
+    ³   ³       ³   ³   PostDataExtensions.cs
+    ³   ³       ³   ³   ProxyOptions.cs
+    ³   ³       ³   ³   RequestContextExtensions.cs
+    ³   ³       ³   ³   ResourceHandler.cs
+    ³   ³       ³   ³   ResourceRequestHandlerFactory.cs
+    ³   ³       ³   ³   ResourceRequestHandlerFactoryItem.cs
+    ³   ³       ³   ³   SslStatus.cs
+    ³   ³       ³   ³   UrlParts.cs
+    ³   ³       ³   ³   UrlRequestClient.cs
+    ³   ³       ³   ³   WaitForNavigationAsyncResponse.cs
+    ³   ³       ³   ³   WaitForSelectorAsyncResponse.cs
+    ³   ³       ³   ³   WebBrowserExtensions.cs
+    ³   ³       ³   ³   
+    ³   ³       ³   ÃÄÄÄCallback
+    ³   ³       ³   ³       IAuthCallback.cs
+    ³   ³       ³   ³       IBeforeDownloadCallback.cs
+    ³   ³       ³   ³       ICallback.cs
+    ³   ³       ³   ³       ICompletionCallback.cs
+    ³   ³       ³   ³       IDeleteCookiesCallback.cs
+    ³   ³       ³   ³       IDevToolsMessageObserver.cs
+    ³   ³       ³   ³       IDownloadItemCallback.cs
+    ³   ³       ³   ³       IFileDialogCallback.cs
+    ³   ³       ³   ³       IJavascriptCallback.cs
+    ³   ³       ³   ³       IJsDialogCallback.cs
+    ³   ³       ³   ³       IMediaAccessCallback.cs
+    ³   ³       ³   ³       IPermissionPromptCallback.cs
+    ³   ³       ³   ³       IPrintToPdfCallback.cs
+    ³   ³       ³   ³       IRequestCallback.cs
+    ³   ³       ³   ³       IResolveCallback.cs
+    ³   ³       ³   ³       IResourceReadCallback.cs
+    ³   ³       ³   ³       IResourceSkipCallback.cs
+    ³   ³       ³   ³       IRunContextMenuCallback.cs
+    ³   ³       ³   ³       IRunFileDialogCallback.cs
+    ³   ³       ³   ³       ISelectClientCertificateCallback.cs
+    ³   ³       ³   ³       ISetCookieCallback.cs
+    ³   ³       ³   ³       NoOpCompletionCallback.cs
+    ³   ³       ³   ³       TaskCompletionCallback.cs
+    ³   ³       ³   ³       TaskDeleteCookiesCallback.cs
+    ³   ³       ³   ³       TaskPrintToPdfCallback.cs
+    ³   ³       ³   ³       TaskResolveCallback.cs
+    ³   ³       ³   ³       TaskSetCookieCallback.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄEnums
+    ³   ³       ³   ³       AlphaType.cs
+    ³   ³       ³   ³       CefErrorCode.cs
+    ³   ³       ³   ³       CefEventFlags.cs
+    ³   ³       ³   ³       CefFileDialogMode.cs
+    ³   ³       ³   ³       CefFocusSource.cs
+    ³   ³       ³   ³       CefJsDialogType.cs
+    ³   ³       ³   ³       CefMenuCommand.cs
+    ³   ³       ³   ³       CefPdfPrintMarginType.cs
+    ³   ³       ³   ³       CefReturnValue.cs
+    ³   ³       ³   ³       CefRuntimeStyle.cs
+    ³   ³       ³   ³       CefState.cs
+    ³   ³       ³   ³       CefTerminationStatus.cs
+    ³   ³       ³   ³       CefThreadIds.cs
+    ³   ³       ³   ³       CertStatus.cs
+    ³   ³       ³   ³       ChannelLayout.cs
+    ³   ³       ³   ³       ColorType.cs
+    ³   ³       ³   ³       CompositionUnderlineStyle.cs
+    ³   ³       ³   ³       ContentSettingTypes.cs
+    ³   ³       ³   ³       ContentSettingValues.cs
+    ³   ³       ³   ³       ContextMenuEditState.cs
+    ³   ³       ³   ³       ContextMenuMediaState.cs
+    ³   ³       ³   ³       ContextMenuMediaType.cs
+    ³   ³       ³   ³       ContextMenuType.cs
+    ³   ³       ³   ³       CookiePriority.cs
+    ³   ³       ³   ³       CookieSameSite.cs
+    ³   ³       ³   ³       CursorType.cs
+    ³   ³       ³   ³       DragOperationsMask.cs
+    ³   ³       ³   ³       FilterStatus.cs
+    ³   ³       ³   ³       KeyEventType.cs
+    ³   ³       ³   ³       KeyType.cs
+    ³   ³       ³   ³       LogSeverity.cs
+    ³   ³       ³   ³       MediaAccessPermissionType.cs
+    ³   ³       ³   ³       MenuItemType.cs
+    ³   ³       ³   ³       MouseButtonType.cs
+    ³   ³       ³   ³       PaintElementType.cs
+    ³   ³       ³   ³       PermissionRequestResult.cs
+    ³   ³       ³   ³       PermissionRequestType.cs
+    ³   ³       ³   ³       PointerType.cs
+    ³   ³       ³   ³       PostDataElementType.cs
+    ³   ³       ³   ³       ReferrerPolicy.cs
+    ³   ³       ³   ³       ResourceType.cs
+    ³   ³       ³   ³       ResultCode.cs
+    ³   ³       ³   ³       SchemeOptions.cs
+    ³   ³       ³   ³       SslContentStatus.cs
+    ³   ³       ³   ³       SslVersion.cs
+    ³   ³       ³   ³       TextInputMode.cs
+    ³   ³       ³   ³       TouchEventType.cs
+    ³   ³       ³   ³       TransitionType.cs
+    ³   ³       ³   ³       UrlRequestFlags.cs
+    ³   ³       ³   ³       UrlRequestStatus.cs
+    ³   ³       ³   ³       ValueType.cs
+    ³   ³       ³   ³       WindowOpenDisposition.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄEvent
+    ³   ³       ³   ³       AddressChangedEventArgs.cs
+    ³   ³       ³   ³       ConsoleMessageEventArgs.cs
+    ³   ³       ³   ³       FrameLoadEndEventArgs.cs
+    ³   ³       ³   ³       FrameLoadStartEventArgs.cs
+    ³   ³       ³   ³       JavascriptBindingCompleteEventArgs.cs
+    ³   ³       ³   ³       JavascriptBindingEventArgs.cs
+    ³   ³       ³   ³       JavascriptBindingMultipleCompleteEventArgs.cs
+    ³   ³       ³   ³       JavascriptMessageReceivedEventArgs.cs
+    ³   ³       ³   ³       LoadErrorEventArgs.cs
+    ³   ³       ³   ³       LoadingStateChangedEventArgs.cs
+    ³   ³       ³   ³       StatusMessageEventHandler.cs
+    ³   ³       ³   ³       TitleChangedEventArgs.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄHandler
+    ³   ³       ³   ³       AccessibilityHandler.cs
+    ³   ³       ³   ³       AudioHandler.cs
+    ³   ³       ³   ³       BrowserProcessHandler.cs
+    ³   ³       ³   ³       ContextMenuHandler.cs
+    ³   ³       ³   ³       CookieAccessFilter.cs
+    ³   ³       ³   ³       DialogHandler.cs
+    ³   ³       ³   ³       DisplayHandler.cs
+    ³   ³       ³   ³       DownloadHandler.cs
+    ³   ³       ³   ³       DragHandler .cs
+    ³   ³       ³   ³       FindHandler.cs
+    ³   ³       ³   ³       FocusHandler.cs
+    ³   ³       ³   ³       FrameHandler.cs
+    ³   ³       ³   ³       IAccessibilityHandler.cs
+    ³   ³       ³   ³       IAudioHandler.cs
+    ³   ³       ³   ³       IBrowserProcessHandler.cs
+    ³   ³       ³   ³       IContextMenuHandler.cs
+    ³   ³       ³   ³       ICookieAccessFilter.cs
+    ³   ³       ³   ³       IDialogHandler.cs
+    ³   ³       ³   ³       IDisplayHandler.cs
+    ³   ³       ³   ³       IDownloadHandler.cs
+    ³   ³       ³   ³       IDragHandler.cs
+    ³   ³       ³   ³       IFindHandler.cs
+    ³   ³       ³   ³       IFocusHandler.cs
+    ³   ³       ³   ³       IFrameHandler.cs
+    ³   ³       ³   ³       IJsDialogHandler.cs
+    ³   ³       ³   ³       IKeyboardHandler.cs
+    ³   ³       ³   ³       ILifeSpanHandler.cs
+    ³   ³       ³   ³       ILoadHandler.cs
+    ³   ³       ³   ³       IPermissionHandler.cs
+    ³   ³       ³   ³       IRenderProcessMessageHandler.cs
+    ³   ³       ³   ³       IRequestContextHandler.cs
+    ³   ³       ³   ³       IRequestHandler.cs
+    ³   ³       ³   ³       IResourceHandler.cs
+    ³   ³       ³   ³       IResourceRequestHandler.cs
+    ³   ³       ³   ³       JsDialogHandler.cs
+    ³   ³       ³   ³       KeyboardHandler.cs
+    ³   ³       ³   ³       LifeSpanHandler.cs
+    ³   ³       ³   ³       LoadHandler.cs
+    ³   ³       ³   ³       PermissionHandler.cs
+    ³   ³       ³   ³       RequestContextHandler.cs
+    ³   ³       ³   ³       RequestHandler.cs
+    ³   ³       ³   ³       ResourceRequestHandler.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄInternals
+    ³   ³       ³   ³   ³   BaseTimeConverter.cs
+    ³   ³       ³   ³   ³   BrowserRefCounter.cs
+    ³   ³       ³   ³   ³   ByteArrayResourceHandler.cs
+    ³   ³       ³   ³   ³   CefSharpArguments.cs
+    ³   ³       ³   ³   ³   CefThread.cs
+    ³   ³       ³   ³   ³   CefTimeUtils.cs
+    ³   ³       ³   ³   ³   CommandLineArgDictionary.cs
+    ³   ³       ³   ³   ³   CommandLineArgsParser.cs
+    ³   ³       ³   ³   ³   ConcurrentMethodRunnerQueue.cs
+    ³   ³       ³   ³   ³   CookieManagerDecorator.cs
+    ³   ³       ³   ³   ³   FileResourceHandler.cs
+    ³   ³       ³   ³   ³   FramePendingTaskRepository.cs
+    ³   ³       ³   ³   ³   FreezableBase.cs
+    ³   ³       ³   ³   ³   GlobalContextInitialized.cs
+    ³   ³       ³   ³   ³   HeaderNameValueCollection.cs
+    ³   ³       ³   ³   ³   IBaseTimeConverter.cs
+    ³   ³       ³   ³   ³   IBrowserAdapter.cs
+    ³   ³       ³   ³   ³   IBrowserRefCounter.cs
+    ³   ³       ³   ³   ³   IJavascriptCallbackFactory.cs
+    ³   ³       ³   ³   ³   IJavascriptObjectRepositoryInternal.cs
+    ³   ³       ³   ³   ³   IMethodRunnerQueue.cs
+    ³   ³       ³   ³   ³   InitializeAsyncBrowserProcessHandler.cs
+    ³   ³       ³   ³   ³   InMemoryResourceRequestHandler.cs
+    ³   ³       ³   ³   ³   IntPtrExtensions.cs
+    ³   ³       ³   ³   ³   IRenderWebBrowser.cs
+    ³   ³       ³   ³   ³   ITaskScheduler.cs
+    ³   ³       ³   ³   ³   IWebBrowserInternal.cs
+    ³   ³       ³   ³   ³   JavascriptCallback.cs
+    ³   ³       ³   ³   ³   JavascriptMethod.cs
+    ³   ³       ³   ³   ³   JavascriptObject.cs
+    ³   ³       ³   ³   ³   JavascriptObjectRepository.cs
+    ³   ³       ³   ³   ³   JavascriptProperty.cs
+    ³   ³       ³   ³   ³   MethodInvocation.cs
+    ³   ³       ³   ³   ³   MethodInvocationCompleteArgs.cs
+    ³   ³       ³   ³   ³   MethodInvocationResult.cs
+    ³   ³       ³   ³   ³   MethodParameter.cs
+    ³   ³       ³   ³   ³   MethodRunnerQueue.cs
+    ³   ³       ³   ³   ³   MimeTypeMapping.cs
+    ³   ³       ³   ³   ³   NoFocusHandler.cs
+    ³   ³       ³   ³   ³   NoOpBrowserRefCounter.cs
+    ³   ³       ³   ³   ³   ParentProcessMonitor.cs
+    ³   ³       ³   ³   ³   PathCheck.cs
+    ³   ³       ³   ³   ³   PendingTaskRepository.cs
+    ³   ³       ³   ³   ³   ReflectionUtils.cs
+    ³   ³       ³   ³   ³   RenderprocessClientFactory.cs
+    ³   ³       ³   ³   ³   StringCheck.cs
+    ³   ³       ³   ³   ³   TaskExtensions.cs
+    ³   ³       ³   ³   ³   TaskTimeoutExtensions.cs
+    ³   ³       ³   ³   ³   TryCallMethodResult.cs
+    ³   ³       ³   ³   ³   
+    ³   ³       ³   ³   ÃÄÄÄJson
+    ³   ³       ³   ³   ³       JsonEnumConverter.cs
+    ³   ³       ³   ³   ³       JsonEnumConverterFactory.cs
+    ³   ³       ³   ³   ³       
+    ³   ³       ³   ³   ÃÄÄÄPartial
+    ³   ³       ³   ³   ³       ChromiumWebBrowser.Partial.cs
+    ³   ³       ³   ³   ³       
+    ³   ³       ³   ³   ÃÄÄÄTasks
+    ³   ³       ³   ³   ³       LimitedConcurrencyLevelTaskScheduler.cs
+    ³   ³       ³   ³   ³       SyncContextTaskCompletionSource.cs
+    ³   ³       ³   ³   ³       
+    ³   ³       ³   ³   ÀÄÄÄWcf
+    ³   ³       ³   ³           BrowserProcessResponse.cs
+    ³   ³       ³   ³           BrowserProcessService.cs
+    ³   ³       ³   ³           BrowserProcessServiceHost.cs
+    ³   ³       ³   ³           IBrowserProcess.cs
+    ³   ³       ³   ³           JavascriptCallbackEndpointBehavior.cs
+    ³   ³       ³   ³           JavascriptCallbackSurrogate.cs
+    ³   ³       ³   ³           WcfExtensions.cs
+    ³   ³       ³   ³           
+    ³   ³       ³   ÃÄÄÄJavascriptBinding
+    ³   ³       ³   ³       CamelCaseJavascriptNameConverter.cs
+    ³   ³       ³   ³       IJavascriptNameConverter.cs
+    ³   ³       ³   ³       JavascriptBindingExtensions.cs
+    ³   ³       ³   ³       JavascriptBindingSettings.cs
+    ³   ³       ³   ³       LegacyCamelCaseJavascriptNameConverter.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄLagacy
+    ³   ³       ³   ³       ResourceHandler.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄModelBinding
+    ³   ³       ³   ³       BindingMemberInfo.cs
+    ³   ³       ³   ³       DefaultBinder.cs
+    ³   ³       ³   ³       IAsyncMethodInterceptor.cs
+    ³   ³       ³   ³       IBinder.cs
+    ³   ³       ³   ³       IMethodInterceptor.cs
+    ³   ³       ³   ³       IPropertyInterceptor.cs
+    ³   ³       ³   ³       ModelBindingExtensions.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄobj
+    ³   ³       ³   ³   ÀÄÄÄRelease
+    ³   ³       ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+    ³   ³       ³   ³           
+    ³   ³       ³   ÃÄÄÄPreferences
+    ³   ³       ³   ³       SetPreferenceResponse.cs
+    ³   ³       ³   ³       SetProxyResponse.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄProperties
+    ³   ³       ³   ³       AssemblyInfo.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄRenderProcess
+    ³   ³       ³   ³       IRenderProcessHandler.cs
+    ³   ³       ³   ³       IV8Context.cs
+    ³   ³       ³   ³       V8Exception.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄResponseFilter
+    ³   ³       ³   ³       StreamResponseFilter.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄSchemeHandler
+    ³   ³       ³   ³       FolderSchemeHandlerFactory.cs
+    ³   ³       ³   ³       ISchemeHandlerFactory.cs
+    ³   ³       ³   ³       OwinResourceHandler.cs
+    ³   ³       ³   ³       OwinSchemeHandlerFactory.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄStructs
+    ³   ³       ³   ³       AudioParamaters.cs
+    ³   ³       ³   ³       CompositionUnderline.cs
+    ³   ³       ³   ³       CursorInfo.cs
+    ³   ³       ³   ³       DomRect.cs
+    ³   ³       ³   ³       DraggableRegion.cs
+    ³   ³       ³   ³       KeyEvent.cs
+    ³   ³       ³   ³       MouseEvent.cs
+    ³   ³       ³   ³       Point.cs
+    ³   ³       ³   ³       Range.cs
+    ³   ³       ³   ³       Rect.cs
+    ³   ³       ³   ³       ResolveCallbackResult.cs
+    ³   ³       ³   ³       ScreenInfo.cs
+    ³   ³       ³   ³       Size.cs
+    ³   ³       ³   ³       TouchEvent.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄVisitor
+    ³   ³       ³   ³       ICookieVisitor.cs
+    ³   ³       ³   ³       INavigationEntryVisitor.cs
+    ³   ³       ³   ³       IStringVisitor.cs
+    ³   ³       ³   ³       TaskCookieVisitor.cs
+    ³   ³       ³   ³       TaskNavigationEntryVisitor.cs
+    ³   ³       ³   ³       TaskStringVisitor.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÀÄÄÄWeb
+    ³   ³       ³           HtmlString.cs
+    ³   ³       ³           JsonString.cs
+    ³   ³       ³           
+    ³   ³       ÃÄÄÄCefSharp.BrowserSubprocess
+    ³   ³       ³   ³   Program.cs
+    ³   ³       ³   ³   Program.netcore.cs
+    ³   ³       ³   ³   
+    ³   ³       ³   ÃÄÄÄobj
+    ³   ³       ³   ³   ÃÄÄÄx64
+    ³   ³       ³   ³   ³   ÀÄÄÄRelease
+    ³   ³       ³   ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+    ³   ³       ³   ³   ³           
+    ³   ³       ³   ³   ÀÄÄÄx86
+    ³   ³       ³   ³       ÀÄÄÄRelease
+    ³   ³       ³   ³               .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+    ³   ³       ³   ³               
+    ³   ³       ³   ÀÄÄÄProperties
+    ³   ³       ³           AssemblyInfo.cs
+    ³   ³       ³           
+    ³   ³       ÃÄÄÄCefSharp.BrowserSubprocess.Core
+    ³   ³       ³   ³   AssemblyInfo.cpp
+    ³   ³       ³   ³   BindObjectAsyncHandler.h
+    ³   ³       ³   ³   BrowserSubprocessExecutable.h
+    ³   ³       ³   ³   Cef.h
+    ³   ³       ³   ³   CefAppUnmanagedWrapper.cpp
+    ³   ³       ³   ³   CefAppUnmanagedWrapper.h
+    ³   ³       ³   ³   CefBrowserWrapper.h
+    ³   ³       ³   ³   JavascriptBindingSettings.h
+    ³   ³       ³   ³   JavascriptCallbackRegistry.cpp
+    ³   ³       ³   ³   JavascriptCallbackRegistry.h
+    ³   ³       ³   ³   JavascriptCallbackWrapper.h
+    ³   ³       ³   ³   JavascriptMethodHandler.cpp
+    ³   ³       ³   ³   JavascriptMethodHandler.h
+    ³   ³       ³   ³   JavascriptMethodWrapper.cpp
+    ³   ³       ³   ³   JavascriptMethodWrapper.h
+    ³   ³       ³   ³   JavascriptObjectWrapper.cpp
+    ³   ³       ³   ³   JavascriptObjectWrapper.h
+    ³   ³       ³   ³   JavascriptPostMessageHandler.h
+    ³   ³       ³   ³   JavascriptPromiseHandler.h
+    ³   ³       ³   ³   JavascriptPromiseResolverCatch.h
+    ³   ³       ³   ³   JavascriptPromiseResolverThen.h
+    ³   ³       ³   ³   JavascriptPropertyHandler.h
+    ³   ³       ³   ³   JavascriptPropertyWrapper.cpp
+    ³   ³       ³   ³   JavascriptPropertyWrapper.h
+    ³   ³       ³   ³   JavascriptRootObjectWrapper.cpp
+    ³   ³       ³   ³   JavascriptRootObjectWrapper.h
+    ³   ³       ³   ³   RegisterBoundObjectHandler.h
+    ³   ³       ³   ³   RegisterBoundObjectRegistry.h
+    ³   ³       ³   ³   resource.h
+    ³   ³       ³   ³   Stdafx.cpp
+    ³   ³       ³   ³   Stdafx.h
+    ³   ³       ³   ³   SubProcess.h
+    ³   ³       ³   ³   SubProcessApp.h
+    ³   ³       ³   ³   TypeUtils.cpp
+    ³   ³       ³   ³   TypeUtils.h
+    ³   ³       ³   ³   vcclr_local.h
+    ³   ³       ³   ³   WcfBrowserSubprocessExecutable.h
+    ³   ³       ³   ³   WcfEnabledSubProcess.cpp
+    ³   ³       ³   ³   WcfEnabledSubProcess.h
+    ³   ³       ³   ³   
+    ³   ³       ³   ÃÄÄÄAsync
+    ³   ³       ³   ³       JavascriptAsyncMethodCallback.cpp
+    ³   ³       ³   ³       JavascriptAsyncMethodCallback.h
+    ³   ³       ³   ³       JavascriptAsyncMethodHandler.cpp
+    ³   ³       ³   ³       JavascriptAsyncMethodHandler.h
+    ³   ³       ³   ³       JavascriptAsyncMethodWrapper.cpp
+    ³   ³       ³   ³       JavascriptAsyncMethodWrapper.h
+    ³   ³       ³   ³       JavascriptAsyncObjectWrapper.cpp
+    ³   ³       ³   ³       JavascriptAsyncObjectWrapper.h
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄobj
+    ³   ³       ³   ³   ÃÄÄÄWin32
+    ³   ³       ³   ³   ³   ÀÄÄÄRelease
+    ³   ³       ³   ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+    ³   ³       ³   ³   ³           
+    ³   ³       ³   ³   ÀÄÄÄx64
+    ³   ³       ³   ³       ÀÄÄÄRelease
+    ³   ³       ³   ³               .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+    ³   ³       ³   ³               
+    ³   ³       ³   ÃÄÄÄSerialization
+    ³   ³       ³   ³       JsObjectsSerialization.cpp
+    ³   ³       ³   ³       JsObjectsSerialization.h
+    ³   ³       ³   ³       V8Serialization.cpp
+    ³   ³       ³   ³       V8Serialization.h
+    ³   ³       ³   ³       
+    ³   ³       ³   ÀÄÄÄWrapper
+    ³   ³       ³           Browser.cpp
+    ³   ³       ³           Browser.h
+    ³   ³       ³           Frame.cpp
+    ³   ³       ³           Frame.h
+    ³   ³       ³           V8Context.h
+    ³   ³       ³           
+    ³   ³       ÃÄÄÄCefSharp.Core
+    ³   ³       ³   ³   BrowserSettings.cs
+    ³   ³       ³   ³   BrowserSettings.netcore.cs
+    ³   ³       ³   ³   Cef.cs
+    ³   ³       ³   ³   CefSettingsBase.cs
+    ³   ³       ³   ³   DevToolsExtensions.cs
+    ³   ³       ³   ³   DragData.cs
+    ³   ³       ³   ³   Initializer.cs
+    ³   ³       ³   ³   ManagedCefBrowserAdapter.cs
+    ³   ³       ³   ³   ModuleInitializerAttribute.cs
+    ³   ³       ³   ³   NativeMethodWrapper.cs
+    ³   ³       ³   ³   ObjectFactory.cs
+    ³   ³       ³   ³   PostData.cs
+    ³   ³       ³   ³   PostData.netcore.cs
+    ³   ³       ³   ³   PostDataElement.cs
+    ³   ³       ³   ³   PostDataElement.netcore.cs
+    ³   ³       ³   ³   Request.cs
+    ³   ³       ³   ³   Request.netcore.cs
+    ³   ³       ³   ³   RequestContext.cs
+    ³   ³       ³   ³   RequestContext.netcore.cs
+    ³   ³       ³   ³   RequestContextBuilder.cs
+    ³   ³       ³   ³   RequestContextSettings.cs
+    ³   ³       ³   ³   UrlRequest.cs
+    ³   ³       ³   ³   UrlRequest.netcore.cs
+    ³   ³       ³   ³   WebBrowserExtensionsEx.cs
+    ³   ³       ³   ³   WindowInfo.cs
+    ³   ³       ³   ³   WindowInfo.netcore.cs
+    ³   ³       ³   ³   
+    ³   ³       ³   ÃÄÄÄBrowserSubprocess
+    ³   ³       ³   ³       SelfHost.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄDevTools
+    ³   ³       ³   ³       DevToolsClient.cs
+    ³   ³       ³   ³       DevToolsClient.Generated.cs
+    ³   ³       ³   ³       DevToolsClient.Generated.netcore.cs
+    ³   ³       ³   ³       DevToolsClient.Partial.cs
+    ³   ³       ³   ³       DevToolsClientException.cs
+    ³   ³       ³   ³       DevToolsDomainBase.cs
+    ³   ³       ³   ³       DevToolsDomainEntityBase.cs
+    ³   ³       ³   ³       DevToolsDomainErrorResponse.cs
+    ³   ³       ³   ³       DevToolsDomainEventArgsBase.cs
+    ³   ³       ³   ³       DevToolsDomainResponseBase.cs
+    ³   ³       ³   ³       DevToolsErrorEventArgs.cs
+    ³   ³       ³   ³       DevToolsEventArgs.cs
+    ³   ³       ³   ³       DevToolsMethodResponse.cs
+    ³   ³       ³   ³       DevToolsMethodResponseContext.cs
+    ³   ³       ³   ³       EventProxy.cs
+    ³   ³       ³   ³       Headers.cs
+    ³   ³       ³   ³       IDevToolsClient.cs
+    ³   ³       ³   ³       IEventProxy.cs
+    ³   ³       ³   ³       MemoryDumpConfig.cs
+    ³   ³       ³   ³       TargetFilter.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄFluent
+    ³   ³       ³   ³       DownloadHandler.cs
+    ³   ³       ³   ³       DownloadHandlerBuilder.cs
+    ³   ³       ³   ³       UrlRequestClient.cs
+    ³   ³       ³   ³       UrlRequestClientBuilder.cs
+    ³   ³       ³   ³       
+    ³   ³       ³   ÃÄÄÄobj
+    ³   ³       ³   ³   ÀÄÄÄRelease
+    ³   ³       ³   ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+    ³   ³       ³   ³           
+    ³   ³       ³   ÀÄÄÄProperties
+    ³   ³       ³           AssemblyInfo.cs
+    ³   ³       ³           
+    ³   ³       ÀÄÄÄCefSharp.Core.Runtime
+    ³   ³           ³   AssemblyInfo.cpp
+    ³   ³           ³   BrowserSettings.h
+    ³   ³           ³   Cef.h
+    ³   ³           ³   CefSettingsBase.h
+    ³   ³           ³   CookieManager.cpp
+    ³   ³           ³   CookieManager.h
+    ³   ³           ³   DragData.h
+    ³   ³           ³   ManagedCefBrowserAdapter.cpp
+    ³   ³           ³   ManagedCefBrowserAdapter.h
+    ³   ³           ³   NativeMethodWrapper.cpp
+    ³   ³           ³   NativeMethodWrapper.h
+    ³   ³           ³   PopupFeatures.h
+    ³   ³           ³   PostData.h
+    ³   ³           ³   PostDataElement.h
+    ³   ³           ³   Request.cpp
+    ³   ³           ³   Request.h
+    ³   ³           ³   RequestContext.cpp
+    ³   ³           ³   RequestContext.h
+    ³   ³           ³   RequestContextSettings.h
+    ³   ³           ³   resource.h
+    ³   ³           ³   Stdafx.cpp
+    ³   ³           ³   Stdafx.h
+    ³   ³           ³   UrlRequest.cpp
+    ³   ³           ³   UrlRequest.h
+    ³   ³           ³   vcclr_local.h
+    ³   ³           ³   WindowInfo.h
+    ³   ³           ³   
+    ³   ³           ÃÄÄÄInternals
+    ³   ³           ³   ³   CefAuthCallbackWrapper.h
+    ³   ³           ³   ³   CefBeforeDownloadCallbackWrapper.h
+    ³   ³           ³   ³   CefBrowserHostWrapper.cpp
+    ³   ³           ³   ³   CefBrowserHostWrapper.h
+    ³   ³           ³   ³   CefBrowserWrapper.cpp
+    ³   ³           ³   ³   CefBrowserWrapper.h
+    ³   ³           ³   ³   CefCallbackWrapper.h
+    ³   ³           ³   ³   CefCertificateCallbackWrapper.h
+    ³   ³           ³   ³   CefCompletionCallbackAdapter.h
+    ³   ³           ³   ³   CefContextMenuParamsWrapper.cpp
+    ³   ³           ³   ³   CefContextMenuParamsWrapper.h
+    ³   ³           ³   ³   CefCookieAccessFilterAdapter.h
+    ³   ³           ³   ³   CefCookieVisitorAdapter.h
+    ³   ³           ³   ³   CefDeleteCookiesCallbackAdapter.h
+    ³   ³           ³   ³   CefDevToolsMessageObserverAdapter.h
+    ³   ³           ³   ³   CefDownloadItemCallbackWrapper.h
+    ³   ³           ³   ³   CefFileDialogCallbackWrapper.h
+    ³   ³           ³   ³   CefFrameWrapper.cpp
+    ³   ³           ³   ³   CefFrameWrapper.h
+    ³   ³           ³   ³   CefImageWrapper.h
+    ³   ³           ³   ³   CefJSDialogCallbackWrapper.h
+    ³   ³           ³   ³   CefMediaAccessCallbackWrapper.h
+    ³   ³           ³   ³   CefMenuModelWrapper.h
+    ³   ³           ³   ³   CefNavigationEntryVisitorAdapter.h
+    ³   ³           ³   ³   CefPdfPrintCallbackWrapper.h
+    ³   ³           ³   ³   CefPermissionPromptCallbackWrapper.h
+    ³   ³           ³   ³   CefRefCountManaged.cpp
+    ³   ³           ³   ³   CefRefCountManaged.h
+    ³   ³           ³   ³   CefRegistrationWrapper.h
+    ³   ³           ³   ³   CefRequestCallbackWrapper.h
+    ³   ³           ³   ³   CefRequestContextHandlerAdapter.cpp
+    ³   ³           ³   ³   CefRequestContextHandlerAdapter.h
+    ³   ³           ³   ³   CefResolveCallbackAdapter.h
+    ³   ³           ³   ³   CefResourceHandlerAdapter.cpp
+    ³   ³           ³   ³   CefResourceHandlerAdapter.h
+    ³   ³           ³   ³   CefResourceReadCallbackWrapper.h
+    ³   ³           ³   ³   CefResourceRequestHandlerAdapter.h
+    ³   ³           ³   ³   CefResourceSkipCallbackWrapper.h
+    ³   ³           ³   ³   CefResponseFilterAdapter.h
+    ³   ³           ³   ³   CefResponseWrapper.h
+    ³   ³           ³   ³   CefRunContextMenuCallbackWrapper.h
+    ³   ³           ³   ³   CefRunFileDialogCallbackAdapter.h
+    ³   ³           ³   ³   CefSchemeHandlerFactoryAdapter.h
+    ³   ³           ³   ³   CefSchemeRegistrarWrapper.h
+    ³   ³           ³   ³   CefSetCookieCallbackAdapter.h
+    ³   ³           ³   ³   CefSharpApp.h
+    ³   ³           ³   ³   CefSslInfoWrapper.h
+    ³   ³           ³   ³   CefStringVisitorAdapter.h
+    ³   ³           ³   ³   CefTaskDelegate.h
+    ³   ³           ³   ³   CefTaskScheduler.h
+    ³   ³           ³   ³   CefTaskWrapper.h
+    ³   ³           ³   ³   CefUrlRequestClientAdapter.cpp
+    ³   ³           ³   ³   CefUrlRequestClientAdapter.h
+    ³   ³           ³   ³   CefValueWrapper.cpp
+    ³   ³           ³   ³   CefValueWrapper.h
+    ³   ³           ³   ³   CefWrapper.h
+    ³   ³           ³   ³   CefWriteHandlerWrapper.h
+    ³   ³           ³   ³   ClientAdapter.cpp
+    ³   ³           ³   ³   ClientAdapter.h
+    ³   ³           ³   ³   JavascriptCallbackFactory.cpp
+    ³   ³           ³   ³   JavascriptCallbackFactory.h
+    ³   ³           ³   ³   JavascriptCallbackProxy.cpp
+    ³   ³           ³   ³   JavascriptCallbackProxy.h
+    ³   ³           ³   ³   MCefRefPtr.h
+    ³   ³           ³   ³   RenderClientAdapter.h
+    ³   ³           ³   ³   ReportUnhandledExceptions.h
+    ³   ³           ³   ³   StringUtils.h
+    ³   ³           ³   ³   TypeConversion.h
+    ³   ³           ³   ³   
+    ³   ³           ³   ÃÄÄÄMessaging
+    ³   ³           ³   ³       Messages.h
+    ³   ³           ³   ³       
+    ³   ³           ³   ÀÄÄÄSerialization
+    ³   ³           ³           JsObjectsSerialization.cpp
+    ³   ³           ³           JsObjectsSerialization.h
+    ³   ³           ³           ObjectsSerialization.cpp
+    ³   ³           ³           ObjectsSerialization.h
+    ³   ³           ³           Primitives.cpp
+    ³   ³           ³           Primitives.h
+    ³   ³           ³           V8Serialization.cpp
+    ³   ³           ³           V8Serialization.h
+    ³   ³           ³           
+    ³   ³           ÀÄÄÄobj
+    ³   ³               ÃÄÄÄWin32
+    ³   ³               ³   ÀÄÄÄRelease
+    ³   ³               ³           .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+    ³   ³               ³           
+    ³   ³               ÀÄÄÄx64
+    ³   ³                   ÀÄÄÄRelease
+    ³   ³                           .NETFramework,Version=v4.6.2.AssemblyAttributes.cpp
+    ³   ³                           
+    ³   ÃÄÄÄCefSharp.WinForms.146.0.100
+    ³   ³   ³   .signature.p7s
+    ³   ³   ³   CefSharp.WinForms.146.0.100.nupkg
+    ³   ³   ³   LICENSE
+    ³   ³   ³   Readme.txt
+    ³   ³   ³   
+    ³   ³   ÃÄÄÄlib
+    ³   ³   ³   ÀÄÄÄnet462
+    ³   ³   ³           CefSharp.WinForms.dll
+    ³   ³   ³           CefSharp.WinForms.pdb
+    ³   ³   ³           CefSharp.WinForms.XML
+    ³   ³   ³           
+    ³   ³   ÀÄÄÄsrc
+    ³   ³       ÀÄÄÄCefSharp.WinForms
+    ³   ³           ³   CefSettings.cs
+    ³   ³           ³   ChromiumWebBrowser.cs
+    ³   ³           ³   ChromiumWebBrowserDesigner.cs
+    ³   ³           ³   IWinFormsChromiumWebBrowser.cs
+    ³   ³           ³   IWinFormsWebBrowser.cs
+    ³   ³           ³   WebBrowserExtensions.cs
+    ³   ³           ³   
+    ³   ³           ÃÄÄÄExperimental
+    ³   ³           ³       ChromiumRenderWidgetHandleFinder.cs
+    ³   ³           ³       ChromiumWidgetNativeWindow.cs
+    ³   ³           ³       
+    ³   ³           ÃÄÄÄHandler
+    ³   ³           ³       DisplayHandler.cs
+    ³   ³           ³       LifeSpanHandler.cs
+    ³   ³           ³       LifeSpanHandlerBuilder.cs
+    ³   ³           ³       LoadHandler.cs
+    ³   ³           ³       PopupCreation.cs
+    ³   ³           ³       
+    ³   ³           ÃÄÄÄHost
+    ³   ³           ³       ChromiumHostControl.cs
+    ³   ³           ³       ChromiumHostControlBase.cs
+    ³   ³           ³       
+    ³   ³           ÃÄÄÄInternals
+    ³   ³           ³       ControlExtensions.cs
+    ³   ³           ³       DefaultFocusHandler.cs
+    ³   ³           ³       NativeMethods.cs
+    ³   ³           ³       ParentFormMessageInterceptor.cs
+    ³   ³           ³       
+    ³   ³           ÃÄÄÄobj
+    ³   ³           ³   ÀÄÄÄRelease
+    ³   ³           ³       ÀÄÄÄnet462
+    ³   ³           ³               .NETFramework,Version=v4.6.2.AssemblyAttributes.cs
+    ³   ³           ³               
+    ³   ³           ÀÄÄÄProperties
+    ³   ³                   AssemblyInfo.cs
+    ³   ³                   
+    ³   ÃÄÄÄchromiumembeddedframework.runtime.win-x64.146.0.10
+    ³   ³   ³   .signature.p7s
+    ³   ³   ³   chromiumembeddedframework.runtime.win-x64.146.0.10.nupkg
+    ³   ³   ³   LICENSE.txt
+    ³   ³   ³   README.txt
+    ³   ³   ³   
+    ³   ³   ÃÄÄÄbuild
+    ³   ³   ³       chromiumembeddedframework.runtime.win-x64.props
+    ³   ³   ³       
+    ³   ³   ÃÄÄÄbuildTransitive
+    ³   ³   ³       chromiumembeddedframework.runtime.win-x64.props
+    ³   ³   ³       
+    ³   ³   ÃÄÄÄCEF
+    ³   ³   ³   ÀÄÄÄwin-x64
+    ³   ³   ³       ÀÄÄÄlocales
+    ³   ³   ³               af.pak
+    ³   ³   ³               af_FEMININE.pak
+    ³   ³   ³               af_MASCULINE.pak
+    ³   ³   ³               af_NEUTER.pak
+    ³   ³   ³               am.pak
+    ³   ³   ³               am_FEMININE.pak
+    ³   ³   ³               am_MASCULINE.pak
+    ³   ³   ³               am_NEUTER.pak
+    ³   ³   ³               ar.pak
+    ³   ³   ³               ar_FEMININE.pak
+    ³   ³   ³               ar_MASCULINE.pak
+    ³   ³   ³               ar_NEUTER.pak
+    ³   ³   ³               bg.pak
+    ³   ³   ³               bg_FEMININE.pak
+    ³   ³   ³               bg_MASCULINE.pak
+    ³   ³   ³               bg_NEUTER.pak
+    ³   ³   ³               bn.pak
+    ³   ³   ³               bn_FEMININE.pak
+    ³   ³   ³               bn_MASCULINE.pak
+    ³   ³   ³               bn_NEUTER.pak
+    ³   ³   ³               ca.pak
+    ³   ³   ³               ca_FEMININE.pak
+    ³   ³   ³               ca_MASCULINE.pak
+    ³   ³   ³               ca_NEUTER.pak
+    ³   ³   ³               cs.pak
+    ³   ³   ³               cs_FEMININE.pak
+    ³   ³   ³               cs_MASCULINE.pak
+    ³   ³   ³               cs_NEUTER.pak
+    ³   ³   ³               da.pak
+    ³   ³   ³               da_FEMININE.pak
+    ³   ³   ³               da_MASCULINE.pak
+    ³   ³   ³               da_NEUTER.pak
+    ³   ³   ³               de.pak
+    ³   ³   ³               de_FEMININE.pak
+    ³   ³   ³               de_MASCULINE.pak
+    ³   ³   ³               de_NEUTER.pak
+    ³   ³   ³               el.pak
+    ³   ³   ³               el_FEMININE.pak
+    ³   ³   ³               el_MASCULINE.pak
+    ³   ³   ³               el_NEUTER.pak
+    ³   ³   ³               en-GB.pak
+    ³   ³   ³               en-GB_FEMININE.pak
+    ³   ³   ³               en-GB_MASCULINE.pak
+    ³   ³   ³               en-GB_NEUTER.pak
+    ³   ³   ³               en-US.pak
+    ³   ³   ³               en-US_FEMININE.pak
+    ³   ³   ³               en-US_MASCULINE.pak
+    ³   ³   ³               en-US_NEUTER.pak
+    ³   ³   ³               es-419.pak
+    ³   ³   ³               es-419_FEMININE.pak
+    ³   ³   ³               es-419_MASCULINE.pak
+    ³   ³   ³               es-419_NEUTER.pak
+    ³   ³   ³               es.pak
+    ³   ³   ³               es_FEMININE.pak
+    ³   ³   ³               es_MASCULINE.pak
+    ³   ³   ³               es_NEUTER.pak
+    ³   ³   ³               et.pak
+    ³   ³   ³               et_FEMININE.pak
+    ³   ³   ³               et_MASCULINE.pak
+    ³   ³   ³               et_NEUTER.pak
+    ³   ³   ³               fa.pak
+    ³   ³   ³               fa_FEMININE.pak
+    ³   ³   ³               fa_MASCULINE.pak
+    ³   ³   ³               fa_NEUTER.pak
+    ³   ³   ³               fi.pak
+    ³   ³   ³               fil.pak
+    ³   ³   ³               fil_FEMININE.pak
+    ³   ³   ³               fil_MASCULINE.pak
+    ³   ³   ³               fil_NEUTER.pak
+    ³   ³   ³               fi_FEMININE.pak
+    ³   ³   ³               fi_MASCULINE.pak
+    ³   ³   ³               fi_NEUTER.pak
+    ³   ³   ³               fr.pak
+    ³   ³   ³               fr_FEMININE.pak
+    ³   ³   ³               fr_MASCULINE.pak
+    ³   ³   ³               fr_NEUTER.pak
+    ³   ³   ³               gu.pak
+    ³   ³   ³               gu_FEMININE.pak
+    ³   ³   ³               gu_MASCULINE.pak
+    ³   ³   ³               gu_NEUTER.pak
+    ³   ³   ³               he.pak
+    ³   ³   ³               he_FEMININE.pak
+    ³   ³   ³               he_MASCULINE.pak
+    ³   ³   ³               he_NEUTER.pak
+    ³   ³   ³               hi.pak
+    ³   ³   ³               hi_FEMININE.pak
+    ³   ³   ³               hi_MASCULINE.pak
+    ³   ³   ³               hi_NEUTER.pak
+    ³   ³   ³               hr.pak
+    ³   ³   ³               hr_FEMININE.pak
+    ³   ³   ³               hr_MASCULINE.pak
+    ³   ³   ³               hr_NEUTER.pak
+    ³   ³   ³               hu.pak
+    ³   ³   ³               hu_FEMININE.pak
+    ³   ³   ³               hu_MASCULINE.pak
+    ³   ³   ³               hu_NEUTER.pak
+    ³   ³   ³               id.pak
+    ³   ³   ³               id_FEMININE.pak
+    ³   ³   ³               id_MASCULINE.pak
+    ³   ³   ³               id_NEUTER.pak
+    ³   ³   ³               it.pak
+    ³   ³   ³               it_FEMININE.pak
+    ³   ³   ³               it_MASCULINE.pak
+    ³   ³   ³               it_NEUTER.pak
+    ³   ³   ³               ja.pak
+    ³   ³   ³               ja_FEMININE.pak
+    ³   ³   ³               ja_MASCULINE.pak
+    ³   ³   ³               ja_NEUTER.pak
+    ³   ³   ³               kn.pak
+    ³   ³   ³               kn_FEMININE.pak
+    ³   ³   ³               kn_MASCULINE.pak
+    ³   ³   ³               kn_NEUTER.pak
+    ³   ³   ³               ko.pak
+    ³   ³   ³               ko_FEMININE.pak
+    ³   ³   ³               ko_MASCULINE.pak
+    ³   ³   ³               ko_NEUTER.pak
+    ³   ³   ³               lt.pak
+    ³   ³   ³               lt_FEMININE.pak
+    ³   ³   ³               lt_MASCULINE.pak
+    ³   ³   ³               lt_NEUTER.pak
+    ³   ³   ³               lv.pak
+    ³   ³   ³               lv_FEMININE.pak
+    ³   ³   ³               lv_MASCULINE.pak
+    ³   ³   ³               lv_NEUTER.pak
+    ³   ³   ³               ml.pak
+    ³   ³   ³               ml_FEMININE.pak
+    ³   ³   ³               ml_MASCULINE.pak
+    ³   ³   ³               ml_NEUTER.pak
+    ³   ³   ³               mr.pak
+    ³   ³   ³               mr_FEMININE.pak
+    ³   ³   ³               mr_MASCULINE.pak
+    ³   ³   ³               mr_NEUTER.pak
+    ³   ³   ³               ms.pak
+    ³   ³   ³               ms_FEMININE.pak
+    ³   ³   ³               ms_MASCULINE.pak
+    ³   ³   ³               ms_NEUTER.pak
+    ³   ³   ³               nb.pak
+    ³   ³   ³               nb_FEMININE.pak
+    ³   ³   ³               nb_MASCULINE.pak
+    ³   ³   ³               nb_NEUTER.pak
+    ³   ³   ³               nl.pak
+    ³   ³   ³               nl_FEMININE.pak
+    ³   ³   ³               nl_MASCULINE.pak
+    ³   ³   ³               nl_NEUTER.pak
+    ³   ³   ³               pl.pak
+    ³   ³   ³               pl_FEMININE.pak
+    ³   ³   ³               pl_MASCULINE.pak
+    ³   ³   ³               pl_NEUTER.pak
+    ³   ³   ³               pt-BR.pak
+    ³   ³   ³               pt-BR_FEMININE.pak
+    ³   ³   ³               pt-BR_MASCULINE.pak
+    ³   ³   ³               pt-BR_NEUTER.pak
+    ³   ³   ³               pt-PT.pak
+    ³   ³   ³               pt-PT_FEMININE.pak
+    ³   ³   ³               pt-PT_MASCULINE.pak
+    ³   ³   ³               pt-PT_NEUTER.pak
+    ³   ³   ³               ro.pak
+    ³   ³   ³               ro_FEMININE.pak
+    ³   ³   ³               ro_MASCULINE.pak
+    ³   ³   ³               ro_NEUTER.pak
+    ³   ³   ³               ru.pak
+    ³   ³   ³               ru_FEMININE.pak
+    ³   ³   ³               ru_MASCULINE.pak
+    ³   ³   ³               ru_NEUTER.pak
+    ³   ³   ³               sk.pak
+    ³   ³   ³               sk_FEMININE.pak
+    ³   ³   ³               sk_MASCULINE.pak
+    ³   ³   ³               sk_NEUTER.pak
+    ³   ³   ³               sl.pak
+    ³   ³   ³               sl_FEMININE.pak
+    ³   ³   ³               sl_MASCULINE.pak
+    ³   ³   ³               sl_NEUTER.pak
+    ³   ³   ³               sr.pak
+    ³   ³   ³               sr_FEMININE.pak
+    ³   ³   ³               sr_MASCULINE.pak
+    ³   ³   ³               sr_NEUTER.pak
+    ³   ³   ³               sv.pak
+    ³   ³   ³               sv_FEMININE.pak
+    ³   ³   ³               sv_MASCULINE.pak
+    ³   ³   ³               sv_NEUTER.pak
+    ³   ³   ³               sw.pak
+    ³   ³   ³               sw_FEMININE.pak
+    ³   ³   ³               sw_MASCULINE.pak
+    ³   ³   ³               sw_NEUTER.pak
+    ³   ³   ³               ta.pak
+    ³   ³   ³               ta_FEMININE.pak
+    ³   ³   ³               ta_MASCULINE.pak
+    ³   ³   ³               ta_NEUTER.pak
+    ³   ³   ³               te.pak
+    ³   ³   ³               te_FEMININE.pak
+    ³   ³   ³               te_MASCULINE.pak
+    ³   ³   ³               te_NEUTER.pak
+    ³   ³   ³               th.pak
+    ³   ³   ³               th_FEMININE.pak
+    ³   ³   ³               th_MASCULINE.pak
+    ³   ³   ³               th_NEUTER.pak
+    ³   ³   ³               tr.pak
+    ³   ³   ³               tr_FEMININE.pak
+    ³   ³   ³               tr_MASCULINE.pak
+    ³   ³   ³               tr_NEUTER.pak
+    ³   ³   ³               uk.pak
+    ³   ³   ³               uk_FEMININE.pak
+    ³   ³   ³               uk_MASCULINE.pak
+    ³   ³   ³               uk_NEUTER.pak
+    ³   ³   ³               ur.pak
+    ³   ³   ³               ur_FEMININE.pak
+    ³   ³   ³               ur_MASCULINE.pak
+    ³   ³   ³               ur_NEUTER.pak
+    ³   ³   ³               vi.pak
+    ³   ³   ³               vi_FEMININE.pak
+    ³   ³   ³               vi_MASCULINE.pak
+    ³   ³   ³               vi_NEUTER.pak
+    ³   ³   ³               zh-CN.pak
+    ³   ³   ³               zh-CN_FEMININE.pak
+    ³   ³   ³               zh-CN_MASCULINE.pak
+    ³   ³   ³               zh-CN_NEUTER.pak
+    ³   ³   ³               zh-TW.pak
+    ³   ³   ³               zh-TW_FEMININE.pak
+    ³   ³   ³               zh-TW_MASCULINE.pak
+    ³   ³   ³               zh-TW_NEUTER.pak
+    ³   ³   ³               
+    ³   ³   ÃÄÄÄimages
+    ³   ³   ³       cef128x128.png
+    ³   ³   ³       
+    ³   ³   ÀÄÄÄruntimes
+    ³   ³       ÀÄÄÄwin-x64
+    ³   ³           ÀÄÄÄnative
+    ³   ³                   chrome_100_percent.pak
+    ³   ³                   chrome_200_percent.pak
+    ³   ³                   chrome_elf.dll
+    ³   ³                   d3dcompiler_47.dll
+    ³   ³                   dxcompiler.dll
+    ³   ³                   dxil.dll
+    ³   ³                   icudtl.dat
+    ³   ³                   libcef.dll
+    ³   ³                   libEGL.dll
+    ³   ³                   libGLESv2.dll
+    ³   ³                   resources.pak
+    ³   ³                   v8_context_snapshot.bin
+    ³   ³                   vk_swiftshader.dll
+    ³   ³                   vk_swiftshader_icd.json
+    ³   ³                   vulkan-1.dll
+    ³   ³                   
+    ³   ÀÄÄÄchromiumembeddedframework.runtime.win-x86.146.0.10
+    ³       ³   .signature.p7s
+    ³       ³   chromiumembeddedframework.runtime.win-x86.146.0.10.nupkg
+    ³       ³   LICENSE.txt
+    ³       ³   README.txt
+    ³       ³   
+    ³       ÃÄÄÄbuild
+    ³       ³       chromiumembeddedframework.runtime.win-x86.props
+    ³       ³       
+    ³       ÃÄÄÄbuildTransitive
+    ³       ³       chromiumembeddedframework.runtime.win-x86.props
+    ³       ³       
+    ³       ÃÄÄÄCEF
+    ³       ³   ÀÄÄÄwin-x86
+    ³       ³       ÀÄÄÄlocales
+    ³       ³               af.pak
+    ³       ³               af_FEMININE.pak
+    ³       ³               af_MASCULINE.pak
+    ³       ³               af_NEUTER.pak
+    ³       ³               am.pak
+    ³       ³               am_FEMININE.pak
+    ³       ³               am_MASCULINE.pak
+    ³       ³               am_NEUTER.pak
+    ³       ³               ar.pak
+    ³       ³               ar_FEMININE.pak
+    ³       ³               ar_MASCULINE.pak
+    ³       ³               ar_NEUTER.pak
+    ³       ³               bg.pak
+    ³       ³               bg_FEMININE.pak
+    ³       ³               bg_MASCULINE.pak
+    ³       ³               bg_NEUTER.pak
+    ³       ³               bn.pak
+    ³       ³               bn_FEMININE.pak
+    ³       ³               bn_MASCULINE.pak
+    ³       ³               bn_NEUTER.pak
+    ³       ³               ca.pak
+    ³       ³               ca_FEMININE.pak
+    ³       ³               ca_MASCULINE.pak
+    ³       ³               ca_NEUTER.pak
+    ³       ³               cs.pak
+    ³       ³               cs_FEMININE.pak
+    ³       ³               cs_MASCULINE.pak
+    ³       ³               cs_NEUTER.pak
+    ³       ³               da.pak
+    ³       ³               da_FEMININE.pak
+    ³       ³               da_MASCULINE.pak
+    ³       ³               da_NEUTER.pak
+    ³       ³               de.pak
+    ³       ³               de_FEMININE.pak
+    ³       ³               de_MASCULINE.pak
+    ³       ³               de_NEUTER.pak
+    ³       ³               el.pak
+    ³       ³               el_FEMININE.pak
+    ³       ³               el_MASCULINE.pak
+    ³       ³               el_NEUTER.pak
+    ³       ³               en-GB.pak
+    ³       ³               en-GB_FEMININE.pak
+    ³       ³               en-GB_MASCULINE.pak
+    ³       ³               en-GB_NEUTER.pak
+    ³       ³               en-US.pak
+    ³       ³               en-US_FEMININE.pak
+    ³       ³               en-US_MASCULINE.pak
+    ³       ³               en-US_NEUTER.pak
+    ³       ³               es-419.pak
+    ³       ³               es-419_FEMININE.pak
+    ³       ³               es-419_MASCULINE.pak
+    ³       ³               es-419_NEUTER.pak
+    ³       ³               es.pak
+    ³       ³               es_FEMININE.pak
+    ³       ³               es_MASCULINE.pak
+    ³       ³               es_NEUTER.pak
+    ³       ³               et.pak
+    ³       ³               et_FEMININE.pak
+    ³       ³               et_MASCULINE.pak
+    ³       ³               et_NEUTER.pak
+    ³       ³               fa.pak
+    ³       ³               fa_FEMININE.pak
+    ³       ³               fa_MASCULINE.pak
+    ³       ³               fa_NEUTER.pak
+    ³       ³               fi.pak
+    ³       ³               fil.pak
+    ³       ³               fil_FEMININE.pak
+    ³       ³               fil_MASCULINE.pak
+    ³       ³               fil_NEUTER.pak
+    ³       ³               fi_FEMININE.pak
+    ³       ³               fi_MASCULINE.pak
+    ³       ³               fi_NEUTER.pak
+    ³       ³               fr.pak
+    ³       ³               fr_FEMININE.pak
+    ³       ³               fr_MASCULINE.pak
+    ³       ³               fr_NEUTER.pak
+    ³       ³               gu.pak
+    ³       ³               gu_FEMININE.pak
+    ³       ³               gu_MASCULINE.pak
+    ³       ³               gu_NEUTER.pak
+    ³       ³               he.pak
+    ³       ³               he_FEMININE.pak
+    ³       ³               he_MASCULINE.pak
+    ³       ³               he_NEUTER.pak
+    ³       ³               hi.pak
+    ³       ³               hi_FEMININE.pak
+    ³       ³               hi_MASCULINE.pak
+    ³       ³               hi_NEUTER.pak
+    ³       ³               hr.pak
+    ³       ³               hr_FEMININE.pak
+    ³       ³               hr_MASCULINE.pak
+    ³       ³               hr_NEUTER.pak
+    ³       ³               hu.pak
+    ³       ³               hu_FEMININE.pak
+    ³       ³               hu_MASCULINE.pak
+    ³       ³               hu_NEUTER.pak
+    ³       ³               id.pak
+    ³       ³               id_FEMININE.pak
+    ³       ³               id_MASCULINE.pak
+    ³       ³               id_NEUTER.pak
+    ³       ³               it.pak
+    ³       ³               it_FEMININE.pak
+    ³       ³               it_MASCULINE.pak
+    ³       ³               it_NEUTER.pak
+    ³       ³               ja.pak
+    ³       ³               ja_FEMININE.pak
+    ³       ³               ja_MASCULINE.pak
+    ³       ³               ja_NEUTER.pak
+    ³       ³               kn.pak
+    ³       ³               kn_FEMININE.pak
+    ³       ³               kn_MASCULINE.pak
+    ³       ³               kn_NEUTER.pak
+    ³       ³               ko.pak
+    ³       ³               ko_FEMININE.pak
+    ³       ³               ko_MASCULINE.pak
+    ³       ³               ko_NEUTER.pak
+    ³       ³               lt.pak
+    ³       ³               lt_FEMININE.pak
+    ³       ³               lt_MASCULINE.pak
+    ³       ³               lt_NEUTER.pak
+    ³       ³               lv.pak
+    ³       ³               lv_FEMININE.pak
+    ³       ³               lv_MASCULINE.pak
+    ³       ³               lv_NEUTER.pak
+    ³       ³               ml.pak
+    ³       ³               ml_FEMININE.pak
+    ³       ³               ml_MASCULINE.pak
+    ³       ³               ml_NEUTER.pak
+    ³       ³               mr.pak
+    ³       ³               mr_FEMININE.pak
+    ³       ³               mr_MASCULINE.pak
+    ³       ³               mr_NEUTER.pak
+    ³       ³               ms.pak
+    ³       ³               ms_FEMININE.pak
+    ³       ³               ms_MASCULINE.pak
+    ³       ³               ms_NEUTER.pak
+    ³       ³               nb.pak
+    ³       ³               nb_FEMININE.pak
+    ³       ³               nb_MASCULINE.pak
+    ³       ³               nb_NEUTER.pak
+    ³       ³               nl.pak
+    ³       ³               nl_FEMININE.pak
+    ³       ³               nl_MASCULINE.pak
+    ³       ³               nl_NEUTER.pak
+    ³       ³               pl.pak
+    ³       ³               pl_FEMININE.pak
+    ³       ³               pl_MASCULINE.pak
+    ³       ³               pl_NEUTER.pak
+    ³       ³               pt-BR.pak
+    ³       ³               pt-BR_FEMININE.pak
+    ³       ³               pt-BR_MASCULINE.pak
+    ³       ³               pt-BR_NEUTER.pak
+    ³       ³               pt-PT.pak
+    ³       ³               pt-PT_FEMININE.pak
+    ³       ³               pt-PT_MASCULINE.pak
+    ³       ³               pt-PT_NEUTER.pak
+    ³       ³               ro.pak
+    ³       ³               ro_FEMININE.pak
+    ³       ³               ro_MASCULINE.pak
+    ³       ³               ro_NEUTER.pak
+    ³       ³               ru.pak
+    ³       ³               ru_FEMININE.pak
+    ³       ³               ru_MASCULINE.pak
+    ³       ³               ru_NEUTER.pak
+    ³       ³               sk.pak
+    ³       ³               sk_FEMININE.pak
+    ³       ³               sk_MASCULINE.pak
+    ³       ³               sk_NEUTER.pak
+    ³       ³               sl.pak
+    ³       ³               sl_FEMININE.pak
+    ³       ³               sl_MASCULINE.pak
+    ³       ³               sl_NEUTER.pak
+    ³       ³               sr.pak
+    ³       ³               sr_FEMININE.pak
+    ³       ³               sr_MASCULINE.pak
+    ³       ³               sr_NEUTER.pak
+    ³       ³               sv.pak
+    ³       ³               sv_FEMININE.pak
+    ³       ³               sv_MASCULINE.pak
+    ³       ³               sv_NEUTER.pak
+    ³       ³               sw.pak
+    ³       ³               sw_FEMININE.pak
+    ³       ³               sw_MASCULINE.pak
+    ³       ³               sw_NEUTER.pak
+    ³       ³               ta.pak
+    ³       ³               ta_FEMININE.pak
+    ³       ³               ta_MASCULINE.pak
+    ³       ³               ta_NEUTER.pak
+    ³       ³               te.pak
+    ³       ³               te_FEMININE.pak
+    ³       ³               te_MASCULINE.pak
+    ³       ³               te_NEUTER.pak
+    ³       ³               th.pak
+    ³       ³               th_FEMININE.pak
+    ³       ³               th_MASCULINE.pak
+    ³       ³               th_NEUTER.pak
+    ³       ³               tr.pak
+    ³       ³               tr_FEMININE.pak
+    ³       ³               tr_MASCULINE.pak
+    ³       ³               tr_NEUTER.pak
+    ³       ³               uk.pak
+    ³       ³               uk_FEMININE.pak
+    ³       ³               uk_MASCULINE.pak
+    ³       ³               uk_NEUTER.pak
+    ³       ³               ur.pak
+    ³       ³               ur_FEMININE.pak
+    ³       ³               ur_MASCULINE.pak
+    ³       ³               ur_NEUTER.pak
+    ³       ³               vi.pak
+    ³       ³               vi_FEMININE.pak
+    ³       ³               vi_MASCULINE.pak
+    ³       ³               vi_NEUTER.pak
+    ³       ³               zh-CN.pak
+    ³       ³               zh-CN_FEMININE.pak
+    ³       ³               zh-CN_MASCULINE.pak
+    ³       ³               zh-CN_NEUTER.pak
+    ³       ³               zh-TW.pak
+    ³       ³               zh-TW_FEMININE.pak
+    ³       ³               zh-TW_MASCULINE.pak
+    ³       ³               zh-TW_NEUTER.pak
+    ³       ³               
+    ³       ÃÄÄÄimages
+    ³       ³       cef128x128.png
+    ³       ³       
+    ³       ÀÄÄÄruntimes
+    ³           ÀÄÄÄwin-x86
+    ³               ÀÄÄÄnative
+    ³                       chrome_100_percent.pak
+    ³                       chrome_200_percent.pak
+    ³                       chrome_elf.dll
+    ³                       d3dcompiler_47.dll
+    ³                       icudtl.dat
+    ³                       libcef.dll
+    ³                       libEGL.dll
+    ³                       libGLESv2.dll
+    ³                       resources.pak
+    ³                       v8_context_snapshot.bin
+    ³                       vk_swiftshader.dll
+    ³                       vk_swiftshader_icd.json
+    ³                       vulkan-1.dll
+    ³                       
+    ÀÄÄÄProperties
+            AssemblyInfo.cs
+            licenses.licx
+            Resources.Designer.cs
+            Resources.resx
+            Settings.Designer.cs
+            Settings.settings
+            

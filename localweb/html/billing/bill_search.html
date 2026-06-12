@@ -1,0 +1,50 @@
+﻿<div class="card shadow-sm">
+
+    <div class="card-header bg-dark text-white">
+        <h5 class="mb-0">🔍 Search Bills</h5>
+    </div>
+
+    <div class="card-body">
+
+        <div class="row g-3 align-items-end mb-3">
+
+            <div class="col-md-3">
+                <label class="form-label">Customer / Phone</label>
+                <input id="searchInput" class="form-control" placeholder="Search.">
+            </div>
+
+            <div class="col-md-2">
+                <label class="form-label">From</label>
+                <input type="date" id="fromDate" class="form-control">
+            </div>
+
+            <div class="col-md-2">
+                <label class="form-label">To</label>
+                <input type="date" id="toDate" class="form-control">
+            </div>
+
+            <div class="col-md-2">
+                <div class="form-check mt-4">
+                    <input type="checkbox" id="ignoreDate" class="form-check-input">
+                    <label class="form-check-label" for="ignoreDate">Ignore Date</label>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-primary w-100" onclick="BillSearch.search()">
+                    🔎 Search
+                </button>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-outline-secondary w-100" onclick="BillSearch.toggleTrash()">
+                    🗂 Toggle Trash
+                </button>
+            </div>
+
+        </div>
+
+        <div id="billList"></div>
+
+    </div>
+</div>

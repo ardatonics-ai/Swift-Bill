@@ -1,0 +1,459 @@
+﻿<div class="container-fluid">
+
+    <div class="row">
+
+        <div class="col-12">
+
+            <div class="card shadow-sm">
+
+                <div class="card-header">
+
+                    <h5 class="mb-0">
+                        Reports
+                    </h5>
+
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Report Type
+                            </label>
+
+                            <select id="ddlReportType"
+                                    class="form-select">
+
+                                <option value="sales">
+                                    Sales Register
+                                </option>
+
+                                <option value="gst">
+                                    GST Summary
+                                </option>
+
+                                <option value="payments">
+                                    Payment Summary
+                                </option>
+
+                                <option value="deleted">
+                                    Deleted Bills
+                                </option>
+
+                                <option value="activity">
+                                    User Activity
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Mode
+                            </label>
+
+                            <select id="ddlReportMode"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Output Format
+                            </label>
+
+                            <select id="ddlReportOutputFormat"
+                                    class="form-select">
+
+                                <option value="a4_portrait">
+                                    A4 Portrait
+                                </option>
+
+                                <option value="a4_landscape">
+                                    A4 Landscape
+                                </option>
+
+                                <option value="receipt_80">
+                                    80mm Receipt
+                                </option>
+
+                                <option value="receipt_58">
+                                    58mm Receipt
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Header Style
+                            </label>
+
+                            <select id="ddlHeaderStyle"
+                                    class="form-select">
+
+                                <option value="full">
+                                    Full
+                                </option>
+
+                                <option value="compact">
+                                    Compact
+                                </option>
+
+                                <option value="minimal">
+                                    Minimal
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <span id="lblReportFirm"></span>
+
+                            <span id="lblReportFY"></span>
+
+                        </div>
+
+                        <!--<div class="col-md-2">
+
+                            <label class="form-label">
+                                Financial Year
+                            </label>
+
+                            <select id="ddlReportFY"
+                                    class="form-select">
+                            </select>
+
+                        </div>-->
+
+                    </div>
+
+                    <div class="row g-3 mt-1">
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Date From
+                            </label>
+
+                            <input id="dtReportFrom"
+                                   type="date"
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Date To
+                            </label>
+
+                            <input id="dtReportTo"
+                                   type="date"
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Group By
+                            </label>
+
+                            <select id="ddlGroupBy"
+                                    class="form-select">
+
+                                <option value="none">
+                                    None
+                                </option>
+
+                                <option value="date">
+                                    Date
+                                </option>
+
+                                <option value="month">
+                                    Month
+                                </option>
+
+                                <option value="user">
+                                    User
+                                </option>
+
+                                <option value="payment_mode">
+                                    Payment Mode
+                                </option>
+
+                                <option value="gst">
+                                    GST %
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Order By
+                            </label>
+
+                            <select id="ddlOrderBy"
+                                    class="form-select">
+
+                                <option value="date">
+                                    Date
+                                </option>
+
+                                <option value="invoice">
+                                    Invoice
+                                </option>
+
+                                <option value="customer">
+                                    Customer
+                                </option>
+
+                                <option value="amount">
+                                    Amount
+                                </option>
+
+                                <option value="user">
+                                    User
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label class="form-label">
+                                Sort
+                            </label>
+
+                            <select id="ddlSortDirection"
+                                    class="form-select">
+
+                                <option value="asc">
+                                    Ascending
+                                </option>
+
+                                <option value="desc">
+                                    Descending
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2 d-flex align-items-end">
+
+                            <button id="btnPreviewReport"
+                                    class="btn btn-primary w-100">
+
+                                Preview
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row g-3 mt-1">
+
+                        <div id="divUserFilter"
+                             class="col-md-3">
+
+                            <label class="form-label">
+                                User
+                            </label>
+
+                            <select id="ddlReportUser"
+                                    class="form-select">
+                            </select>
+
+                        </div>
+
+                        <div id="divPaymentModeFilter"
+                             class="col-md-3">
+
+                            <label class="form-label">
+                                Payment Mode
+                            </label>
+
+                            <select id="ddlPaymentMode"
+                                    class="form-select">
+
+                                <option value="">
+                                    All
+                                </option>
+
+                                <option value="Cash">
+                                    Cash
+                                </option>
+
+                                <option value="UPI">
+                                    UPI
+                                </option>
+
+                                <option value="Card">
+                                    Card
+                                </option>
+
+                                <option value="Credit">
+                                    Credit
+                                </option>
+
+                                <option value="Bank Transfer">
+                                    Bank Transfer
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div id="divCustomerFilter"
+                             class="col-md-6">
+
+                            <label class="form-label">
+                                Customer
+                            </label>
+
+                            <input id="txtCustomerSearch"
+                                   class="form-control"
+                                   placeholder="Customer Name">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SUMMARY -->
+
+    <div class="row mt-3">
+
+        <div class="col-12">
+
+            <div class="card shadow-sm">
+
+                <div class="card-header">
+
+                    <h5 id="lblReportTitle"></h5>
+
+                    <small id="lblReportSubTitle"></small>
+
+                </div>
+
+                <div class="card-body">
+
+                    <div id="reportSummaryPanel"
+                         class="row g-3">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- REPORT GRID -->
+
+    <div class="row mt-3">
+
+        <div class="col-12">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body p-0">
+
+                    <div class="table-responsive">
+
+                        <table class="table table-striped table-hover mb-0">
+
+                            <thead id="reportGridHead">
+                            </thead>
+
+                            <tbody id="reportGrid">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ACTIONS -->
+
+    <div class="row mt-3">
+
+        <div class="col-12">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body">
+
+                    <div class="d-flex gap-2 flex-wrap">
+
+                        <button id="btnExportPdf"
+                                class="btn btn-danger">
+
+                            Export PDF
+
+                        </button>
+
+                        <button id="btnExportCsv"
+                                class="btn btn-success">
+
+                            Export CSV
+
+                        </button>
+
+                        <button id="btnExportXlsx"
+                                class="btn btn-success">
+
+                            Export XLSX
+
+                        </button>
+
+                        <button id="btnPrintReport"
+                                class="btn btn-secondary">
+
+                            Print
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

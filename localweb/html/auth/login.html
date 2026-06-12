@@ -1,0 +1,48 @@
+﻿<div class="container mt-5"
+     style="max-width:450px;">
+
+    <div class="card shadow">
+
+        <div class="card-header">
+
+            <h4 class="mb-0">
+                SwiftBill Login
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+            <input id="username"
+                   class="form-control mb-3"
+                   placeholder="Username" value="admin"
+                   autofocus>
+
+            <input id="password"
+                   type="password" value="admin"
+                   class="form-control mb-3"
+                   placeholder="Password">
+
+            <select id="loginFirm"
+                    class="form-select mb-3">
+            </select>
+
+            <button class="btn btn-primary w-100"
+                    onclick="Auth.login()">
+                Login
+            </button>
+
+            <hr>
+
+            <button class="btn btn-link w-100"
+                    onclick="Auth.showChangePassword()">
+
+                Change Password
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
